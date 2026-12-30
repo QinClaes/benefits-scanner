@@ -6,7 +6,7 @@ import { getLease } from '../src/db/state.ts';
 import { categoryCounts, differentMerchant, type GuardBaseline, runGuards } from '../src/runner/guards.ts';
 import { acquireLease, LEASE_TTL_MS, releaseLease, withLease } from '../src/runner/lease.ts';
 import { applyLifecycle, type Observation, publishedOffers } from '../src/runner/lifecycle.ts';
-import { mergeMatching, platformHostsFor } from '../src/runner/merge.ts';
+import { brandParent, mergeMatching, platformHostsFor } from '../src/runner/merge.ts';
 
 const T0 = new Date('2026-12-30T10:00:00Z');
 const at = (ms: number) => new Date(T0.getTime() + ms);
@@ -346,4 +346,23 @@ test('lifecycle: partial runs do not count misses; quarantined offers are kept b
   assert.equal(result.offers.get('a')?.state, 'active');
   assert.equal(result.offers.get('b')?.quarantined, 'bad data');
   assert.deepEqual(result.diff, { added: [], removed: ['b'], changed: [], missed: [] });
+});
+
+test('merge: a scraped brand subdomain also matches its registrable domain', () => {
+  assert.equal(brandParent('tickets.gaiazoo.nl', 'GaiaZOO'), 'gaiazoo.nl');
+  assert.equal(brandParent('xtg.lampen24.be', 'Lampen24'), 'lampen24.be');
+  assert.equal(brandParent('ecopark-adventures.qweekle.com', 'Ecopark Adventures Tournai'), null);
+  assert.equal(brandParent('corporate.kmda.org', 'ZOO Planckendael'), null);
+  assert.equal(brandParent('gaiazoo.nl', 'GaiaZOO'), null);
+  const rules = mergeMatching({
+    merchantName: 'GaiaZOO',
+    scraped: [{ hostname: 'tickets.gaiazoo.nl', includeSubdomains: false }],
+    curated: null,
+    ai: [],
+    platformHosts: HOSTS,
+  });
+  assert.deepEqual(
+    rules.map((rule) => rule.hostname),
+    ['tickets.gaiazoo.nl', 'gaiazoo.nl'],
+  );
 });

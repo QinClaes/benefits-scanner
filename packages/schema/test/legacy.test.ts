@@ -62,8 +62,8 @@ describe('legacy Benefits@Work v1 → v2', () => {
         basis: 'scraped',
       },
     ]);
-    const dalmatiers = byId.get('benefitsatwork:1012711')?.matching.map((rule) => rule.hostname);
-    assert.deepEqual(dalmatiers, ['helpcenter.beatvenues.be']);
+    // Ticket-venue help centre: an intermediary, not the merchant.
+    assert.deepEqual(byId.get('benefitsatwork:1012711')?.matching, []);
   });
 
   it('sets content hashes from the translatable content', () => {
