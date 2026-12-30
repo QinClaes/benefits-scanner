@@ -582,7 +582,7 @@ async function fetchSitemaps(ctx: RunContext): Promise<SitemapOutcome> {
       if (response.challenge || response.status === 403) {
         return {
           candidates: [],
-          coverage: { sourceKey: 'sitemap', status: 'degraded', note: NOTES.sitemapBlocked },
+          coverage: { sourceKey: 'sitemap', status: 'limited', note: NOTES.sitemapBlocked },
           fresh: false,
           excluded,
         };

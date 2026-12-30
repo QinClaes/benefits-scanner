@@ -31,7 +31,11 @@ interface RunContext {
 
 interface AdapterResult {
   offers: NormalizedOffer[]; // without AI domains; scraped domains carry basis "scraped"
-  coverage: { sourceKey: string; status: 'ok' | 'degraded' | 'failed'; note?: string }[];
+  coverage: {
+    sourceKey: string;
+    status: 'ok' | 'limited' | 'degraded' | 'failed' | 'skipped';
+    note?: string;
+  }[];
   stats: Record<string, number>; // e.g. per-category counts
   expected?: { minOffers?: number; categories?: Record<string, number> };
 }

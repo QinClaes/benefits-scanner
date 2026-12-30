@@ -58,6 +58,13 @@ test('feedHealth: degraded/failed sources degrade; zero offers empty; gaps from 
     { status: 'degraded', coverageGaps: ['magazine missing'] },
   );
   assert.equal(feedHealth({ coverage: [{ status: 'failed' }], offerCount: 0 }).status, 'empty');
+  assert.deepEqual(
+    feedHealth({ coverage: [{ status: 'limited', note: 'sitemap blocked' }], offerCount: 3 }),
+    {
+      status: 'healthy',
+      coverageGaps: ['sitemap blocked'],
+    },
+  );
 });
 
 test('buildFeed: generatedAt ≥ observations and > previous; snapshotId format', () => {

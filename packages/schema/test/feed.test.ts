@@ -259,9 +259,14 @@ describe('validateOffer: matching rules', () => {
     }
   });
 
-  it('rejects intermediaries as merchant rules but allows direct platform benefits', () => {
-    assert.throws(() => validateOffer(ceraOffer({ matching: [m('bol.com')] })), /intermediary/);
-    assert.throws(() => validateOffer(ceraOffer({ matching: [m('shop.paylogic.com')] })), /intermediary/);
+  it('drops intermediaries as merchant rules (without rejecting the offer) but allows direct platform benefits', () => {
+    assert.deepEqual(validateOffer(ceraOffer({ matching: [m('bol.com')] })).matching, []);
+    assert.deepEqual(
+      validateOffer(ceraOffer({ matching: [m('shop.paylogic.com'), m('footlocker.be')] })).matching.map(
+        (rule) => rule.hostname,
+      ),
+      ['footlocker.be'],
+    );
     const ok = validateOffer(
       ceraOffer({ matching: [m('bol.com', { relationship: 'direct_platform_benefit' })] }),
     );

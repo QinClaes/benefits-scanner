@@ -290,9 +290,6 @@ function matchRule(value: unknown, path: string): MatchRule {
   const hostname = record.hostname;
   if (!validHostname(hostname)) return fail(`${path}.hostname`, 'invalid hostname');
   const relationship = choice(record.relationship, RELATIONSHIPS, `${path}.relationship`);
-  if (isIntermediary(hostname) && relationship !== 'direct_platform_benefit') {
-    fail(`${path}.hostname`, 'intermediary cannot be a merchant rule');
-  }
   return {
     hostname,
     includeSubdomains: bool(record.includeSubdomains, `${path}.includeSubdomains`),
@@ -407,7 +404,12 @@ export function validateOffer(input: unknown, path = 'offer', context: OfferCont
   const logoUrl = merchant.logoUrl == null ? null : safeHttpsUrl(merchant.logoUrl);
   if (merchant.logoUrl != null && !logoUrl) fail(`${path}.merchant.logoUrl`, 'expected an https URL');
   const contentHash = sha256(record.contentHash, `${path}.contentHash`);
-  const rules = list(record.matching ?? [], `${path}.matching`, LIMITS.rulesPerOffer, matchRule);
+  // An intermediary never counts as the merchant. Such a rule is dropped instead of rejecting the feed:
+  // the intermediary list differs between backend and extension versions, and one stale rule must not
+  // invalidate a whole platform.
+  const rules = list(record.matching ?? [], `${path}.matching`, LIMITS.rulesPerOffer, matchRule).filter(
+    (rule) => rule.relationship === 'direct_platform_benefit' || !isIntermediary(rule.hostname),
+  );
   const seen = new Set<string>();
   for (const rule of rules) {
     if (seen.has(rule.hostname)) fail(`${path}.matching`, `duplicate hostname ${rule.hostname}`);

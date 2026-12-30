@@ -61,8 +61,8 @@ export function feedHealth(input: FeedHealthInput): { status: FeedHealth; covera
   const gaps: string[] = [];
   let degraded = false;
   for (const entry of input.coverage) {
-    if (entry.status !== 'degraded' && entry.status !== 'failed') continue;
-    degraded = true;
+    if (entry.status !== 'degraded' && entry.status !== 'failed' && entry.status !== 'limited') continue;
+    if (entry.status !== 'limited') degraded = true;
     const note = entry.note?.trim();
     if (note && !gaps.includes(note)) gaps.push(note.slice(0, LIMITS.text.coverageGap));
   }

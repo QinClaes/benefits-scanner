@@ -201,7 +201,7 @@ test('full run: catalogue union, Dutch categories, magazines, reviewed identitie
   // Sitemap is challenged from servers: degraded with a Dutch note; webshop/magazines succeed.
   assert.deepEqual(result.coverage, [
     { sourceKey: 'webshop', status: 'ok' },
-    { sourceKey: 'sitemap', status: 'degraded', note: NOTES.sitemapBlocked },
+    { sourceKey: 'sitemap', status: 'limited', note: NOTES.sitemapBlocked },
     { sourceKey: 'CeraSelect', status: 'ok' },
     { sourceKey: 'Enjoy', status: 'ok' },
   ]);

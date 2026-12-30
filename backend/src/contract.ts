@@ -181,7 +181,11 @@ export interface ScrapedOffer {
   carriedOver?: boolean;
 }
 
-export type SourceStatus = 'ok' | 'degraded' | 'failed' | 'skipped';
+/**
+ * `limited`: a known, permanent limitation of the source (e.g. a surface blocked for servers). Its note is
+ * listed in the feed's coverage gaps, but it does not make the feed `degraded` (nothing changed or broke).
+ */
+export type SourceStatus = 'ok' | 'limited' | 'degraded' | 'failed' | 'skipped';
 
 export interface SourceCoverage {
   sourceKey: string;

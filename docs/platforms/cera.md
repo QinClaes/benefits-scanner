@@ -16,13 +16,13 @@ live drop on 2026-12-30 is real catalogue turnover (category 72 / search 74 SKUs
 
 ## Sources and schedule (Europe/Brussels; missed slots stay due until success)
 
-| source_key     | What                                                                      | Due                                                                   |
-| -------------- | ------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| `webshop`      | Adobe Commerce catalogue GraphQL (category + public search)               | every 7 days                                                          |
-| `sitemap`      | `https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml`                | with webshop; **currently 403 from server** → degraded, not a failure |
-| `CeraSelect`   | magazine editions under `https://magazines.cera.coop/CeraSelect/NL/…`     | slots 31 March and 30 September                                       |
-| `Enjoy`        | editions under `https://magazines.cera.coop/Enjoy/NL/…`                   | slot 31 May                                                           |
-| magazine index | `https://www.cera.coop/nl/particulieren/genieten-van-voordelen/magazines` | fetched when any magazine family is due                               |
+| source_key     | What                                                                      | Due                                                                  |
+| -------------- | ------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| `webshop`      | Adobe Commerce catalogue GraphQL (category + public search)               | every 7 days                                                         |
+| `sitemap`      | `https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml`                | with webshop; **currently 403 from server** → limited, not a failure |
+| `CeraSelect`   | magazine editions under `https://magazines.cera.coop/CeraSelect/NL/…`     | slots 31 March and 30 September                                      |
+| `Enjoy`        | editions under `https://magazines.cera.coop/Enjoy/NL/…`                   | slot 31 May                                                          |
+| magazine index | `https://www.cera.coop/nl/particulieren/genieten-van-voordelen/magazines` | fetched when any magazine family is due                              |
 
 Only CeraSelect and ENJOY are allowed families (CeraScoop, Engage etc. are excluded by user policy).
 
@@ -92,12 +92,12 @@ no challenge solving, no credentials. Therefore availability can never be `verif
 
 ## Coverage (one entry per source)
 
-| source_key            | status                                                                                                                                                                           |
-| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `webshop`             | `ok` when both collections are complete (otherwise the run throws)                                                                                                               |
-| `sitemap`             | `degraded` on a challenge/403 (Dutch note: sitemap and detail pages unreachable, availability unconfirmed); `failed` if the XML is unreadable (previous sitemap references kept) |
-| `CeraSelect`, `Enjoy` | `ok`; `degraded` when the newest edition is older than the latest slot (issue not out yet → stays due); `failed` when the index or edition cannot be read                        |
-| any                   | `skipped` when not due                                                                                                                                                           |
+| source_key            | status                                                                                                                                                                                                                                         |
+| --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `webshop`             | `ok` when both collections are complete (otherwise the run throws)                                                                                                                                                                             |
+| `sitemap`             | `limited` on a challenge/403 (known server block: note in coverage gaps, feed stays healthy; Dutch note: sitemap and detail pages unreachable, availability unconfirmed); `failed` if the XML is unreadable (previous sitemap references kept) |
+| `CeraSelect`, `Enjoy` | `ok`; `degraded` when the newest edition is older than the latest slot (issue not out yet → stays due); `failed` when the index or edition cannot be read                                                                                      |
+| any                   | `skipped` when not due                                                                                                                                                                                                                         |
 
 Degraded/failed notes are Dutch and end up in feed `health.coverageGaps`. Malformed magazine links are
 logged and counted (`magazine_malformed_links`), not reported as a gap.
