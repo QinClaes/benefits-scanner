@@ -1,0 +1,25 @@
+{
+  "id": "engie",
+  "adapter": "absolute-link@1",
+  "kind": "energy",
+  "countries": ["BE"],
+  "name": {
+    "nl": "Engie",
+    "fr": "Engie",
+    "en": "Engie",
+    "de": "Engie"
+  },
+  "description": {
+    "nl": "Klantenvoordelen van energieleverancier Engie.",
+    "fr": "Avantages clients du fournisseur d'énergie Engie.",
+    "en": "Customer benefits from energy supplier Engie.",
+    "de": "Kundenvorteile des Energieversorgers Engie."
+  },
+  "accentColor": "#00aaff",
+  "settings": [],
+  "link": {
+    "kind": "absolute",
+    "allowedOrigins": []
+  },
+  "sourceLanguage": "nl"
+}

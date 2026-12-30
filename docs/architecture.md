@@ -30,36 +30,38 @@
 
 ## Components
 
-| Component | Responsibility | Never does |
-|---|---|---|
-| **Adapter** (`platforms/<id>/ingest`) | Platform-specific discovery, fetching via injected transport, pure parsing, normalization to `Offer` | Raw `fetch`, DB access, publishing, reading other platforms |
-| **Runner** (`backend/src/runner`) | Lease, budgets, transport, guards, diff, lifecycle, last-good pointer, run records | Platform-specific parsing |
-| **DB** (`backend/src/db`) | Durable state + caches (`docs/database.md`) | Serve the extension |
-| **AI** (`backend/src/ai`) | Suggest + verify merchant domains; cached | Publish unverified domains; run on unchanged inputs |
-| **Translate** (`backend/src/translate`) | nl → fr/en/de offer texts; cached | Translate UI strings |
-| **Publisher** (`backend/src/publish`) | Build + validate + upload static feeds atomically | Publish a feed that fails schema/guards |
-| **Feeds** (R2 + Cloudflare) | Static, cacheable, read-only distribution | Accept writes from the public |
-| **Extension** (`extension/`) | Settings, sync, local matching, UI | Send browsing data, choose arbitrary endpoints |
+| Component                               | Responsibility                                                                                       | Never does                                                  |
+| --------------------------------------- | ---------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| **Adapter** (`platforms/<id>/ingest`)   | Platform-specific discovery, fetching via injected transport, pure parsing, normalization to `Offer` | Raw `fetch`, DB access, publishing, reading other platforms |
+| **Runner** (`backend/src/runner`)       | Lease, budgets, transport, guards, diff, lifecycle, last-good pointer, run records                   | Platform-specific parsing                                   |
+| **DB** (`backend/src/db`)               | Durable state + caches (`docs/database.md`)                                                          | Serve the extension                                         |
+| **AI** (`backend/src/ai`)               | Suggest + verify merchant domains; cached                                                            | Publish unverified domains; run on unchanged inputs         |
+| **Translate** (`backend/src/translate`) | nl → fr/en/de offer texts; cached                                                                    | Translate UI strings                                        |
+| **Publisher** (`backend/src/publish`)   | Build + validate + upload static feeds atomically                                                    | Publish a feed that fails schema/guards                     |
+| **Feeds** (R2 + Cloudflare)             | Static, cacheable, read-only distribution                                                            | Accept writes from the public                               |
+| **Extension** (`extension/`)            | Settings, sync, local matching, UI                                                                   | Send browsing data, choose arbitrary endpoints              |
 
 ## Sources of truth
 
-| Data | Source of truth |
-|---|---|
-| Platform descriptors, curated domain overrides, reviewed merchant identities, intermediary list | Git (`platforms/*`, `packages/matching`) |
-| Scraped observations, offer lifecycle, run history, AI/translation caches, HTTP cache | SQLite |
-| Raw responses (evidence/replay) | `/data/raw` (last 5 runs/platform) + R2 backup |
-| What users receive | Published feeds on R2 (derived; reproducible from DB + Git) |
+| Data                                                                                            | Source of truth                                             |
+| ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| Platform descriptors, curated domain overrides, reviewed merchant identities, intermediary list | Git (`platforms/*`, `packages/matching`)                    |
+| Scraped observations, offer lifecycle, run history, AI/translation caches, HTTP cache           | SQLite                                                      |
+| Raw responses (evidence/replay)                                                                 | `/data/raw` (last 5 runs/platform) + R2 backup              |
+| What users receive                                                                              | Published feeds on R2 (derived; reproducible from DB + Git) |
 
 Merge order for an offer's matching rules at publish time:
+
 1. Curated override for the offer (Git) — **replaces** everything else if present (`[]` suppresses).
 2. Scraped domains (from the platform's own outbound links, e.g. B@W CTA `data-href`).
 3. Reviewed identities (Git, e.g. Cera).
 4. AI-suggested domains **that passed verification** (DB cache).
-Then: normalize, dedupe, drop intermediaries, drop invalid hostnames.
+   Then: normalize, dedupe, drop intermediaries, drop invalid hostnames.
 
 ## Scheduling
 
 Per-platform Coolify scheduled tasks (cron, Europe/Brussels):
+
 - `benefitsatwork`: weekly, Sunday 04:00.
 - `cera`: daily 04:30 due-check; the adapter decides what's due (webshop weekly; CeraSelect on
   31 March + 30 September; ENJOY on 31 May; missed slots stay due until success).

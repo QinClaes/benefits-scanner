@@ -1,16 +1,16 @@
 # Platform: Benefits@Work
 
-| | |
-|---|---|
-| id | `benefitsatwork` |
-| kind | employer benefits portal (Belgium) |
-| adapter (client) | `tenant-path@1`: link = `https://<tenant>.benefitsatwork.be<path>` |
-| user setting | company subdomain `tenant` (`^[a-z0-9][a-z0-9-]{0,62}$`), stored locally only |
-| catalogue | one catalogue for all companies (user-confirmed); tenant only affects the link host |
-| access | login required; scraped with the owner's account (`BENEFITSATWORK_*` env) |
-| schedule | weekly, Sunday 04:00 Europe/Brussels |
-| expected size | 944 offers with ≥ 1 domain in the legacy feed on 2026-12-30 (earlier ~977); total offers incl. those without a domain are higher |
-| source language | nl (`Accept-Language: nl,en;q=0.9`) |
+|                  |                                                                                                                                  |
+| ---------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| id               | `benefitsatwork`                                                                                                                 |
+| kind             | employer benefits portal (Belgium)                                                                                               |
+| adapter (client) | `tenant-path@1`: link = `https://<tenant>.benefitsatwork.be<path>`                                                               |
+| user setting     | company subdomain `tenant` (`^[a-z0-9][a-z0-9-]{0,62}$`), stored locally only                                                    |
+| catalogue        | one catalogue for all companies (user-confirmed); tenant only affects the link host                                              |
+| access           | login required; scraped with the owner's account (`BENEFITSATWORK_*` env)                                                        |
+| schedule         | weekly, Sunday 04:00 Europe/Brussels                                                                                             |
+| expected size    | 944 offers with ≥ 1 domain in the legacy feed on 2026-12-30 (earlier ~977); total offers incl. those without a domain are higher |
+| source language  | nl (`Accept-Language: nl,en;q=0.9`)                                                                                              |
 
 The published feed is public and contains no account data. The owner accepts this.
 
@@ -32,19 +32,19 @@ The published feed is public and contains no account data. The owner accepts thi
 `GET {HOST}/overview/<catId>`. Known category ids (fallback list; prefer discovering them from the
 navigation menu links `/overview/<id>` on the home page and alert when the sets differ):
 
-| id | name (legacy, English) |
-|---|---|
-| 23 | Travel |
-| 36 | Leisure |
-| 35 | Fashion |
-| 1740 | Sports |
-| 2814 | Vouchers |
-| 42 | Tickets |
-| 37 | Home |
-| 4428 | Food |
-| 38 | Electronics |
-| 2795 | Mobility |
-| 41 | Regional |
+| id   | name (legacy, English) |
+| ---- | ---------------------- |
+| 23   | Travel                 |
+| 36   | Leisure                |
+| 35   | Fashion                |
+| 1740 | Sports                 |
+| 2814 | Vouchers               |
+| 42   | Tickets                |
+| 37   | Home                   |
+| 4428 | Food                   |
+| 38   | Electronics            |
+| 2795 | Mobility               |
+| 41   | Regional               |
 
 Use the Dutch category labels from the navigation as feed `categories`.
 
@@ -93,9 +93,17 @@ drop > 25 % vs last good.
 `platforms/benefitsatwork/overrides.json`:
 
 ```jsonc
-{ "checkedAt": "2026-12-03", "offers": [
-  { "offerId": 28055, "name": "Garmin", "domains": ["garmin-partner.com", "garmin.com"],
-    "evidence": ["https://www.garmin.com/fr-BE/"] } ] }
+{
+  "checkedAt": "2026-12-03",
+  "offers": [
+    {
+      "offerId": 28055,
+      "name": "Garmin",
+      "domains": ["garmin-partner.com", "garmin.com"],
+      "evidence": ["https://www.garmin.com/fr-BE/"]
+    }
+  ]
+}
 ```
 
 - A present entry **replaces** all other domains; `domains: []` suppresses matching for that offer.
@@ -113,13 +121,13 @@ drop > 25 % vs last good.
 
 ## Mapping to feed v2
 
-| v2 | from |
-|---|---|
-| `id` | `benefitsatwork:<offerId>` |
-| `merchant.name` / `title` | card name (title = name until detail text is parsed) |
-| `merchant.logoUrl` | card logo (https, `cdn.mitarbeiterangebote.de`) |
-| `benefit`, `summary` | detail page (Phase 2) |
-| `categories` | Dutch category label(s); an offer seen in several categories gets all |
-| `link` | `{ kind: "tenant-path", path: "/offer/<offerId>/cat/<catId>" }` |
-| `matching` | merge order in `docs/architecture.md` |
-| `availability`/`ordering`/`redemption` | absent (listed-only platform) |
+| v2                                     | from                                                                  |
+| -------------------------------------- | --------------------------------------------------------------------- |
+| `id`                                   | `benefitsatwork:<offerId>`                                            |
+| `merchant.name` / `title`              | card name (title = name until detail text is parsed)                  |
+| `merchant.logoUrl`                     | card logo (https, `cdn.mitarbeiterangebote.de`)                       |
+| `benefit`, `summary`                   | detail page (Phase 2)                                                 |
+| `categories`                           | Dutch category label(s); an offer seen in several categories gets all |
+| `link`                                 | `{ kind: "tenant-path", path: "/offer/<offerId>/cat/<catId>" }`       |
+| `matching`                             | merge order in `docs/architecture.md`                                 |
+| `availability`/`ordering`/`redemption` | absent (listed-only platform)                                         |

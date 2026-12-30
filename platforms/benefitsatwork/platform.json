@@ -1,0 +1,37 @@
+{
+  "id": "benefitsatwork",
+  "adapter": "tenant-path@1",
+  "kind": "employer",
+  "countries": ["BE"],
+  "name": { "nl": "Benefits@Work", "fr": "Benefits@Work", "en": "Benefits@Work", "de": "Benefits@Work" },
+  "description": {
+    "nl": "Personeelsvoordelen via het Benefits@Work-portaal van je werkgever.",
+    "fr": "Avantages du personnel via le portail Benefits@Work de votre employeur.",
+    "en": "Employee benefits through your employer's Benefits@Work portal.",
+    "de": "Mitarbeitervorteile über das Benefits@Work-Portal Ihres Arbeitgebers."
+  },
+  "accentColor": "#c8954f",
+  "settings": [
+    {
+      "key": "tenant",
+      "type": "subdomain",
+      "required": true,
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "maxLength": 63,
+      "label": {
+        "nl": "Bedrijfssubdomein",
+        "fr": "Sous-domaine de l'entreprise",
+        "en": "Company subdomain",
+        "de": "Firmen-Subdomain"
+      },
+      "help": {
+        "nl": "Het deel vóór .benefitsatwork.be in de adresbalk, bijvoorbeeld 'mijnbedrijf'.",
+        "fr": "La partie avant .benefitsatwork.be dans la barre d'adresse, par exemple « monentreprise ».",
+        "en": "The part before .benefitsatwork.be in the address bar, for example 'mycompany'.",
+        "de": "Der Teil vor .benefitsatwork.be in der Adressleiste, zum Beispiel „meinefirma“."
+      }
+    }
+  ],
+  "link": { "kind": "tenant-path", "hostTemplate": "{tenant}.benefitsatwork.be" },
+  "sourceLanguage": "nl"
+}

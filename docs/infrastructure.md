@@ -4,31 +4,31 @@
 
 ## Overview
 
-| Piece | Where | Name / value |
-|---|---|---|
-| Worker image | GHCR, built by `.github/workflows/backend-image.yml` | `ghcr.io/qinclaes/benefits-scanner-worker:<sha>` (private) |
-| Worker app | Coolify, server `contabo-worker` (same host as n8n) | app `benefits-scanner-worker`, project `Benefits Scanner`, env `production` |
-| State volume | Coolify persistent volume | mounted at `/data` (`state.db`, `raw/`) |
-| Public feeds | Cloudflare R2 bucket `benefits-scanner-feeds` | custom domain `feeds.qinclaes.dev` (zone `qinclaes.dev` is on Cloudflare) |
-| Private state | R2 bucket `benefits-scanner-state` | `litestream/` (DB replica), `raw/` (evidence backup, 90-day lifecycle) |
-| Secrets | 1Password environment `benefits-scanner` | synced to Coolify env vars |
-| Alerts | n8n workflow "Benefits Scanner — Alerts" | Webhook (secret path + header token) → Email |
+| Piece         | Where                                                | Name / value                                                                |
+| ------------- | ---------------------------------------------------- | --------------------------------------------------------------------------- |
+| Worker image  | GHCR, built by `.github/workflows/backend-image.yml` | `ghcr.io/qinclaes/benefits-scanner-worker:<sha>` (private)                  |
+| Worker app    | Coolify, server `contabo-worker` (same host as n8n)  | app `benefits-scanner-worker`, project `Benefits Scanner`, env `production` |
+| State volume  | Coolify persistent volume                            | mounted at `/data` (`state.db`, `raw/`)                                     |
+| Public feeds  | Cloudflare R2 bucket `benefits-scanner-feeds`        | custom domain `feeds.qinclaes.dev` (zone `qinclaes.dev` is on Cloudflare)   |
+| Private state | R2 bucket `benefits-scanner-state`                   | `litestream/` (DB replica), `raw/` (evidence backup, 90-day lifecycle)      |
+| Secrets       | 1Password environment `benefits-scanner`             | synced to Coolify env vars                                                  |
+| Alerts        | n8n workflow "Benefits Scanner — Alerts"             | Webhook (secret path + header token) → Email                                |
 
 ## Environment variables (`.env.example`)
 
-| Var | Purpose |
-|---|---|
-| `DATA_DIR` | `/data` |
-| `BENEFITSATWORK_EMAIL`, `BENEFITSATWORK_PASSWORD` | B@W login (owner's account) |
-| `BENEFITSATWORK_HOST` | e.g. `https://<owner-tenant>.benefitsatwork.be` (scrape host only; never published) |
-| `LLM_BASE_URL`, `LLM_API_KEY` | OpenAI-compatible gateway |
-| `AI_SUGGEST_MODELS`, `AI_VERIFY_MODEL`, `AI_TRANSLATE_MODEL` | gateway model IDs |
-| `AI_MAX_CALLS_PER_RUN` | default 400 |
-| `R2_ACCOUNT_ID`, `R2_FEEDS_BUCKET`, `R2_FEEDS_ACCESS_KEY_ID`, `R2_FEEDS_SECRET_ACCESS_KEY` | feed upload (Object Read & Write on feeds bucket only) |
-| `R2_STATE_BUCKET`, `R2_STATE_ACCESS_KEY_ID`, `R2_STATE_SECRET_ACCESS_KEY` | Litestream + raw backup (state bucket only) |
-| `ALERT_WEBHOOK_URL`, `ALERT_WEBHOOK_TOKEN` | n8n alert webhook |
-| `PUBLIC_BASE_URL` | `https://feeds.qinclaes.dev` |
-| `UPLOAD` | `r2` \| `none` (local dev writes `dist/feeds/` only) |
+| Var                                                                                        | Purpose                                                                             |
+| ------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- |
+| `DATA_DIR`                                                                                 | `/data`                                                                             |
+| `BENEFITSATWORK_EMAIL`, `BENEFITSATWORK_PASSWORD`                                          | B@W login (owner's account)                                                         |
+| `BENEFITSATWORK_HOST`                                                                      | e.g. `https://<owner-tenant>.benefitsatwork.be` (scrape host only; never published) |
+| `LLM_BASE_URL`, `LLM_API_KEY`                                                              | OpenAI-compatible gateway                                                           |
+| `AI_SUGGEST_MODELS`, `AI_VERIFY_MODEL`, `AI_TRANSLATE_MODEL`                               | gateway model IDs                                                                   |
+| `AI_MAX_CALLS_PER_RUN`                                                                     | default 400                                                                         |
+| `R2_ACCOUNT_ID`, `R2_FEEDS_BUCKET`, `R2_FEEDS_ACCESS_KEY_ID`, `R2_FEEDS_SECRET_ACCESS_KEY` | feed upload (Object Read & Write on feeds bucket only)                              |
+| `R2_STATE_BUCKET`, `R2_STATE_ACCESS_KEY_ID`, `R2_STATE_SECRET_ACCESS_KEY`                  | Litestream + raw backup (state bucket only)                                         |
+| `ALERT_WEBHOOK_URL`, `ALERT_WEBHOOK_TOKEN`                                                 | n8n alert webhook                                                                   |
+| `PUBLIC_BASE_URL`                                                                          | `https://feeds.qinclaes.dev`                                                        |
+| `UPLOAD`                                                                                   | `r2` \| `none` (local dev writes `dist/feeds/` only)                                |
 
 ## Container
 
@@ -45,12 +45,12 @@
 
 ## Schedules (Europe/Brussels)
 
-| Task | Cron | Command |
-|---|---|---|
-| benefitsatwork | `0 4 * * 0` | `run --platform=benefitsatwork` |
-| cera | `30 4 * * *` | `run --platform=cera` (adapter decides what is due) |
-| publish-all | `30 5 * * *` | `publish --all` (includes empty energy feeds, refreshes index health) |
-| prune | `0 6 * * *` | `prune` |
+| Task           | Cron         | Command                                                               |
+| -------------- | ------------ | --------------------------------------------------------------------- |
+| benefitsatwork | `0 4 * * 0`  | `run --platform=benefitsatwork`                                       |
+| cera           | `30 4 * * *` | `run --platform=cera` (adapter decides what is due)                   |
+| publish-all    | `30 5 * * *` | `publish --all` (includes empty energy feeds, refreshes index health) |
+| prune          | `0 6 * * *`  | `prune`                                                               |
 
 Check whether Coolify cron is evaluated in UTC; if so, convert (and note DST) or use Plan B.
 
@@ -73,19 +73,20 @@ success), and weekly digest. n8n workflow: Webhook (header auth) → format → 
 
 Live n8n workflows today (instance `https://n8n.qinclaes.dev`):
 
-| ID | Name | State |
-|---|---|---|
-| `NFJp7ok1KAJiATza` | Benefits@Work — Scraper (weekly) | active |
-| `hZ8RXCqu0NkYblga` | Benefits@Work — AI domain enrichment | active (sub-workflow) |
-| `0s5zRkxl2B0wbtbp` | Benefits@Work — Publish Webhook (`/webhook/benefits-partners`) | active |
-| `AoglmuWKfA0LOhNq` | Cera — Retrieve deals and magazines | active |
-| `k2vXTEmh2IqBF7h1` | Cera — Public benefits feed (`/webhook/cera-benefits-v1`) | active |
-| `5CBHoeibUUNhUAO8` | Cera — Setup isolated storage | inactive, must never run again |
+| ID                 | Name                                                           | State                          |
+| ------------------ | -------------------------------------------------------------- | ------------------------------ |
+| `NFJp7ok1KAJiATza` | Benefits@Work — Scraper (weekly)                               | active                         |
+| `hZ8RXCqu0NkYblga` | Benefits@Work — AI domain enrichment                           | active (sub-workflow)          |
+| `0s5zRkxl2B0wbtbp` | Benefits@Work — Publish Webhook (`/webhook/benefits-partners`) | active                         |
+| `AoglmuWKfA0LOhNq` | Cera — Retrieve deals and magazines                            | active                         |
+| `k2vXTEmh2IqBF7h1` | Cera — Public benefits feed (`/webhook/cera-benefits-v1`)      | active                         |
+| `5CBHoeibUUNhUAO8` | Cera — Setup isolated storage                                  | inactive, must never run again |
 
 Data Tables: B@W `partners` `AszlR72OLpvemUAf`; Cera `cera_runtime_v1` `x0MASEJ6JQMvC7WT`
 (+ historical `XjPWDAt446Kz9VAu`).
 
 Steps (user decision: immediate cutover, old installs go stale):
+
 1. Before Phase 2 import: **read-only** export of `AszlR72OLpvemUAf` (`offer_id`, `name`, `domains_manual`,
    `domains_auto`, `status`) → merge `domains_manual` into `platforms/benefitsatwork/overrides.json`;
    keep `domains_auto` only as a benchmark/diff reference (not committed if it contains nothing curated).

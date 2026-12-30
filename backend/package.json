@@ -1,0 +1,14 @@
+{
+  "name": "@benefits-scanner/backend",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@benefits-scanner/matching": "*",
+    "@benefits-scanner/schema": "*"
+  },
+  "exports": {
+    "./contract": "./src/contract.ts",
+    "./ai-contract": "./src/ai-contract.ts"
+  }
+}

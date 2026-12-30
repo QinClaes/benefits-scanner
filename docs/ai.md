@@ -19,11 +19,11 @@ All AI runs on the backend only. The extension never calls a model.
 
 Available to the owner: Haiku 5.5, Sonnet 5.5, Gemini 3.7 Flash, GPT 6 family.
 
-| Task | Initial choice | Why |
-|---|---|---|
-| Domain suggestion | **Sonnet 5.5** + **Gemini 3.7 Flash** (two independent suggesters, union of candidates) | Brand/TLD knowledge benefits from a strong model; a second, different model family raises recall |
-| Domain verification (judge) | **Haiku 5.5** using fetched page evidence | Fast, cheap, only judges given evidence (title, meta, visible brand text) |
-| Offer translation nl → fr/en/de | **Sonnet 5.5** | Quality on conditions/legal wording matters most |
+| Task                            | Initial choice                                                                          | Why                                                                                              |
+| ------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| Domain suggestion               | **Sonnet 5.5** + **Gemini 3.7 Flash** (two independent suggesters, union of candidates) | Brand/TLD knowledge benefits from a strong model; a second, different model family raises recall |
+| Domain verification (judge)     | **Haiku 5.5** using fetched page evidence                                               | Fast, cheap, only judges given evidence (title, meta, visible brand text)                        |
+| Offer translation nl → fr/en/de | **Sonnet 5.5**                                                                          | Quality on conditions/legal wording matters most                                                 |
 
 Final choice is made by `cli ai-benchmark` against a **golden set** (≥ 60 offers): B@W curated overrides
 (with evidence) + Cera reviewed identities + known negatives (intermediaries, regional businesses without

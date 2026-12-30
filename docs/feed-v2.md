@@ -51,18 +51,28 @@ A bundled platform absent from the index is shown with "no data yet".
 ```jsonc
 {
   "id": "benefitsatwork",
-  "adapter": "tenant-path@1",                 // or "absolute-link@1"
-  "kind": "employer",                         // employer | membership | energy | other
+  "adapter": "tenant-path@1", // or "absolute-link@1"
+  "kind": "employer", // employer | membership | energy | other
   "countries": ["BE"],
   "name": { "nl": "Benefits@Work", "fr": "Benefits@Work", "en": "Benefits@Work", "de": "Benefits@Work" },
   "description": { "nl": "…", "fr": "…", "en": "…", "de": "…" },
   "accentColor": "#dbb17f",
-  "logo": "logo.svg",                         // optional, bundled
+  "logo": "logo.svg", // optional, bundled
   "settings": [
-    { "key": "tenant", "type": "subdomain", "required": true,
-      "pattern": "^[a-z0-9][a-z0-9-]*$", "maxLength": 63,
-      "label": { "nl": "Bedrijfssubdomein", "fr": "Sous-domaine de l'entreprise", "en": "Company subdomain", "de": "Firmen-Subdomain" },
-      "help":  { "nl": "Het deel vóór .benefitsatwork.be, bv. 'mijnbedrijf'", "…": "…" } }
+    {
+      "key": "tenant",
+      "type": "subdomain",
+      "required": true,
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "maxLength": 63,
+      "label": {
+        "nl": "Bedrijfssubdomein",
+        "fr": "Sous-domaine de l'entreprise",
+        "en": "Company subdomain",
+        "de": "Firmen-Subdomain"
+      },
+      "help": { "nl": "Het deel vóór .benefitsatwork.be, bv. 'mijnbedrijf'", "…": "…" }
+    }
   ],
   "link": { "kind": "tenant-path", "hostTemplate": "{tenant}.benefitsatwork.be" },
   // absolute-link@1: { "kind": "absolute", "allowedOrigins": ["https://voordelen.cera.coop", "https://www.cera.coop"] }
@@ -95,43 +105,50 @@ Initial descriptors: `benefitsatwork` (tenant-path), `cera` (absolute), `eneco`,
 
 ```jsonc
 {
-  "id": "cera:sku:0116a1bd4d105b3f53d5e9184d4257ec",  // "<platformId>:<local id>", ^[a-z0-9][a-zA-Z0-9._:-]{2,159}$
-  "merchant": { "name": "Foot Locker", "logoUrl": null },   // logoUrl https only, optional
+  "id": "cera:sku:0116a1bd4d105b3f53d5e9184d4257ec", // "<platformId>:<local id>", ^[a-z0-9][a-zA-Z0-9._:-]{2,159}$
+  "merchant": { "name": "Foot Locker", "logoUrl": null }, // logoUrl https only, optional
   "title": "Foot Locker: 15% korting",
-  "benefit": "15% korting",                     // short, shown in toast
-  "summary": "…",                               // ≤ 3000 chars, plain text
-  "type": "discount",                           // voucher|discount|ticket|product|booking|competition|service|other
+  "benefit": "15% korting", // short, shown in toast
+  "summary": "…", // ≤ 3000 chars, plain text
+  "type": "discount", // voucher|discount|ticket|product|booking|competition|service|other
   "categories": ["Mode"],
   "link": { "kind": "absolute", "url": "https://voordelen.cera.coop/foot-locker-1" },
-          // or { "kind": "tenant-path", "path": "/offer/10001/cat/35" }  (must start with "/")
+  // or { "kind": "tenant-path", "path": "/offer/10001/cat/35" }  (must start with "/")
   "matching": [
-    { "hostname": "footlocker.be", "includeSubdomains": false,
-      "relationship": "merchant",               // merchant | direct_platform_benefit
-      "basis": "reviewed" }                     // scraped | manual | reviewed | ai_verified  (internal; never shown in UI)
+    {
+      "hostname": "footlocker.be",
+      "includeSubdomains": false,
+      "relationship": "merchant", // merchant | direct_platform_benefit
+      "basis": "reviewed"
+    } // scraped | manual | reviewed | ai_verified  (internal; never shown in UI)
   ],
-  "redemption": {                               // optional block
-    "channels": ["in_store"],                   // online | in_store | other | unknown
+  "redemption": {
+    // optional block
+    "channels": ["in_store"], // online | in_store | other | unknown
     "countries": ["BE"],
-    "steps": [], "restrictions": ["Alleen in Belgische winkels"],
-    "expiresOn": null                           // voucher redemption expiry (PlainDate) — distinct from ordering end
+    "steps": [],
+    "restrictions": ["Alleen in Belgische winkels"],
+    "expiresOn": null // voucher redemption expiry (PlainDate) — distinct from ordering end
   },
-  "ordering": { "startDate": null, "endDate": "2026-12-31", "timeZone": "Europe/Brussels" },  // optional
-  "availability": {                             // optional; absent = "listed" (no availability claim)
-    "ordering": "unknown",                      // open | closed | unknown
-    "stock": "unknown",                         // in_stock | sold_out | unknown
-    "verification": "unconfirmed",              // verified | unconfirmed
+  "ordering": { "startDate": null, "endDate": "2026-12-31", "timeZone": "Europe/Brussels" }, // optional
+  "availability": {
+    // optional; absent = "listed" (no availability claim)
+    "ordering": "unknown", // open | closed | unknown
+    "stock": "unknown", // in_stock | sold_out | unknown
+    "verification": "unconfirmed", // verified | unconfirmed
     "checkedAt": null,
     "reason": "Catalogus bevestigt geen bestelbaarheid."
   },
-  "eligibility": [],                            // optional, plain text
-  "practical": [ { "kind": "dates", "text": "…" } ],   // optional: dates | delivery | location
-  "sources": [ { "type": "catalogue", "url": "https://…", "checkedAt": "…" } ],  // provenance (optional for listed-only platforms)
+  "eligibility": [], // optional, plain text
+  "practical": [{ "kind": "dates", "text": "…" }], // optional: dates | delivery | location
+  "sources": [{ "type": "catalogue", "url": "https://…", "checkedAt": "…" }], // provenance (optional for listed-only platforms)
   "firstSeenAt": "2026-12-03T19:01:41Z",
-  "contentHash": "sha256…"                      // hash of translatable text; overlays key on it
+  "contentHash": "sha256…" // hash of translatable text; overlays key on it
 }
 ```
 
 Rules:
+
 - `verification: "verified"` requires `checkedAt` < 48 h old at display time to produce positive
   "orderable" wording; otherwise UI shows neutral wording. Platforms without the block are "listed".
 - `link.kind` must match the platform descriptor's `link.kind`; absolute URLs must be within the
@@ -144,11 +161,24 @@ Rules:
 
 ```jsonc
 {
-  "schemaVersion": 1, "platformId": "cera", "language": "en", "sourceSnapshotId": "cera-…",
-  "generatedAt": "…", "machineTranslated": true, "model": "…",
+  "schemaVersion": 1,
+  "platformId": "cera",
+  "language": "en",
+  "sourceSnapshotId": "cera-…",
+  "generatedAt": "…",
+  "machineTranslated": true,
+  "model": "…",
   "offers": {
-    "cera:sku:0116…": { "contentHash": "sha256…", "title": "…", "benefit": "…", "summary": "…",
-                        "restrictions": ["…"], "steps": ["…"], "eligibility": ["…"], "practical": ["…"] }
+    "cera:sku:0116…": {
+      "contentHash": "sha256…",
+      "title": "…",
+      "benefit": "…",
+      "summary": "…",
+      "restrictions": ["…"],
+      "steps": ["…"],
+      "eligibility": ["…"],
+      "practical": ["…"]
+    }
   }
 }
 ```

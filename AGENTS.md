@@ -23,26 +23,26 @@ Status: **planning complete, build not started.** See `docs/PLAN.md` § Status.
 
 ## Fixed decisions (do not re-litigate without the user)
 
-| Topic | Decision |
-|---|---|
-| Name | Benefits Scanner (`benefits-scanner`), private GitHub repo `QinClaes/benefits-scanner` |
-| History | Fresh repo. Do not reference or link previous prototype repositories in this repo. |
-| Language/tooling | TypeScript, npm workspaces, esbuild, Node 24 (`node --test`, native type stripping, `node:sqlite`) |
-| Browsers | Chrome/Chromium 120+, Firefox desktop 140+. One codebase, two generated manifests. |
-| Distribution | Private / load-unpacked + unsigned XPI via GitHub Releases. No store submission. |
-| Branding | Neutral own brand. Platforms only get small accent colours/logos inside the UI. |
-| UI languages | nl, fr, en, de — **all hand-written**, no machine-translated UI. Default = browser language, else English. |
-| Offer content | Scraped in **Dutch only** (one version per platform). Optional user setting "translate offers" uses backend LLM translations, marked as automatically translated, with link to original. |
-| Backend | Node worker container on **Coolify**, **per-platform scheduled tasks**. n8n is used **only** for failure alerts (webhook → email). |
-| Storage | **SQLite** (`node:sqlite`, WAL) on a Coolify volume, **Litestream** → private R2 bucket. Raw responses of last N=5 runs per platform kept on volume (+R2 backup). Curated data in Git. |
-| Feeds | Static JSON on **Cloudflare R2** behind `feeds.qinclaes.dev` (`qinclaes.dev` is on Cloudflare). Worker uploads with a scoped R2 S3 token. |
-| Secrets | 1Password environment → Coolify env vars. Never in Git. |
-| AI | Backend only. Adds missing merchant domains (national TLDs, rebrands, missing mappings) so no deal is missed, after automatic live verification. **No toggle and no visible provenance labels in the extension.** Hash-cached. Models: see `docs/ai.md`. |
-| Matching | All matches from all enabled platforms are shown, grouped by platform. Shared intermediaries (ticketing, booking, payment, social) never count as a merchant. |
-| Toast | User setting: every visit (default) · once per site per day · badge only. |
-| Benefits@Work | One catalogue for all companies. Scraped with the owner's account; feed is public. Subdomain is purely for the deep link. |
-| Energy platforms | Eneco, Engie, Luminus are listed in the extension like working platforms; their feeds are simply empty until scrapers exist. Scraping them is out of scope for now. |
-| Migration | Immediate cutover. Old n8n workflows/feeds get switched off; old installed extensions are left alone (they go stale). No data import from old extensions. |
+| Topic            | Decision                                                                                                                                                                                                                                                 |
+| ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Name             | Benefits Scanner (`benefits-scanner`), private GitHub repo `QinClaes/benefits-scanner`                                                                                                                                                                   |
+| History          | Fresh repo. Do not reference or link previous prototype repositories in this repo.                                                                                                                                                                       |
+| Language/tooling | TypeScript, npm workspaces, esbuild, Node 24 (`node --test`, native type stripping, `node:sqlite`)                                                                                                                                                       |
+| Browsers         | Chrome/Chromium 120+, Firefox desktop 140+. One codebase, two generated manifests.                                                                                                                                                                       |
+| Distribution     | Private / load-unpacked + unsigned XPI via GitHub Releases. No store submission.                                                                                                                                                                         |
+| Branding         | Neutral own brand. Platforms only get small accent colours/logos inside the UI.                                                                                                                                                                          |
+| UI languages     | nl, fr, en, de — **all hand-written**, no machine-translated UI. Default = browser language, else English.                                                                                                                                               |
+| Offer content    | Scraped in **Dutch only** (one version per platform). Optional user setting "translate offers" uses backend LLM translations, marked as automatically translated, with link to original.                                                                 |
+| Backend          | Node worker container on **Coolify**, **per-platform scheduled tasks**. n8n is used **only** for failure alerts (webhook → email).                                                                                                                       |
+| Storage          | **SQLite** (`node:sqlite`, WAL) on a Coolify volume, **Litestream** → private R2 bucket. Raw responses of last N=5 runs per platform kept on volume (+R2 backup). Curated data in Git.                                                                   |
+| Feeds            | Static JSON on **Cloudflare R2** behind `feeds.qinclaes.dev` (`qinclaes.dev` is on Cloudflare). Worker uploads with a scoped R2 S3 token.                                                                                                                |
+| Secrets          | 1Password environment → Coolify env vars. Never in Git.                                                                                                                                                                                                  |
+| AI               | Backend only. Adds missing merchant domains (national TLDs, rebrands, missing mappings) so no deal is missed, after automatic live verification. **No toggle and no visible provenance labels in the extension.** Hash-cached. Models: see `docs/ai.md`. |
+| Matching         | All matches from all enabled platforms are shown, grouped by platform. Shared intermediaries (ticketing, booking, payment, social) never count as a merchant.                                                                                            |
+| Toast            | User setting: every visit (default) · once per site per day · badge only.                                                                                                                                                                                |
+| Benefits@Work    | One catalogue for all companies. Scraped with the owner's account; feed is public. Subdomain is purely for the deep link.                                                                                                                                |
+| Energy platforms | Eneco, Engie, Luminus are listed in the extension like working platforms; their feeds are simply empty until scrapers exist. Scraping them is out of scope for now.                                                                                      |
+| Migration        | Immediate cutover. Old n8n workflows/feeds get switched off; old installed extensions are left alone (they go stale). No data import from old extensions.                                                                                                |
 
 ## Non-negotiable contracts
 
@@ -94,18 +94,18 @@ must never import `platforms/*/ingest/**`, `backend/**` or `node:*`.
 
 ## Docs index
 
-| File | Content |
-|---|---|
-| `docs/PLAN.md` | Phased build plan, task checklist, open questions, status |
-| `docs/architecture.md` | System overview, data flow, component responsibilities |
-| `docs/feed-v2.md` | Index + per-platform feed + translation overlay contracts |
-| `docs/database.md` | SQLite schema, retention, backup, migrations |
-| `docs/scraping.md` | Platform adapter contract, runner guarantees, stability/perf rules |
-| `docs/ai.md` | Domain enrichment + verification + translation, models, caching |
-| `docs/extension.md` | Extension modules, storage keys, permissions, UX rules |
-| `docs/i18n.md` | UI languages, message catalogues, offer-translation display |
+| File                     | Content                                                                       |
+| ------------------------ | ----------------------------------------------------------------------------- |
+| `docs/PLAN.md`           | Phased build plan, task checklist, open questions, status                     |
+| `docs/architecture.md`   | System overview, data flow, component responsibilities                        |
+| `docs/feed-v2.md`        | Index + per-platform feed + translation overlay contracts                     |
+| `docs/database.md`       | SQLite schema, retention, backup, migrations                                  |
+| `docs/scraping.md`       | Platform adapter contract, runner guarantees, stability/perf rules            |
+| `docs/ai.md`             | Domain enrichment + verification + translation, models, caching               |
+| `docs/extension.md`      | Extension modules, storage keys, permissions, UX rules                        |
+| `docs/i18n.md`           | UI languages, message catalogues, offer-translation display                   |
 | `docs/infrastructure.md` | Coolify, R2, DNS, 1Password, Litestream, alerts, cutover of old n8n resources |
-| `docs/platforms/*.md` | Per-platform source knowledge (endpoints, parsing, quirks, schedules) |
+| `docs/platforms/*.md`    | Per-platform source knowledge (endpoints, parsing, quirks, schedules)         |
 
 ## Working rules
 

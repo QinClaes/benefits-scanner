@@ -7,28 +7,32 @@ Each platform lives in `platforms/<id>/ingest/` and implements one adapter. The 
 
 ```ts
 export interface PlatformAdapter {
-  id: string;                       // matches platform.json id
-  version: string;                  // bump when parsing/normalisation changes → triggers reprocess
-  origins: string[];                // exact HTTPS origins the transport may contact
-  budgets: { maxRequests: number; maxBytes: number; maxDurationMs: number;
-             perOrigin: { concurrency: number; minIntervalMs: number } };
-  sources(ctx: PlanContext): SourcePlan[];          // which sources are due (uses source_schedule)
-  run(ctx: RunContext): Promise<AdapterResult>;      // discovery + fetch + parse + normalise
+  id: string; // matches platform.json id
+  version: string; // bump when parsing/normalisation changes → triggers reprocess
+  origins: string[]; // exact HTTPS origins the transport may contact
+  budgets: {
+    maxRequests: number;
+    maxBytes: number;
+    maxDurationMs: number;
+    perOrigin: { concurrency: number; minIntervalMs: number };
+  };
+  sources(ctx: PlanContext): SourcePlan[]; // which sources are due (uses source_schedule)
+  run(ctx: RunContext): Promise<AdapterResult>; // discovery + fetch + parse + normalise
 }
 
 interface RunContext {
-  http: Transport;                  // the ONLY network access; enforces origins/budgets/caching/archiving
-  secrets: Record<string, string>;  // only the keys this adapter declared
-  previous: PreviousState;          // last good offers (for incremental fetching), http_cache lookups
-  log: Logger;                      // structured; never log secrets/cookies/bodies
+  http: Transport; // the ONLY network access; enforces origins/budgets/caching/archiving
+  secrets: Record<string, string>; // only the keys this adapter declared
+  previous: PreviousState; // last good offers (for incremental fetching), http_cache lookups
+  log: Logger; // structured; never log secrets/cookies/bodies
   now: () => Temporal.Instant;
   signal: AbortSignal;
 }
 
 interface AdapterResult {
-  offers: NormalizedOffer[];        // without AI domains; scraped domains carry basis "scraped"
+  offers: NormalizedOffer[]; // without AI domains; scraped domains carry basis "scraped"
   coverage: { sourceKey: string; status: 'ok' | 'degraded' | 'failed'; note?: string }[];
-  stats: Record<string, number>;    // e.g. per-category counts
+  stats: Record<string, number>; // e.g. per-category counts
   expected?: { minOffers?: number; categories?: Record<string, number> };
 }
 ```

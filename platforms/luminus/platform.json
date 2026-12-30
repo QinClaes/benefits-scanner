@@ -1,0 +1,25 @@
+{
+  "id": "luminus",
+  "adapter": "absolute-link@1",
+  "kind": "energy",
+  "countries": ["BE"],
+  "name": {
+    "nl": "Luminus",
+    "fr": "Luminus",
+    "en": "Luminus",
+    "de": "Luminus"
+  },
+  "description": {
+    "nl": "Klantenvoordelen van energieleverancier Luminus.",
+    "fr": "Avantages clients du fournisseur d'énergie Luminus.",
+    "en": "Customer benefits from energy supplier Luminus.",
+    "de": "Kundenvorteile des Energieversorgers Luminus."
+  },
+  "accentColor": "#ff6a13",
+  "settings": [],
+  "link": {
+    "kind": "absolute",
+    "allowedOrigins": []
+  },
+  "sourceLanguage": "nl"
+}

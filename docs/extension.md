@@ -37,15 +37,15 @@ extension/src/
 
 ## Storage (`chrome.storage.local`, versioned keys)
 
-| Key | Content |
-|---|---|
-| `settings.v1` | `{ enabledPlatforms: string[], platformSettings: { [id]: {...} }, uiLanguage: 'auto'|'nl'|'fr'|'en'|'de', toastMode: 'every_visit'|'daily'|'badge_only', translateOffers: boolean, onboardingDone: boolean }` |
-| `index.v1` | last validated index + ETag + receivedAt |
-| `feed.v1.<platformId>` | validated feed + ETag + sha256 + receivedAt |
-| `overlay.v1.<platformId>.<lang>` | validated overlay |
-| `saved.v1` | `string[]` of offer ids (prefixed with platform id) |
-| `syncStatus.v1` | per platform: lastAttemptAt, lastSuccessAt, error code |
-| `toastSeen.v1` | `{ [hostname]: dateString }` for "daily" mode; pruned after 7 days |
+| Key                              | Content                                                                              |
+| -------------------------------- | ------------------------------------------------------------------------------------ |
+| `settings.v1`                    | `{ enabledPlatforms: string[], platformSettings: { [id]: {...} }, uiLanguage: 'auto' | 'nl' | 'fr' | 'en' | 'de', toastMode: 'every_visit' | 'daily' | 'badge_only', translateOffers: boolean, onboardingDone: boolean }` |
+| `index.v1`                       | last validated index + ETag + receivedAt                                             |
+| `feed.v1.<platformId>`           | validated feed + ETag + sha256 + receivedAt                                          |
+| `overlay.v1.<platformId>.<lang>` | validated overlay                                                                    |
+| `saved.v1`                       | `string[]` of offer ids (prefixed with platform id)                                  |
+| `syncStatus.v1`                  | per platform: lastAttemptAt, lastSuccessAt, error code                               |
+| `toastSeen.v1`                   | `{ [hostname]: dateString }` for "daily" mode; pruned after 7 days                   |
 
 `chrome.storage.session`: per-tab dismissals and last evaluated host. `unlimitedStorage` is requested
 because several feeds together may exceed the 10 MiB default.

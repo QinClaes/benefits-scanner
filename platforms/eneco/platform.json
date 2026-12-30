@@ -1,0 +1,25 @@
+{
+  "id": "eneco",
+  "adapter": "absolute-link@1",
+  "kind": "energy",
+  "countries": ["BE"],
+  "name": {
+    "nl": "Eneco",
+    "fr": "Eneco",
+    "en": "Eneco",
+    "de": "Eneco"
+  },
+  "description": {
+    "nl": "Klantenvoordelen van energieleverancier Eneco.",
+    "fr": "Avantages clients du fournisseur d'énergie Eneco.",
+    "en": "Customer benefits from energy supplier Eneco.",
+    "de": "Kundenvorteile des Energieversorgers Eneco."
+  },
+  "accentColor": "#00a651",
+  "settings": [],
+  "link": {
+    "kind": "absolute",
+    "allowedOrigins": []
+  },
+  "sourceLanguage": "nl"
+}

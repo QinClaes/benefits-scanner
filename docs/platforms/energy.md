@@ -4,11 +4,11 @@ Status: **descriptor + empty feed only.** Scraping is out of scope for now (user
 They are listed in the extension like normal platforms; their feed has `offers: []` and
 `health.status: "empty"`, and the UI says "no offers yet".
 
-| id | Name | Expected programme (to research later) |
-|---|---|---|
-| `eneco` | Eneco | customer benefits / loyalty offers |
-| `engie` | Engie | customer advantages programme |
-| `luminus` | Luminus | customer advantages programme |
+| id        | Name    | Expected programme (to research later) |
+| --------- | ------- | -------------------------------------- |
+| `eneco`   | Eneco   | customer benefits / loyalty offers     |
+| `engie`   | Engie   | customer advantages programme          |
+| `luminus` | Luminus | customer advantages programme          |
 
 Descriptor: `kind: "energy"`, `countries: ["BE"]`, `adapter: "absolute-link@1"`, `allowedOrigins: []`
 (filled when a scraper is built — an empty list means no offer link can pass the policy, which is fine

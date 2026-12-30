@@ -1,0 +1,14 @@
+{
+  "name": "@benefits-scanner/extension",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@benefits-scanner/matching": "*",
+    "@benefits-scanner/schema": "*"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "jsdom": "^31.3.0"
+  }
+}

@@ -1,24 +1,24 @@
 # Platform: Cera
 
-| | |
-|---|---|
-| id | `cera` |
-| kind | membership (Cera cooperative, Belgium) |
-| adapter (client) | `absolute-link@1`, allowed origins `https://voordelen.cera.coop`, `https://www.cera.coop`, `https://magazines.cera.coop` |
-| user setting | none |
-| access | public, signed-out data only; no login, no cookies |
-| source language | nl only (store view `nl`) |
-| last known inventory | 93 SKU products + 71 source-only references = 164 records; 130 with a reviewed website (148 hosts); all `unconfirmed` |
+|                      |                                                                                                                          |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| id                   | `cera`                                                                                                                   |
+| kind                 | membership (Cera cooperative, Belgium)                                                                                   |
+| adapter (client)     | `absolute-link@1`, allowed origins `https://voordelen.cera.coop`, `https://www.cera.coop`, `https://magazines.cera.coop` |
+| user setting         | none                                                                                                                     |
+| access               | public, signed-out data only; no login, no cookies                                                                       |
+| source language      | nl only (store view `nl`)                                                                                                |
+| last known inventory | 93 SKU products + 71 source-only references = 164 records; 130 with a reviewed website (148 hosts); all `unconfirmed`    |
 
 ## Sources and schedule (Europe/Brussels; missed slots stay due until success)
 
-| source_key | What | Due |
-|---|---|---|
-| `webshop` | Adobe Commerce catalogue GraphQL (category + public search) | every 7 days |
-| `sitemap` | `https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml` | with webshop; **currently 403 from server** → degraded, not a failure |
-| `CeraSelect` | magazine editions under `https://magazines.cera.coop/CeraSelect/NL/…` | slots 31 March and 30 September |
-| `Enjoy` | editions under `https://magazines.cera.coop/Enjoy/NL/…` | slot 31 May |
-| magazine index | `https://www.cera.coop/nl/particulieren/genieten-van-voordelen/magazines` | fetched when any magazine family is due |
+| source_key     | What                                                                      | Due                                                                   |
+| -------------- | ------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| `webshop`      | Adobe Commerce catalogue GraphQL (category + public search)               | every 7 days                                                          |
+| `sitemap`      | `https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml`                | with webshop; **currently 403 from server** → degraded, not a failure |
+| `CeraSelect`   | magazine editions under `https://magazines.cera.coop/CeraSelect/NL/…`     | slots 31 March and 30 September                                       |
+| `Enjoy`        | editions under `https://magazines.cera.coop/Enjoy/NL/…`                   | slot 31 May                                                           |
+| magazine index | `https://www.cera.coop/nl/particulieren/genieten-van-voordelen/magazines` | fetched when any magazine family is due                               |
 
 Only CeraSelect and ENJOY are allowed families (CeraScoop, Engage etc. are excluded by user policy).
 

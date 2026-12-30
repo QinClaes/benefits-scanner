@@ -1,0 +1,20 @@
+{
+  "id": "cera",
+  "adapter": "absolute-link@1",
+  "kind": "membership",
+  "countries": ["BE"],
+  "name": { "nl": "Cera", "fr": "Cera", "en": "Cera", "de": "Cera" },
+  "description": {
+    "nl": "Ledenvoordelen voor vennoten van de coöperatie Cera.",
+    "fr": "Avantages réservés aux associés de la coopérative Cera.",
+    "en": "Member benefits for shareholders of the Cera cooperative.",
+    "de": "Mitgliedervorteile für Anteilseigner der Genossenschaft Cera."
+  },
+  "accentColor": "#e2001a",
+  "settings": [],
+  "link": {
+    "kind": "absolute",
+    "allowedOrigins": ["https://voordelen.cera.coop", "https://www.cera.coop", "https://magazines.cera.coop"]
+  },
+  "sourceLanguage": "nl"
+}
