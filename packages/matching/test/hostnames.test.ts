@@ -192,6 +192,15 @@ describe('relationshipFor', () => {
     assert.equal(relationshipFor('bol.com', 'Bolero'), null);
   });
 
+  it('treats ticketing, booking-software, support-desk and affiliate hosts as intermediaries', () => {
+    assert.equal(relationshipFor('feverup.com', 'Harry Potter: The Exhibition'), null);
+    assert.equal(relationshipFor('feverup.com', 'Fever Gift Cards'), 'direct_platform_benefit');
+    assert.equal(relationshipFor('reservation.elloha.com', 'Natura Parc'), null);
+    assert.equal(relationshipFor('kambukka9094.zendesk.com', 'Kambukka'), null);
+    assert.equal(relationshipFor('newbalanceemea.pxf.io', 'New Balance'), null);
+    assert.equal(relationshipFor('lenovo.7eer.net', 'Lenovo'), null);
+  });
+
   it('ignores accents and short tokens in merchant names', () => {
     assert.equal(relationshipFor('booking.com', 'Bóoking'), 'direct_platform_benefit');
     assert.equal(relationshipFor('x.com', 'X'), null);

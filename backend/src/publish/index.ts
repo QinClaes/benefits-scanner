@@ -394,8 +394,18 @@ export async function publishAll(deps: PublishDeps): Promise<PublishAllResult> {
     for (const descriptor of descriptorsOf(deps)) {
       const current = lastGood(deps, descriptor.id);
       if (!current) continue;
-      revalidate(descriptor, current.snapshot, current.overlays);
-      await emitSnapshot(deps, current.snapshot, current.overlays);
+      try {
+        revalidate(descriptor, current.snapshot, current.overlays);
+        await emitSnapshot(deps, current.snapshot, current.overlays);
+      } catch (err) {
+        // One platform's stale snapshot (e.g. after a validator change) must not block the others;
+        // its previously published files stay in place until its next good run.
+        deps.log.error('republish failed; keeping published files', {
+          platform: descriptor.id,
+          snapshotId: current.snapshot.id,
+          error: err instanceof Error ? err.message : String(err),
+        });
+      }
     }
     const index = await emitIndex(deps);
     putKv(deps.db, INDEX_KV, index.doc.generatedAt, deps.now());

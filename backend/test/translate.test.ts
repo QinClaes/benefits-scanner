@@ -89,6 +89,14 @@ describe('validateTranslation', () => {
     assert.equal(validateTranslation(item(), { ...good, summary: 'extra' }).ok, false);
     assert.equal(validateTranslation(item(), 'text').ok, false);
   });
+  it('accepts 24-hour clock notations of the same time', () => {
+    assert.equal(
+      checkTranslatedText('Vrijdag 19 uur en 10.30 uur', 'Freitag 19:00 Uhr und 10:30 Uhr', 200),
+      null,
+    );
+    assert.equal(checkTranslatedText('om 19 uur', 'à 19h00', 200), null);
+    assert.equal(checkTranslatedText('om 19 uur', 'at 7 p.m.', 200), 'digits changed');
+  });
   it('rejects changed digits', () => {
     const result = validateTranslation(item(), { ...good, title: '25% de réduction sur les chaussures' });
     assert.deepEqual(result, { ok: false, error: 'title: digits changed' });

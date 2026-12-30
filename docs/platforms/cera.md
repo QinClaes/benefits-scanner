@@ -9,7 +9,7 @@
 | access               | public, signed-out data only; no login, no cookies                                                                       |
 | source language      | nl only (store view `nl`)                                                                                                |
 | last known inventory | 74 SKU products + 76 source-only references = 150 records; 107 with a reviewed website (119 hosts); all `unconfirmed`    |
-| implementation       | `platforms/cera/ingest/` (adapter), `platforms/cera/identities.json` (registry), `platforms/cera/test/` (replay tests)  |
+| implementation       | `platforms/cera/ingest/` (adapter), `platforms/cera/identities.json` (registry), `platforms/cera/test/` (replay tests)   |
 
 The previous implementation's last inventory was 93 + 71 = 164 records, 130 mapped (148 hosts); the
 live drop on 2026-12-30 is real catalogue turnover (category 72 / search 74 SKUs), not a parser loss.
@@ -92,12 +92,12 @@ no challenge solving, no credentials. Therefore availability can never be `verif
 
 ## Coverage (one entry per source)
 
-| source_key            | status                                                                                         |
-| --------------------- | ---------------------------------------------------------------------------------------------- |
-| `webshop`             | `ok` when both collections are complete (otherwise the run throws)                             |
+| source_key            | status                                                                                                                                                                           |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `webshop`             | `ok` when both collections are complete (otherwise the run throws)                                                                                                               |
 | `sitemap`             | `degraded` on a challenge/403 (Dutch note: sitemap and detail pages unreachable, availability unconfirmed); `failed` if the XML is unreadable (previous sitemap references kept) |
-| `CeraSelect`, `Enjoy` | `ok`; `degraded` when the newest edition is older than the latest slot (issue not out yet → stays due); `failed` when the index or edition cannot be read |
-| any                   | `skipped` when not due                                                                         |
+| `CeraSelect`, `Enjoy` | `ok`; `degraded` when the newest edition is older than the latest slot (issue not out yet → stays due); `failed` when the index or edition cannot be read                        |
+| any                   | `skipped` when not due                                                                                                                                                           |
 
 Degraded/failed notes are Dutch and end up in feed `health.coverageGaps`. Malformed magazine links are
 logged and counted (`magazine_malformed_links`), not reported as a gap.

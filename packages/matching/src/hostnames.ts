@@ -16,7 +16,20 @@ export const INTERMEDIARIES: readonly string[] = Object.freeze([
   'eventbrite.be',
   'seetickets.com',
   'proxistore.com',
-  // booking / marketplaces
+  'feverup.com',
+  'tickeasy.com',
+  'eventsquare.store',
+  'experticket.com',
+  'accessoticketing.com',
+  // booking / marketplaces / club & reservation software
+  'mews.com',
+  'elloha.com',
+  'pure-informatique.com',
+  'clubplanner.be',
+  'virtuagym.com',
+  'crossuite.com',
+  'iclub.be',
+  'zendesk.com',
   'booking.com',
   'expedia.com',
   'hotels.com',
@@ -62,6 +75,10 @@ export const INTERMEDIARIES: readonly string[] = Object.freeze([
   'webgains.com',
   'linksynergy.com',
   'doubleclick.net',
+  'pxf.io',
+  '7eer.net',
+  'sjv.io',
+  'prf.hn',
   'safelinks.protection.outlook.com',
   // app stores
   'apps.apple.com',
@@ -155,7 +172,12 @@ export function relationshipFor(
 ): 'merchant' | 'direct_platform_benefit' | null {
   if (!isIntermediary(hostname)) return 'merchant';
   const registrable = INTERMEDIARIES.find((domain) => within(hostname, domain)) ?? hostname;
-  return brandTokens(merchantName).includes(brandLabel(registrable)) ? 'direct_platform_benefit' : null;
+  const label = brandLabel(registrable);
+  // "Fever Gift Cards" → feverup.com: a brand token of ≥ 4 chars that starts the label also counts.
+  const own = brandTokens(merchantName).some(
+    (token) => token === label || (token.length >= 4 && label.startsWith(token)),
+  );
+  return own ? 'direct_platform_benefit' : null;
 }
 
 const GENERIC_SECOND_LEVEL = new Set(['com', 'co', 'net', 'org']);

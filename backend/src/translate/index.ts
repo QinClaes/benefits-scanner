@@ -35,7 +35,7 @@ The user message contains a json data block between the markers <<<SOURCE_TEXT a
 
 Rules:
 - Translate faithfully and completely. Do not add, remove, summarise or explain anything.
-- Keep amounts, prices, percentages, numbers, dates, codes, brand names, product names and proper names exactly as in the source (do not convert currencies, units or date formats; keep the same digits).
+- Keep amounts, prices, percentages, numbers, dates, codes, brand names, product names and proper names exactly as in the source (do not convert currencies, units or date formats; keep the same digits). Write times with the 24-hour clock (e.g. "19 uur" → "19:00" / "19 h" / "19 Uhr", never "7 p.m.").
 - Plain text only: no HTML, no Markdown, no URLs or e-mail addresses that are not in the source.
 - Keep every key; for lists keep the same number of items in the same order. Translate each item separately.
 
@@ -60,9 +60,14 @@ const URLISH =
 const urlsIn = (text: string): Set<string> =>
   new Set((text.match(URLISH) ?? []).map((match) => match.toLowerCase().replace(/[.,;:!?]+$/, '')));
 
-/** Digit sequences, ignoring thousands/decimal separators (1.000,50 ≡ 1,000.50 ≡ 1 000,50). */
+/**
+ * Digit sequences, ignoring thousands/decimal/time separators (1.000,50 ≡ 1,000.50 ≡ 1 000,50;
+ * 10.30 ≡ 10:30) and a zero-minutes suffix on clock times (19 uur ≡ 19:00 ≡ 19h00).
+ */
 const digitRuns = (text: string): string[] =>
-  (text.match(/\d+(?:[.,\u00a0\u202f ]\d+)*/g) ?? []).map((run) => run.replace(/\D/g, '')).sort();
+  (text.replace(/\b(\d{1,2})[:h]00\b/g, '$1').match(/\d+(?:[.,:\u00a0\u202f ]\d+)*/g) ?? [])
+    .map((run) => run.replace(/\D/g, ''))
+    .sort();
 
 const sameMultiset = (a: string[], b: string[]): boolean =>
   a.length === b.length && a.every((v, i) => v === b[i]);
@@ -141,12 +146,17 @@ export function createTranslator(config: AiConfig, store: AiStore, deps: Transla
     const fields = sourceFields(item);
     if (Object.keys(fields).length === 0) return { contentHash: item.contentHash };
     try {
-      const answer = await llm.chatJson({
+      const request = {
         model,
         system: translateSystem(language),
         user: `Translate the values of this json object.\n<<<SOURCE_TEXT\n${JSON.stringify(fields, null, 1)}\nSOURCE_TEXT>>>\nAnswer with the json object only.`,
         maxTokens: 8000,
         signal,
+      };
+      // Occasional malformed JSON (e.g. an unescaped quote) is not deterministic: one more try.
+      const answer = await llm.chatJson(request).catch((error: unknown) => {
+        if (error instanceof LlmError && error.kind === 'parse') return llm.chatJson(request);
+        throw error;
       });
       const result = validateTranslation(item, answer.value);
       if (!result.ok) {
