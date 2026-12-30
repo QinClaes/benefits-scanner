@@ -19,7 +19,7 @@
   "settings": [],
   "link": {
     "kind": "absolute",
-    "allowedOrigins": []
+    "allowedOrigins": ["https://www.engie.be"]
   },
   "sourceLanguage": "nl"
 }

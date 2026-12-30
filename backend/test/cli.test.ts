@@ -4,9 +4,11 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { validateIndex } from '@benefits-scanner/schema';
+import { ADAPTER_IDS } from '../src/adapters.ts';
 import { main, parseArgs } from '../src/cli.ts';
 import { parseDotEnv } from '../src/env.ts';
 import { createLogger, REDACTED, redact } from '../src/log.ts';
+import { loadDescriptors } from '../src/platforms.ts';
 
 test('log redacts sensitive keys recursively', () => {
   const lines: string[] = [];
@@ -64,7 +66,14 @@ test('cli: migrate, publish --all, status, export-feeds, usage errors', async ()
   assert.equal(await main(['publish', '--all'], io), 0);
   validateIndex(JSON.parse(readFileSync(join(cwd, 'data/feeds/v2/index.json'), 'utf8')));
   assert.equal(await main(['status'], io), 0);
-  assert.ok(printed.some((line) => line.startsWith('luminus (no adapter)')));
+  for (const descriptor of loadDescriptors()) {
+    const suffix = ADAPTER_IDS.has(descriptor.id) ? '' : ' (no adapter)';
+    assert.ok(
+      printed.some(
+        (line) => line.startsWith(`${descriptor.id}${suffix}`) && (suffix || !line.includes('(no adapter)')),
+      ),
+    );
+  }
   assert.equal(await main(['export-feeds', '--out=exp'], io), 0);
   validateIndex(JSON.parse(readFileSync(join(cwd, 'exp/v2/index.json'), 'utf8')));
   assert.equal(await main(['run'], io), 2);

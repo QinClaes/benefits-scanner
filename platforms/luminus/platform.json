@@ -19,7 +19,7 @@
   "settings": [],
   "link": {
     "kind": "absolute",
-    "allowedOrigins": []
+    "allowedOrigins": ["https://www.luminus.be"]
   },
   "sourceLanguage": "nl"
 }

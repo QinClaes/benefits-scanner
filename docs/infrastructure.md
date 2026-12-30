@@ -48,12 +48,14 @@
 The Coolify server runs in UTC, so the crons are UTC: 04:00–06:00 Brussels in winter, one hour later in
 summer (harmless, nothing depends on the wall-clock time).
 
-| Task           | Cron (UTC)   | Command                                                               | Timeout |
-| -------------- | ------------ | --------------------------------------------------------------------- | ------- |
-| benefitsatwork | `0 3 * * 0`  | `run --platform=benefitsatwork`                                       | 2 h     |
-| cera           | `30 3 * * *` | `run --platform=cera` (adapter decides what is due)                   | 1 h     |
-| publish-all    | `30 4 * * *` | `publish --all` (includes empty energy feeds, refreshes index health) | 15 min  |
-| prune          | `0 5 * * *`  | `prune`                                                               | 15 min  |
+| Task           | Cron (UTC)   | Command                                                           | Timeout |
+| -------------- | ------------ | ----------------------------------------------------------------- | ------- |
+| benefitsatwork | `0 3 * * 0`  | `run --platform=benefitsatwork`                                   | 2 h     |
+| cera           | `30 3 * * *` | `run --platform=cera` (adapter decides what is due)               | 1 h     |
+| engie          | `0 4 * * *`  | `run --platform=engie`                                            | 15 min  |
+| luminus        | `15 4 * * *` | `run --platform=luminus`                                          | 15 min  |
+| publish-all    | `30 4 * * *` | `publish --all` (re-validates every feed, refreshes index health) | 15 min  |
+| prune          | `0 5 * * *`  | `prune`                                                           | 15 min  |
 
 Commands are run as `node backend/src/cli.ts …` inside the running `serve-idle` container (Plan A), so
 Litestream (the container's main process) replicates their writes.

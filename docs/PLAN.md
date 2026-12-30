@@ -11,10 +11,9 @@ lands. Details live in the topic docs linked per phase.
 - [x] Phase 2 — Backend worker (local)
 - [x] Phase 3 — Infrastructure + cutover
 - [x] Phase 4 — Unified extension
-- [ ] Phase 5 — Energy platforms (Engie, Luminus) as empty platforms → later real scrapers
-      (empty platforms live; real scrapers are the remaining, separate effort)
+- [x] Phase 5 — Energy platforms (Engie, Luminus): scrapers live
 
-Current phase: **Phase 5 later part** (energy scrapers, separate effort). Phases 1–4 done; production
+Current phase: **maintenance**. Phases 1–5 done; production
 runs on Coolify (app `benefits-scanner-worker`), feeds on `https://feeds.qinclaes.dev/v2/`.
 
 ## How to resume (after a context reset)
@@ -138,7 +137,8 @@ Details: `docs/extension.md`, `docs/i18n.md`.
 
 - [x] Engie, Luminus: descriptor + empty feed published (visible and selectable now).
 - [x] Eneco removed: no comparable deals/discount programme. Stale `eneco` selections are dropped by the extension.
-- [ ] Later (separate effort): research + adapters per energy platform (`docs/platforms/energy.md`).
+- [x] Engie adapter: one overview page with the full catalogue embedded (`docs/platforms/engie.md`), daily.
+- [x] Luminus adapter: robots.txt + one overview page with embedded Next.js data (`docs/platforms/luminus.md`), daily.
 
 ---
 

@@ -31,6 +31,8 @@ const DAY_MS = 86_400_000;
 export const RUN_INTERVAL_MS: Readonly<Record<string, number>> = Object.freeze({
   benefitsatwork: 7 * DAY_MS,
   cera: 7 * DAY_MS,
+  engie: DAY_MS,
+  luminus: DAY_MS,
 });
 
 export const feedKey = (platformId: string): string => `v2/platforms/${platformId}.json`;

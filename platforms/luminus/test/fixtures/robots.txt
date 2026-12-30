@@ -1,0 +1,48 @@
+User-agent: *
+
+# --- Sitecore (existing — DO NOT REMOVE, Sitecore still serves these) ---
+Disallow: /Site_images/
+Disallow: /sitecore/
+Disallow: /styleguide/
+Disallow: /SubLayouts/
+Disallow: /nl/ondernemingen/lqd/
+Disallow: /fr/entreprises/lqd/
+Disallow: /nl/gegevens-laden/
+Disallow: /fr/charger-donnees/
+Disallow: /error.aspx
+Disallow: /~/media/online-channels/download-documents/lead-qualification-form/
+Disallow: /nl/klantenzone/
+Disallow: /fr/zoneclient
+Disallow: /nl/registratie/login
+Disallow: /fr/enregistrement/login
+Disallow: /nl/prive/payment-confirmation
+Disallow: /fr/particuliers/payment-confirmation
+Disallow: /nl/registratie/
+Disallow: /fr/enregistrement/
+Disallow: /nl/apps/
+Disallow: /fr/apps/
+
+# --- Requester-supplied (CCP-3589) ---
+Disallow: /api-next/download/
+Disallow: /formulier/
+Disallow: /_Incapsula_Resource
+Disallow: /myluminus/
+
+# --- Next.js additions ---
+# Internals & API routes
+# NOTE: do NOT block /_next/ — Googlebot needs the hashed JS/CSS bundles to
+# render pages correctly. Blocking it tanks SEO rendering across the site.
+Disallow: /api-next/
+
+# Sanity preview / draft mode
+Disallow: /preview-cookie/
+Disallow: /api-next/preview
+Disallow: /api-next/exit-preview
+
+# On-site search result pages (low SEO value, leak query strings)
+Disallow: /*/search
+
+# MSW mock worker (dev-only artifact, harmless to disallow always)
+Disallow: /mockServiceWorker.js
+
+Sitemap: https://www.luminus.be/sitemap.xml

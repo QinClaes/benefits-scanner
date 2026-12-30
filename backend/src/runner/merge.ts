@@ -15,6 +15,8 @@ export const PLATFORM_OWN_HOSTS: readonly string[] = Object.freeze([
   'benefitsatwork.be',
   'mitarbeiterangebote.de',
   'cera.coop',
+  'engie.be',
+  'luminus.be',
 ]);
 
 export interface MergeInput {

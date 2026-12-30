@@ -80,8 +80,8 @@ A bundled platform absent from the index is shown with "no data yet".
 }
 ```
 
-Initial descriptors: `benefitsatwork` (tenant-path), `cera` (absolute), `engie`,
-`luminus` (absolute; allowedOrigins to be filled when their scrapers are built; feeds empty).
+Initial descriptors: `benefitsatwork` (tenant-path), `cera` (absolute), `engie` (absolute, `https://www.engie.be`),
+`luminus` (absolute, `https://www.luminus.be`).
 
 ## 3. Platform feed (`schemaVersion: 2`)
 

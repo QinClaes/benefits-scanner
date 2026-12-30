@@ -65,7 +65,8 @@ Per-platform Coolify scheduled tasks (cron, Europe/Brussels):
 - `benefitsatwork`: weekly, Sunday 04:00.
 - `cera`: daily 04:30 due-check; the adapter decides what's due (webshop weekly; CeraSelect on
   31 March + 30 September; ENJOY on 31 May; missed slots stay due until success).
-- `engie|luminus`: none yet (empty feeds published by the `publish-all` task).
+- `engie`: daily 05:00 (one overview request).
+- `luminus`: daily 05:15 (robots.txt + one overview request).
 - `publish-all`: after any platform run the runner republishes `index.json`; a daily 05:30
   `publish-all` re-validates and republishes everything (cheap, idempotent).
 

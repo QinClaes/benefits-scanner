@@ -2,5 +2,11 @@
   "name": "@benefits-scanner/platform-engie",
   "version": "0.0.0",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "parse5": "^8.1.1",
+    "@benefits-scanner/matching": "*",
+    "@benefits-scanner/schema": "*",
+    "@benefits-scanner/backend": "*"
+  }
 }

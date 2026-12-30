@@ -1,6 +1,6 @@
 /**
  * Platform id → adapter module. Each adapter is imported lazily so a broken or missing adapter only
- * affects its own platform. Platforms without an entry (engie, luminus) are published as empty feeds.
+ * affects its own platform. Platforms without an entry are published as empty feeds.
  */
 import type { PlatformAdapter } from './contract.ts';
 
@@ -10,7 +10,7 @@ const moduleUrl = (platformId: string): string =>
   new URL(`../../platforms/${platformId}/ingest/index.ts`, import.meta.url).href;
 
 /** Platforms with an adapter (`platforms/<id>/ingest/index.ts` exporting `adapter`). */
-export const ADAPTER_IDS: ReadonlySet<string> = new Set(['benefitsatwork', 'cera']);
+export const ADAPTER_IDS: ReadonlySet<string> = new Set(['benefitsatwork', 'cera', 'engie', 'luminus']);
 
 export class AdapterLoadError extends Error {
   readonly platformId: string;

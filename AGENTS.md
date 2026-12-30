@@ -19,8 +19,8 @@ current website through one of the benefit platforms they selected
 - The extension downloads only the selected platforms' feeds and matches the
   visited hostname **locally**. Browsing data never leaves the device.
 
-Status: **built and in production** (worker on Coolify, feeds on `feeds.qinclaes.dev/v2/`); energy
-scrapers are a later, separate effort. See `docs/PLAN.md` § Status.
+Status: **built and in production** (worker on Coolify, feeds on `feeds.qinclaes.dev/v2/`); all four
+platforms have scrapers. See `docs/PLAN.md` § Status.
 
 ## Fixed decisions (do not re-litigate without the user)
 
@@ -42,7 +42,7 @@ scrapers are a later, separate effort. See `docs/PLAN.md` § Status.
 | Matching         | All matches from all enabled platforms are shown, grouped by platform. Shared intermediaries (ticketing, booking, payment, social) never count as a merchant.                                                                                            |
 | Toast            | User setting: every visit (default) · once per site per day · badge only.                                                                                                                                                                                |
 | Benefits@Work    | One catalogue for all companies. Scraped with the owner's account; feed is public. Subdomain is purely for the deep link.                                                                                                                                |
-| Energy platforms | Engie, Luminus are listed in the extension like working platforms; their feeds stay empty until their scrapers run. Eneco was removed (no comparable deals programme).                                                                                   |
+| Energy platforms | Engie and Luminus have scrapers (public deal pages; ordering itself needs a customer login and is not scraped). Eneco was removed (no comparable deals programme).                                                                                       |
 | Migration        | Immediate cutover. Old n8n workflows/feeds get switched off; old installed extensions are left alone (they go stale). No data import from old extensions.                                                                                                |
 
 ## Non-negotiable contracts
@@ -82,7 +82,7 @@ benefits-scanner/
 ├── platforms/
 │   ├── benefitsatwork/          platform.json · overrides.json · ingest/ · client.ts · test/
 │   ├── cera/                    platform.json · identities.json · ingest/ · client.ts · test/
-│   ├── engie/ luminus/          platform.json (+ ingest/ once their scrapers land)
+│   ├── engie/ luminus/          platform.json · ingest/ · test/
 ├── backend/                     runner, http transport, db (SQLite), ai/, translate/, publish/, Dockerfile
 ├── extension/                   background/, content/, popup/, options/, i18n/, manifest template, assets/
 ├── scripts/                     build, package, check, dev helpers

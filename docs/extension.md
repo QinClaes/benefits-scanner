@@ -71,8 +71,8 @@ Disabling a platform deletes its cached feed and overlays. "Reset" in options de
 - **Badge**: count of matches for the active tab; neutral colour.
 - **Popup** (340 px wide): current-site matches; search across enabled platforms with platform filter
   chips; saved offers; per-platform sync status + "sync now"; link to options.
-- **Options / onboarding** (opens on install): choose platforms (all five listed; energy platforms show
-  "no offers yet"), per-platform settings, language, toast frequency, translate offers, website access.
+- **Options / onboarding** (opens on install): choose platforms (all bundled platforms listed; a platform with
+  an empty feed shows "no offers yet"), per-platform settings, language, toast frequency, translate offers, website access.
 - Offer links: built only by the platform client adapter. `tenant-path@1`: `https://<tenant>.benefitsatwork.be<path>`
   with tenant `^[a-z0-9][a-z0-9-]{0,62}$`. `absolute-link@1`: URL must be https and within the descriptor's
   `allowedOrigins`. Links open in a new tab with `noopener,noreferrer`.
