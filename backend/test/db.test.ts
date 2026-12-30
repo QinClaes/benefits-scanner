@@ -6,14 +6,17 @@ import { test } from 'node:test';
 import { migrate, openDb, readMigrations, schemaVersion, transaction } from '../src/db/index.ts';
 import { insertSnapshot, loadOffers, type StoredOffer, saveOffers } from '../src/db/offers.ts';
 import { pruneRuns, pruneSnapshots } from '../src/db/retention.ts';
-import { finishRun, insertRun, lastFullSuccess, listRuns } from '../src/db/runs.ts';
+import { finishRun, getRunByUuid, insertRun, lastFullSuccess, listRuns } from '../src/db/runs.ts';
 import {
   ensurePlatform,
   getKv,
   getPlatform,
+  listLeases,
   loadSchedule,
   putKv,
+  putLease,
   recordSourceAttempt,
+  recoverInterrupted,
   setLastGoodSnapshot,
   setLastRun,
 } from '../src/db/state.ts';
@@ -283,4 +286,28 @@ test('retention keeps 5 snapshots + last good, runs 365 days', () => {
     ['old2'],
   );
   db.close();
+});
+
+test('recoverInterrupted clears leases and fails runs left running', () => {
+  const db = memDb();
+  ensurePlatform(db, 'cera', NOW);
+  insertRun(db, {
+    platformId: 'cera',
+    uuid: 'r1',
+    trigger: 'schedule',
+    startedAt: NOW.toISOString(),
+    adapterVersion: '1',
+  });
+  putLease(db, {
+    key: 'cera',
+    owner: 'r1',
+    acquiredAt: NOW.toISOString(),
+    expiresAt: '2026-12-30T10:30:00Z',
+  });
+  assert.deepEqual(recoverInterrupted(db, NOW), { leases: 1, runs: 1 });
+  assert.deepEqual(listLeases(db), []);
+  const run = getRunByUuid(db, 'r1');
+  assert.equal(run?.status, 'failed');
+  assert.equal(run?.reason, 'interrupted');
+  assert.deepEqual(recoverInterrupted(db, NOW), { leases: 0, runs: 0 });
 });

@@ -60,6 +60,7 @@ test('cli: migrate, publish --all, status, export-feeds, usage errors', async ()
     now: () => new Date('2026-12-30T10:00:00Z'),
   };
   assert.equal(await main(['migrate'], io), 0);
+  assert.equal(await main(['migrate', '--recover'], io), 0);
   assert.equal(await main(['publish', '--all'], io), 0);
   validateIndex(JSON.parse(readFileSync(join(cwd, 'data/feeds/v2/index.json'), 'utf8')));
   assert.equal(await main(['status'], io), 0);

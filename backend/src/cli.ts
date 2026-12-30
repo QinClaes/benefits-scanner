@@ -8,7 +8,7 @@ import { ADAPTER_IDS } from './adapters.ts';
 import { type Db, dbPath, migrate, openDb, schemaVersion } from './db/index.ts';
 import { pruneDb } from './db/retention.ts';
 import { listRuns } from './db/runs.ts';
-import { listLeases } from './db/state.ts';
+import { listLeases, recoverInterrupted } from './db/state.ts';
 import { type Env, loadDotEnv } from './env.ts';
 import { pruneRawArchives } from './http/archive.ts';
 import { type AppLogger, createLogger, parseLogLevel } from './log.ts';
@@ -31,7 +31,7 @@ interface Parsed {
 }
 
 const KNOWN_FLAGS: Record<string, readonly string[]> = {
-  migrate: [],
+  migrate: ['recover'],
   run: ['platform', 'force', 'replay', 'no-upload', 'no-ai', 'trigger'],
   publish: ['all', 'no-upload'],
   'export-feeds': ['out'],
@@ -57,7 +57,7 @@ export function parseArgs(argv: readonly string[]): Parsed {
 }
 
 const USAGE = `usage: node backend/src/cli.ts <command>
-  migrate
+  migrate [--recover]   (--recover: container start only; clears leases + interrupted runs)
   run --platform=<id> [--force] [--replay=<runUuid>] [--no-upload] [--no-ai]
   publish --all [--no-upload]
   export-feeds --out=<dir>
@@ -137,6 +137,11 @@ export async function main(argv: readonly string[], io: CliIo): Promise<number> 
       try {
         const applied = migrate(db);
         io.log.info('migrated', { applied, version: schemaVersion(db) });
+        if (flags.has('recover')) {
+          const recovered = recoverInterrupted(db, now());
+          if (recovered.leases > 0 || recovered.runs > 0)
+            io.log.warn('recovered interrupted runs', recovered);
+        }
       } finally {
         db.close();
       }

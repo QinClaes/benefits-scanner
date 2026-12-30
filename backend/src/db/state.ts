@@ -117,6 +117,23 @@ export function deleteLease(db: Db, key: string, owner: string): boolean {
   return Number(result.changes) > 0;
 }
 
+/**
+ * Container start-up only (no CLI command can be running yet): drops every lease and marks runs left in
+ * `running` by a killed process (redeploy, OOM, host restart) as failed, so the next run is not blocked
+ * for the lease TTL.
+ */
+export function recoverInterrupted(db: Db, now: Date): { leases: number; runs: number } {
+  const leases = Number(db.prepare('DELETE FROM leases').run().changes);
+  const runs = Number(
+    db
+      .prepare(
+        `UPDATE runs SET status = 'failed', reason = 'interrupted', finished_at = ? WHERE status = 'running'`,
+      )
+      .run(now.toISOString()).changes,
+  );
+  return { leases, runs };
+}
+
 // ---------------------------------------------------------------------------------------------
 // source_schedule
 

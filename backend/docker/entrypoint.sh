@@ -27,7 +27,8 @@ else
   echo "entrypoint: R2 state env not set; running without Litestream replication" >&2
 fi
 
-node backend/src/cli.ts migrate
+# Nothing else runs in this fresh container yet: leases/running rows left by a killed process are stale.
+node backend/src/cli.ts migrate --recover
 
 if has_r2_state; then
   # Litestream parses -exec like a shell command line: single-quote every argument.
