@@ -79,15 +79,16 @@ success), and weekly digest. n8n workflow: Webhook (header auth) → format → 
 
 ## Cutover from the old n8n setup
 
-Live n8n workflows today (instance `https://n8n.qinclaes.dev`):
+Legacy n8n workflows (instance `https://n8n.qinclaes.dev`). **Cutover done 2026-12-30**: the five
+workflows below were unpublished (not deleted); their webhooks now return 404.
 
 | ID                 | Name                                                           | State                          |
 | ------------------ | -------------------------------------------------------------- | ------------------------------ |
-| `NFJp7ok1KAJiATza` | Benefits@Work — Scraper (weekly)                               | active                         |
-| `hZ8RXCqu0NkYblga` | Benefits@Work — AI domain enrichment                           | active (sub-workflow)          |
-| `0s5zRkxl2B0wbtbp` | Benefits@Work — Publish Webhook (`/webhook/benefits-partners`) | active                         |
-| `AoglmuWKfA0LOhNq` | Cera — Retrieve deals and magazines                            | active                         |
-| `k2vXTEmh2IqBF7h1` | Cera — Public benefits feed (`/webhook/cera-benefits-v1`)      | active                         |
+| `NFJp7ok1KAJiATza` | Benefits@Work — Scraper (weekly)                               | inactive (since 2026-12-30)    |
+| `hZ8RXCqu0NkYblga` | Benefits@Work — AI domain enrichment                           | inactive (since 2026-12-30)    |
+| `0s5zRkxl2B0wbtbp` | Benefits@Work — Publish Webhook (`/webhook/benefits-partners`) | inactive (since 2026-12-30)    |
+| `AoglmuWKfA0LOhNq` | Cera — Retrieve deals and magazines                            | inactive (since 2026-12-30)    |
+| `k2vXTEmh2IqBF7h1` | Cera — Public benefits feed (`/webhook/cera-benefits-v1`)      | inactive (since 2026-12-30)    |
 | `5CBHoeibUUNhUAO8` | Cera — Setup isolated storage                                  | inactive, must never run again |
 
 Data Tables: B@W `partners` `AszlR72OLpvemUAf`; Cera `cera_runtime_v1` `x0MASEJ6JQMvC7WT`

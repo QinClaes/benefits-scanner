@@ -9,9 +9,10 @@ lands. Details live in the topic docs linked per phase.
 - [x] Repo created with plan + docs
 - [x] Phase 1 — Scaffold + shared packages
 - [x] Phase 2 — Backend worker (local)
-- [ ] Phase 3 — Infrastructure + cutover
+- [x] Phase 3 — Infrastructure + cutover
 - [x] Phase 4 — Unified extension
 - [ ] Phase 5 — Energy platforms (Eneco, Engie, Luminus) as empty platforms → later real scrapers
+      (empty platforms live; real scrapers are the remaining, separate effort)
 
 Current phase: **Phase 5 later part** (energy scrapers, separate effort). Phases 1–4 done; production
 runs on Coolify (app `benefits-scanner-worker`), feeds on `https://feeds.qinclaes.dev/v2/`.
@@ -104,8 +105,9 @@ Details: `docs/infrastructure.md`. **Every step needs explicit user go-ahead.**
 - [x] Coolify: app from this repo's backend image, persistent volume `/data`, env from 1Password,
       scheduled tasks per platform (cron in `docs/infrastructure.md`).
 - [x] n8n: one small alert workflow (Webhook → Email). This is the only n8n workflow we keep.
-- [ ] First production runs, verify feeds on `feeds.qinclaes.dev/v2/`.
-- [ ] Cutover: deactivate the legacy n8n scraper/enrichment/publish workflows (both old platforms)
+- [x] First production runs, verify feeds on `feeds.qinclaes.dev/v2/` (2026-12-30: B@W 789 offers,
+      Cera 150, energy platforms empty; CORS/cache/nosniff verified).
+- [x] Cutover (2026-12-30): deactivate the legacy n8n scraper/enrichment/publish workflows (both old platforms)
       once the user confirms; keep their Data Tables untouched (read-only archive) until the user
       decides to delete them.
 
@@ -134,7 +136,7 @@ Details: `docs/extension.md`, `docs/i18n.md`.
 
 ## Phase 5 — More platforms
 
-- [ ] Eneco, Engie, Luminus: descriptor + empty feed published (visible and selectable now).
+- [x] Eneco, Engie, Luminus: descriptor + empty feed published (visible and selectable now).
 - [ ] Later (separate effort): research + adapters per energy platform (`docs/platforms/energy.md`).
 
 ---
