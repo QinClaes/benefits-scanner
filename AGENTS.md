@@ -19,7 +19,8 @@ current website through one of the benefit platforms they selected
 - The extension downloads only the selected platforms' feeds and matches the
   visited hostname **locally**. Browsing data never leaves the device.
 
-Status: **planning complete, build not started.** See `docs/PLAN.md` § Status.
+Status: **built and in production** (worker on Coolify, feeds on `feeds.qinclaes.dev/v2/`); energy
+scrapers are a later, separate effort. See `docs/PLAN.md` § Status.
 
 ## Fixed decisions (do not re-litigate without the user)
 

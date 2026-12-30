@@ -139,7 +139,9 @@ body {
   gap: 6px;
 }
 .sync-name {
+  flex: none;
   font-weight: 600;
+  white-space: nowrap;
 }
 .sync-state {
   margin-inline-start: auto;

@@ -43,16 +43,20 @@
   call `node backend/src/cli.ts run --platform=...`. Verify on first deploy (PLAN open question 4).
   Plan B: internal scheduler (`croner`) inside the long-running process, same commands.
 
-## Schedules (Europe/Brussels)
+## Schedules (Coolify scheduled tasks, cron in UTC)
 
-| Task           | Cron         | Command                                                               |
-| -------------- | ------------ | --------------------------------------------------------------------- |
-| benefitsatwork | `0 4 * * 0`  | `run --platform=benefitsatwork`                                       |
-| cera           | `30 4 * * *` | `run --platform=cera` (adapter decides what is due)                   |
-| publish-all    | `30 5 * * *` | `publish --all` (includes empty energy feeds, refreshes index health) |
-| prune          | `0 6 * * *`  | `prune`                                                               |
+The Coolify server runs in UTC, so the crons are UTC: 04:00–06:00 Brussels in winter, one hour later in
+summer (harmless, nothing depends on the wall-clock time).
 
-Check whether Coolify cron is evaluated in UTC; if so, convert (and note DST) or use Plan B.
+| Task           | Cron (UTC)   | Command                                                               | Timeout |
+| -------------- | ------------ | --------------------------------------------------------------------- | ------- |
+| benefitsatwork | `0 3 * * 0`  | `run --platform=benefitsatwork`                                       | 2 h     |
+| cera           | `30 3 * * *` | `run --platform=cera` (adapter decides what is due)                   | 1 h     |
+| publish-all    | `30 4 * * *` | `publish --all` (includes empty energy feeds, refreshes index health) | 15 min  |
+| prune          | `0 5 * * *`  | `prune`                                                               | 15 min  |
+
+Commands are run as `node backend/src/cli.ts …` inside the running `serve-idle` container (Plan A), so
+Litestream (the container's main process) replicates their writes.
 
 ## Cloudflare
 
