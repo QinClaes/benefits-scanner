@@ -95,7 +95,7 @@ Implementation notes (`backend/src/runner/run.ts`, `backend/src/cli.ts`):
   `publish --all [--no-upload]`: re-validates and republishes every last-good snapshot's exact bytes,
   creates/publishes empty feeds for platforms without a snapshot, then the index.
   `export-feeds --out=<dir>` writes last-good documents + a fresh index locally (no DB change, no upload).
-  `run` for a platform without an adapter (eneco/engie/luminus) republishes the index with its empty feed.
+  `run` for a platform without an adapter (engie/luminus) republishes the index with its empty feed.
 - Exit codes: 0 success/skipped, 1 failed/refused/error, 2 usage error. `run` prints `{"summary": RunSummary}`.
 - Env: `process.env` plus `.env` from cwd (existing env wins; values never logged). `DATA_DIR`
   (default `./.data`; DB `$DATA_DIR/state.db`, raw `$DATA_DIR/raw`, local feeds `$DATA_DIR/feeds/v2/…` or
@@ -143,4 +143,4 @@ Implementation notes (`backend/src/runner/run.ts`, `backend/src/cli.ts`):
 
 - `docs/platforms/benefitsatwork.md`
 - `docs/platforms/cera.md`
-- `docs/platforms/energy.md` (Eneco, Engie, Luminus; placeholders)
+- `docs/platforms/energy.md` (Engie, Luminus overview)

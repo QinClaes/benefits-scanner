@@ -11,6 +11,7 @@ import {
 } from '@benefits-scanner/schema';
 import { DEFAULT_SETTINGS, type Settings, type SyncErrorCode, type ToastMode } from '../shared/messages.ts';
 import type { Ctx } from './env.ts';
+import { bundledIds } from './registry.ts';
 
 export const KEYS = Object.freeze({
   meta: 'meta.v1',
@@ -127,8 +128,12 @@ export function normalizeSettings(raw: unknown): Settings {
   };
 }
 
+/** Stored settings; ids of platforms this build no longer bundles (e.g. a removed platform) are dropped. */
 export async function readSettings(ctx: Ctx): Promise<Settings> {
-  return normalizeSettings(await getOne(ctx.chrome.storage.local, KEYS.settings));
+  const settings = normalizeSettings(await getOne(ctx.chrome.storage.local, KEYS.settings));
+  const bundled = new Set(bundledIds());
+  settings.enabledPlatforms = settings.enabledPlatforms.filter((id) => bundled.has(id));
+  return settings;
 }
 
 export async function writeSettings(ctx: Ctx, settings: Settings): Promise<void> {

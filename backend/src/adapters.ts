@@ -1,6 +1,6 @@
 /**
  * Platform id → adapter module. Each adapter is imported lazily so a broken or missing adapter only
- * affects its own platform. Platforms without an entry (eneco, engie, luminus) are published as empty feeds.
+ * affects its own platform. Platforms without an entry (engie, luminus) are published as empty feeds.
  */
 import type { PlatformAdapter } from './contract.ts';
 

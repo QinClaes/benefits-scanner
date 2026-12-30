@@ -32,7 +32,7 @@ describe('popup', () => {
   test('bundled descriptors validate', () => {
     assert.deepEqual(
       platforms.map((p) => p.id),
-      ['benefitsatwork', 'cera', 'eneco', 'engie', 'luminus'],
+      ['benefitsatwork', 'cera', 'engie', 'luminus'],
     );
   });
 
@@ -150,13 +150,13 @@ describe('popup', () => {
 
   test('site not matched and energy platform empty', async () => {
     const send = fakeSend(
-      { enabledPlatforms: ['eneco'] },
+      { enabledPlatforms: ['luminus'] },
       {
         getStatus: () =>
           status({
             platforms: [
               {
-                platformId: 'eneco',
+                platformId: 'luminus',
                 enabled: true,
                 health: 'empty',
                 offerCount: 0,
@@ -173,7 +173,7 @@ describe('popup', () => {
     const { root, app } = setup(send);
     await app;
     assert.equal(root.querySelector('.empty-title')?.textContent, 'Geen voordelen gevonden op deze site.');
-    assert.match(root.querySelector('.notices')?.textContent ?? '', /Eneco: nog geen voordelen/);
+    assert.match(root.querySelector('.notices')?.textContent ?? '', /Luminus: nog geen voordelen/);
     assert.match(root.querySelector('.sync-row')?.textContent ?? '', /Nog geen voordelen/);
   });
 

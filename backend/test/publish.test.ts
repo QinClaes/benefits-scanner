@@ -132,7 +132,7 @@ test('buildIndex: stale after 2× interval; adapterless platforms keep feed heal
     [
       base('cera'),
       base('benefitsatwork', { lastSuccessAt: '2026-12-15T09:00:00Z' }),
-      base('eneco', { hasAdapter: false, offerCount: 0, feedHealth: 'empty', lastSuccessAt: null }),
+      base('luminus', { hasAdapter: false, offerCount: 0, feedHealth: 'empty', lastSuccessAt: null }),
     ],
     NOW,
     '2026-12-30T10:00:05Z',
@@ -142,7 +142,7 @@ test('buildIndex: stale after 2× interval; adapterless platforms keep feed heal
     [
       ['cera', 'healthy'],
       ['benefitsatwork', 'stale'],
-      ['eneco', 'empty'],
+      ['luminus', 'empty'],
     ],
   );
   assert.equal(index.doc.generatedAt, '2026-12-30T10:00:05Z', 'never earlier than the previous index');

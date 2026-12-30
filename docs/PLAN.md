@@ -11,7 +11,7 @@ lands. Details live in the topic docs linked per phase.
 - [x] Phase 2 — Backend worker (local)
 - [x] Phase 3 — Infrastructure + cutover
 - [x] Phase 4 — Unified extension
-- [ ] Phase 5 — Energy platforms (Eneco, Engie, Luminus) as empty platforms → later real scrapers
+- [ ] Phase 5 — Energy platforms (Engie, Luminus) as empty platforms → later real scrapers
       (empty platforms live; real scrapers are the remaining, separate effort)
 
 Current phase: **Phase 5 later part** (energy scrapers, separate effort). Phases 1–4 done; production
@@ -45,7 +45,7 @@ Goal: a typed monorepo with the shared contract that backend and extension both 
 - [x] `packages/matching`: `validHostname`, intermediary list, `HostIndex` (exact map + label-walk suffix
       lookup over all enabled platforms) returning `[{platformId, offerId}]`, tests incl. IDN/punycode,
       ports, IPs, `www.`, trailing dot, `.local`.
-- [x] Platform descriptors `platforms/*/platform.json` for benefitsatwork, cera, eneco, engie, luminus
+- [x] Platform descriptors `platforms/*/platform.json` for benefitsatwork, cera, engie, luminus
       (shape in `docs/feed-v2.md` § Platform descriptor) + schema test that all descriptors validate.
 - [x] Fixtures: capture redacted copies of the two current live legacy feeds (see `docs/platforms/*.md`
       for URLs) into `packages/schema/fixtures/legacy/` and write converters legacy → v2 used in tests.
@@ -136,7 +136,8 @@ Details: `docs/extension.md`, `docs/i18n.md`.
 
 ## Phase 5 — More platforms
 
-- [x] Eneco, Engie, Luminus: descriptor + empty feed published (visible and selectable now).
+- [x] Engie, Luminus: descriptor + empty feed published (visible and selectable now).
+- [x] Eneco removed: no comparable deals/discount programme. Stale `eneco` selections are dropped by the extension.
 - [ ] Later (separate effort): research + adapters per energy platform (`docs/platforms/energy.md`).
 
 ---

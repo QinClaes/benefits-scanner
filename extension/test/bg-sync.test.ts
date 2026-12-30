@@ -248,7 +248,7 @@ describe('sync: index + feeds', () => {
 
   it('marks enabled platforms absent from the index as not_in_index', async () => {
     const h = harness();
-    await setSettings(h, { enabledPlatforms: ['eneco'] });
+    await setSettings(h, { enabledPlatforms: ['luminus'] });
     publish(h, [CERA()]);
     assert.equal((await syncAll(h.ctx)).platforms[0]?.error, 'not_in_index');
   });

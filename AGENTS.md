@@ -10,7 +10,7 @@ together tell a user, while browsing, that they have a discount/benefit on the
 current website through one of the benefit platforms they selected
 (employee portals, membership programmes, energy-supplier loyalty programmes, …).
 
-- The user picks platforms in the extension (e.g. Benefits@Work, Cera, Eneco,
+- The user picks platforms in the extension (e.g. Benefits@Work, Cera,
   Engie, Luminus) and fills in per-platform settings where needed (Benefits@Work:
   company subdomain, used **only** to build the click-through link).
 - A backend worker scrapes each platform on its own schedule, normalises offers
@@ -42,7 +42,7 @@ scrapers are a later, separate effort. See `docs/PLAN.md` § Status.
 | Matching         | All matches from all enabled platforms are shown, grouped by platform. Shared intermediaries (ticketing, booking, payment, social) never count as a merchant.                                                                                            |
 | Toast            | User setting: every visit (default) · once per site per day · badge only.                                                                                                                                                                                |
 | Benefits@Work    | One catalogue for all companies. Scraped with the owner's account; feed is public. Subdomain is purely for the deep link.                                                                                                                                |
-| Energy platforms | Eneco, Engie, Luminus are listed in the extension like working platforms; their feeds are simply empty until scrapers exist. Scraping them is out of scope for now.                                                                                      |
+| Energy platforms | Engie, Luminus are listed in the extension like working platforms; their feeds stay empty until their scrapers run. Eneco was removed (no comparable deals programme).                                                                                   |
 | Migration        | Immediate cutover. Old n8n workflows/feeds get switched off; old installed extensions are left alone (they go stale). No data import from old extensions.                                                                                                |
 
 ## Non-negotiable contracts
@@ -82,7 +82,7 @@ benefits-scanner/
 ├── platforms/
 │   ├── benefitsatwork/          platform.json · overrides.json · ingest/ · client.ts · test/
 │   ├── cera/                    platform.json · identities.json · ingest/ · client.ts · test/
-│   ├── eneco/ engie/ luminus/   platform.json only (empty feeds for now)
+│   ├── engie/ luminus/          platform.json (+ ingest/ once their scrapers land)
 ├── backend/                     runner, http transport, db (SQLite), ai/, translate/, publish/, Dockerfile
 ├── extension/                   background/, content/, popup/, options/, i18n/, manifest template, assets/
 ├── scripts/                     build, package, check, dev helpers

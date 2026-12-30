@@ -14,7 +14,7 @@ const descriptors = PLATFORM_DESCRIPTORS.map((d) => validateDescriptor(d));
 const byId = (id: string) => descriptors.find((d) => d.id === id) as PlatformDescriptor;
 const baw = byId('benefitsatwork');
 const cera = byId('cera');
-const eneco = byId('eneco');
+const closed: PlatformDescriptor = { ...cera, link: { kind: 'absolute', allowedOrigins: [] } };
 
 const tenantLink = (path: string) => ({ link: { kind: 'tenant-path' as const, path } });
 const absLink = (url: string) => ({ link: { kind: 'absolute' as const, url } });
@@ -125,8 +125,8 @@ describe('absolute-link@1', () => {
   });
 
   it('never builds a link for platforms without allowed origins', () => {
-    assert.equal(buildOfferUrl(eneco, absLink('https://www.eneco.be/x'), undefined).url, null);
-    assert.equal(linkAllowed(eneco, 'https://www.eneco.be/x', undefined), false);
+    assert.equal(buildOfferUrl(closed, absLink('https://www.example.be/x'), undefined).url, null);
+    assert.equal(linkAllowed(closed, 'https://www.example.be/x', undefined), false);
   });
 
   it('refuses a tenant-path link on an absolute platform', () => {

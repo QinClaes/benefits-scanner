@@ -64,7 +64,7 @@ test('cli: migrate, publish --all, status, export-feeds, usage errors', async ()
   assert.equal(await main(['publish', '--all'], io), 0);
   validateIndex(JSON.parse(readFileSync(join(cwd, 'data/feeds/v2/index.json'), 'utf8')));
   assert.equal(await main(['status'], io), 0);
-  assert.ok(printed.some((line) => line.startsWith('eneco (no adapter)')));
+  assert.ok(printed.some((line) => line.startsWith('luminus (no adapter)')));
   assert.equal(await main(['export-feeds', '--out=exp'], io), 0);
   validateIndex(JSON.parse(readFileSync(join(cwd, 'exp/v2/index.json'), 'utf8')));
   assert.equal(await main(['run'], io), 2);

@@ -299,7 +299,7 @@ test('runner integration: publish, refuse, lifecycle, curation, AI, index', asyn
     index1.platforms.map((p) => p.id),
     loadDescriptors().map((d) => d.id),
   );
-  for (const id of ['eneco', 'engie', 'luminus', 'benefitsatwork']) {
+  for (const id of ['engie', 'luminus', 'benefitsatwork']) {
     const entry = index1.platforms.find((p) => p.id === id);
     assert.equal(entry?.offerCount, 0, id);
     assert.equal(entry?.health, 'empty', id);

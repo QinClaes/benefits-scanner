@@ -44,6 +44,16 @@ describe('store: settings', () => {
   });
 });
 
+describe('store: removed platforms', () => {
+  it('drops enabled ids that are no longer bundled', async () => {
+    const h = harness();
+    await h.fake.chrome.storage.local.set({
+      'settings.v1': { ...DEFAULT_SETTINGS, enabledPlatforms: ['cera', 'eneco'] },
+    });
+    assert.deepEqual((await readSettings(h.ctx)).enabledPlatforms, ['cera']);
+  });
+});
+
 describe('store: migrations', () => {
   it('migrates a fresh install to the current version and drops unknown keys', async () => {
     const h = harness();

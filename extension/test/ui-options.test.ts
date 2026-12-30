@@ -47,10 +47,10 @@ describe('onboarding', () => {
     assert.equal(root.querySelector('.step-title')?.textContent, 'Willkommen bei Benefits Scanner');
     click(buttonByText(root, "Los geht's"));
 
-    // Platforms: all five cards, energy platforms flagged "no offers yet".
+    // Platforms: all four cards, energy platforms flagged "no offers yet".
     const cards = [...root.querySelectorAll('.platform-card')];
-    assert.equal(cards.length, 5);
-    assert.equal(root.querySelectorAll('.platform-card .badge').length, 3);
+    assert.equal(cards.length, 4);
+    assert.equal(root.querySelectorAll('.platform-card .badge').length, 2);
     assert.match(cards[0]?.textContent ?? '', /Mitarbeitervorteile/);
     const next = buttonByText(root, 'Weiter');
     assert.equal(next?.disabled, true);

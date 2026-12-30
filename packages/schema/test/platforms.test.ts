@@ -10,7 +10,7 @@ const folders = readdirSync(platformsDir).filter((name) => statSync(join(platfor
 
 describe('bundled platform descriptors', () => {
   it('has a platform.json in every platform folder', () => {
-    assert.ok(folders.length >= 5);
+    assert.ok(folders.length >= 4);
     for (const folder of folders) {
       assert.doesNotThrow(() => statSync(join(platformsDir, folder, 'platform.json')), folder);
     }
