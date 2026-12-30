@@ -10,7 +10,7 @@
     "en": "Employee benefits through your employer's Benefits@Work portal.",
     "de": "Mitarbeitervorteile über das Benefits@Work-Portal Ihres Arbeitgebers."
   },
-  "accentColor": "#c8954f",
+  "accentColor": "#d4b386",
   "settings": [
     {
       "key": "tenant",
