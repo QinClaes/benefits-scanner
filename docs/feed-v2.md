@@ -140,7 +140,7 @@ Initial descriptors: `benefitsatwork` (tenant-path), `cera` (absolute), `eneco`,
     "reason": "Catalogus bevestigt geen bestelbaarheid."
   },
   "eligibility": [], // optional, plain text
-  "practical": [{ "kind": "dates", "text": "…" }], // optional: dates | delivery | location
+  "practical": [{ "kind": "dates", "text": "…", "variant": "summary" }], // optional: dates | delivery | location; variant (optional): summary | description
   "sources": [{ "type": "catalogue", "url": "https://…", "checkedAt": "…" }], // provenance (optional for listed-only platforms)
   "firstSeenAt": "2026-12-03T19:01:41Z",
   "contentHash": "sha256…" // hash of translatable text; overlays key on it
@@ -155,6 +155,10 @@ Rules:
   descriptor's `allowedOrigins`.
 - Matching hostnames must pass `validHostname` and must not be intermediaries unless
   `relationship: "direct_platform_benefit"`.
+- `practical[].variant` distinguishes a short source mention (`summary`) from the full source text
+  (`description`) of the same kind; absent = unspecified. Additive (v2.0).
+- Tenant paths must start with a single `/` and contain no `..`/`.` segments (also percent-encoded),
+  backslashes, whitespace or control characters.
 - `basis` is diagnostic only. The extension treats all bases identically (user decision).
 
 ## 4. Translation overlay (`schemaVersion: 1`)

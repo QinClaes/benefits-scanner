@@ -23,6 +23,7 @@ import {
   type PlatformFeed,
   type PlatformSetting,
   PRACTICAL_KINDS,
+  PRACTICAL_VARIANTS,
   type Practical,
   RELATIONSHIPS,
   type Redemption,
@@ -226,7 +227,7 @@ export function validateDescriptor(input: unknown): PlatformDescriptor {
 function translationRef(value: unknown, path: string): TranslationRef {
   const record = obj(value, path);
   const p = safeRelativePath(record.path);
-  if (!p || !p.startsWith('/v2/translations/') || !p.endsWith('.json')) fail(`${path}.path`, 'invalid path');
+  if (!p?.startsWith('/v2/translations/') || !p.endsWith('.json')) fail(`${path}.path`, 'invalid path');
   return {
     path: p as string,
     sha256: sha256(record.sha256, `${path}.sha256`),
@@ -366,10 +367,12 @@ function availability(value: unknown, path: string): Availability {
 
 function practical(value: unknown, path: string): Practical {
   const record = obj(value, path);
-  return {
+  const result: Practical = {
     kind: choice(record.kind, PRACTICAL_KINDS, `${path}.kind`),
     text: text(record.text, `${path}.text`, LIMITS.text.practical),
   };
+  if (record.variant != null) result.variant = choice(record.variant, PRACTICAL_VARIANTS, `${path}.variant`);
+  return result;
 }
 
 function source(value: unknown, path: string): OfferSource {

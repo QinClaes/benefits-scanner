@@ -1,0 +1,114 @@
+{
+ "data": {
+  "categories": [
+   {
+    "id": "10",
+    "name": "Tuin",
+    "urlPath": "alle-voordelen/tuin",
+    "level": 3,
+    "parentId": "4"
+   },
+   {
+    "id": "13",
+    "name": "Eten & drinken",
+    "urlPath": "alle-voordelen/eten-drinken",
+    "level": 3,
+    "parentId": "4"
+   },
+   {
+    "id": "16",
+    "name": "Festivals & concerten ",
+    "urlPath": "alle-voordelen/festivals-concerten",
+    "level": 3,
+    "parentId": "4"
+   },
+   {
+    "id": "19",
+    "name": "Cultuur",
+    "urlPath": "alle-voordelen/cultuur",
+    "level": 3,
+    "parentId": "4"
+   },
+   {
+    "id": "2",
+    "name": "Default Category",
+    "urlPath": "",
+    "level": 1,
+    "parentId": "1"
+   },
+   {
+    "id": "22",
+    "name": "Shopping",
+    "urlPath": "alle-voordelen/shopping",
+    "level": 3,
+    "parentId": "4"
+   },
+   {
+    "id": "25",
+    "name": "Sport & ontspanning",
+    "urlPath": "alle-voordelen/sport-ontspanning",
+    "level": 3,
+    "parentId": "4"
+   },
+   {
+    "id": "28",
+    "name": "Reizen & uitstappen",
+    "urlPath": "alle-voordelen/reizen-uitstappen",
+    "level": 3,
+    "parentId": "4"
+   },
+   {
+    "id": "31",
+    "name": "KBC-voordelen",
+    "urlPath": "alle-voordelen/kbc-voordelen",
+    "level": 3,
+    "parentId": "4"
+   },
+   {
+    "id": "34",
+    "name": "NL: voordelen in kijker ",
+    "urlPath": "voordelen-in-de-kijker",
+    "level": 2,
+    "parentId": "2"
+   },
+   {
+    "id": "4",
+    "name": "Alle voordelen",
+    "urlPath": "alle-voordelen",
+    "level": 2,
+    "parentId": "2"
+   },
+   {
+    "id": "40",
+    "name": "FR: voordelen in de kijker",
+    "urlPath": "voordelen-in-de-kijker-fr",
+    "level": 2,
+    "parentId": "2"
+   },
+   {
+    "id": "43",
+    "name": "DE: voordelen in de kijker",
+    "urlPath": "de-voordelen-in-de-kijker",
+    "level": 2,
+    "parentId": "2"
+   },
+   {
+    "id": "48",
+    "name": "Wijn",
+    "urlPath": "alle-voordelen/wijn",
+    "level": 3,
+    "parentId": "4"
+   },
+   {
+    "id": "7",
+    "name": "Huis & decoratie",
+    "urlPath": "alle-voordelen/huis-decoratie",
+    "level": 3,
+    "parentId": "4"
+   }
+  ]
+ },
+ "extensions": {
+  "request-id": "00000000-0000-0000-0000-000000000000"
+ }
+}

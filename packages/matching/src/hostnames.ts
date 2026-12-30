@@ -62,6 +62,7 @@ export const INTERMEDIARIES: readonly string[] = Object.freeze([
   'webgains.com',
   'linksynergy.com',
   'doubleclick.net',
+  'safelinks.protection.outlook.com',
   // app stores
   'apps.apple.com',
   'itunes.apple.com',
@@ -154,6 +155,14 @@ export function relationshipFor(
 ): 'merchant' | 'direct_platform_benefit' | null {
   if (!isIntermediary(hostname)) return 'merchant';
   const registrable = INTERMEDIARIES.find((domain) => within(hostname, domain)) ?? hostname;
-  const label = registrable.split('.')[0] ?? '';
-  return brandTokens(merchantName).includes(label) ? 'direct_platform_benefit' : null;
+  return brandTokens(merchantName).includes(brandLabel(registrable)) ? 'direct_platform_benefit' : null;
+}
+
+const GENERIC_SECOND_LEVEL = new Set(['com', 'co', 'net', 'org']);
+
+/** Brand label of a listed domain: "apps.apple.com" → "apple", "amazon.com.be" → "amazon". */
+function brandLabel(domain: string): string {
+  const labels = domain.split('.');
+  const secondLevel = labels.at(-2) ?? '';
+  return GENERIC_SECOND_LEVEL.has(secondLevel) && labels.length > 2 ? (labels.at(-3) ?? '') : secondLevel;
 }

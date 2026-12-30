@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="nl">
+<head><title>Tenant</title>
+<script>var cbg3IsUser = false;</script></head>
+<body>
+<main id="main-content">
+<form method="POST" name="cbg-login--form" novalidate="novalidate" data-direct-call="true" action="&#x2F;login" id="cbg-login--form">
+<fieldset class="cbg3-form--animation-offset"><div class="row ">
+<div class="cbg3-form--item columns small-12 error"><label for="loginData&#x5B;email&#x5D;">E-mailadres</label><input type="email" name="loginData&#x5B;email&#x5D;" required="required" id="loginData&#x5B;email&#x5D;" class="input-error" value="nobody&#x40;example.invalid">
+<small aria-labelledby="loginData[email]" class="cbg3-form--error">Gelieve jouw invoer na te kijken.</small>
+</div>
+</div>
+<div class="row ">
+<div class="cbg3-form--item columns small-12 relative error"><label for="loginData&#x5B;password&#x5D;">Wachtwoord</label><input type="password" name="loginData&#x5B;password&#x5D;" required="required" autocomplete="off" id="loginData&#x5B;password&#x5D;" class="input-error" value="">
+<small aria-labelledby="loginData[password]" class="cbg3-form--error">Gelieve jouw invoer na te kijken.</small>
+</div>
+</div>
+</fieldset>
+<div class="row ">
+<div class="columns small-12 medium-6 medium-push-6"><div class="cbg3-form--submit-standard right">
+<input type="submit" name="cbg3-submit" id="cbg3-submit-login" value="Inloggen">
+</div></div>
+<div class="columns small-12 medium-6 medium-pull-6">
+    <button type="button"
+            aria-haspopup="dialog"
+            class="cbg3-form--password-forgot cbg3-link cbg3-overlay--open"
+            data-overlay-id="cbg3-overlay--password-forgot">
+        Wachtwoord vergeten?    </button>
+</div>
+</div>
+</form>
+<form method="POST" name="cbg-password-reset-code-send--form" novalidate="novalidate" data-direct-call="false" action="&#x2F;api&#x2F;password-reset-send" data-accept-html="1" data-after-success-event="form&#x3A;reset&#x3A;password&#x3A;send_success" id="cbg-password-reset-code-send--form">
+<fieldset><div class="row ">
+<p><strong>Sluit dit venster niet!</strong> Wij sturen je per e-mail een code, waarmee je je wachtwoord opnieuw kunt instellen.</p>
+<p>Geef hieronder jouw e-mailadres in, zoals gekozen tijdens de registratie.</p>
+<div class="cbg3-form--item columns small-12"><label for="pwResetMail&#x5B;email&#x5D;">E-mailadres</label><input type="email" name="pwResetMail&#x5B;email&#x5D;" required="required" id="pwResetMail&#x5B;email&#x5D;" value="">
+<small aria-labelledby="pwResetMail[email]" class="cbg3-form--error ">Gelieve jouw invoer na te kijken</small>
+</div>
+</div>
+</fieldset>
+<div class="row ">
+<div class="cbg3-form--item"><div class="cbg3-form--submit-standard right">
+<input type="submit" name="cbg3-submit" id="cbg3-submit" value="Stuur&#x20;e-mail">
+</div></div>
+</div>
+</form>
+</main>
+</body></html>

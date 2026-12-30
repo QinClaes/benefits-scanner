@@ -1,0 +1,2320 @@
+{
+  "$comment": "Reviewed, evidence-backed merchant identities for Cera promotions (identity only, never availability). Products bind by pinned localId + exact title + exact Cera URL (+ required restriction wording); references bind by pinned localId + URL + exact source type/url/page. Hosts are exact, no subdomain wildcards. directLinks: promotion-specific reviewed hosts that must appear as a link in the named product field.",
+  "version": 2,
+  "identities": [
+    {
+      "name": "BergHOFF Belgium",
+      "hosts": ["berghoff-belgium.be", "www.berghoff-belgium.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://berghoff-belgium.be/pages/algemene-voorwaarden",
+        "excerpt": "BergHOFF Belgium identifies www.berghoff-belgium.be as its webshop.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "Continuo_BergHOFF",
+          "localId": "sku:e1d48c63124eb5b53ab2c2952e3c9595",
+          "url": "https://voordelen.cera.coop/berghoff",
+          "title": "BergHOFF"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "DOMO",
+      "hosts": ["domo-elektro.be", "www.domo-elektro.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://domo-elektro.be/en/disclaimer",
+        "excerpt": "DOMO terms identify www.domo-elektro.be as the webshop.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "Continuo_DOMO",
+          "localId": "sku:110e32e46ac685c8566913277fe3c3ab",
+          "url": "https://voordelen.cera.coop/domo",
+          "title": "DOMO"
+        }
+      ],
+      "references": [
+        {
+          "localId": "url:ac6f9714950d194b5a57cfde8579bad3",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/domo-ll_125058b9bec74b2e98766ff499ed8264",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 34
+          }
+        }
+      ]
+    },
+    {
+      "name": "Combekk",
+      "hosts": ["combekk.com", "combekk.nl"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://combekk.com/",
+        "excerpt": "COMBEKK cookware site explicitly links its Dutch site combekk.nl.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "Continuo_Combekk",
+          "localId": "sku:2f69c381dea6c5bca40d66220226db16",
+          "url": "https://voordelen.cera.coop/combekk",
+          "title": "Combekk"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Princess Traveller",
+      "hosts": ["princesstraveller.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://princesstraveller.com/product/pt-01-evo",
+        "excerpt": "Princess Traveller describes its PT-01 luggage collection.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "Continuo_PrincessTraveller",
+          "localId": "sku:9f03c7ac3c6592d3a59d2b1b3c8106a8",
+          "url": "https://voordelen.cera.coop/princess-traveller",
+          "title": "Princess Traveller"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "BREND",
+      "hosts": ["brendshop.nl", "www.brendshop.nl"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://brendshop.nl/",
+        "excerpt": "BREND Shop identifies its kitchen/home products and business address in Haelen.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_BREND",
+          "localId": "sku:9adf274da7aa7c8e793f7f473a00715b",
+          "url": "https://voordelen.cera.coop/brend-2026-09",
+          "title": "BREND"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Aerts Speculaas",
+      "hosts": ["aertsspeculaas.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://aertsspeculaas.be/",
+        "excerpt": "Aerts identifies its family recipe since 1927 and Lokeren address.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_Aerts",
+          "localId": "sku:1c77173202c6f55e8ccc4bd92d5e5e1a",
+          "url": "https://voordelen.cera.coop/aerts-speculaas",
+          "title": "Aerts Speculaas"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Sterkstokers",
+      "hosts": ["sterkstokers.be", "www.sterkstokers.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://sterkstokers.be/terms-of-s-ervice",
+        "excerpt": "Terms identify Sterkstokers BV and www.sterkstokers.be.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_SterkstokersZeroo",
+          "localId": "sku:05fc6fc8d264fe913fab82c51a1d6d02",
+          "url": "https://voordelen.cera.coop/sterkstokers-zeroo",
+          "title": "Sterkstokers ZEROO"
+        },
+        {
+          "sku": "2026_09_SterkstokersBoeremelk",
+          "localId": "sku:71e1e9c3753793badc6e4f4e2d664c0f",
+          "url": "https://voordelen.cera.coop/sterkstokers-boeremelk",
+          "title": "Sterkstokers: Boeremelk likeurdoos"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Ray & Jules",
+      "hosts": ["ray-jules.com", "www.ray-jules.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://ray-jules.com/en/nature-point",
+        "excerpt": "Ray & Jules identifies its Belgian solar-roasted coffee business.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_11_RayJules",
+          "localId": "sku:24cb8eb7c08a49daa87d504a9c7a5ab6",
+          "url": "https://voordelen.cera.coop/ray-jules-kerstpakket",
+          "title": "Ray & Jules kerstpakket"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Waltson Chips",
+      "hosts": ["waltson.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://waltson.be/smaken",
+        "excerpt": "Waltson describes its artisan chips and Staden contact address.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_10_WaltsonChips",
+          "localId": "sku:4a46b5fb7211c5017582d1e2a0a9af41",
+          "url": "https://voordelen.cera.coop/waltson-chips",
+          "title": "Waltson Chips"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Crumbel",
+      "hosts": ["crumbel.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://crumbel.be/nl/b2c/crumbel",
+        "excerpt": "Crumbel identifies its Belgian family biscuit business; not Crumbl Cookies.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_10_Crumbel",
+          "localId": "sku:7b7ced217c17713620d2b2724fa6cc95",
+          "url": "https://voordelen.cera.coop/crumbel-geschenkdoos",
+          "title": "Crumbel Cadeaudoos"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "The Better Cookie / KarmaKarma",
+      "hosts": ["karmakarma.be", "www.karmakarma.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://karmakarma.be/en/collections/healthy-cookies",
+        "excerpt": "KarmaKarma explicitly identifies The Better Cookie, organic cookies with Nutri-Score A.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_10_TheBetterCookie",
+          "localId": "sku:c156ef96e6d680639e72e45cfe093bbf",
+          "url": "https://voordelen.cera.coop/the-better-cookie",
+          "title": "The Better Cookie"
+        },
+        {
+          "sku": "2026_10_TheBetterCookieSpeculoos",
+          "localId": "sku:fe861f9c35263151d758bc3e9afad9d3",
+          "url": "https://voordelen.cera.coop/the-better-cookie-speculoos",
+          "title": "The Better Cookie Speculoos Dream"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Le Parfum de Nathalie",
+      "hosts": ["leparfumdenathalie.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://leparfumdenathalie.be/over-nathalie",
+        "excerpt": "Nathalie Baeten-Coucke is identified as the founder of Le Parfum de Nathalie.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_NathalieBaeten",
+          "localId": "sku:cb21cd8b1bc9456b3cced9351e6101a5",
+          "url": "https://voordelen.cera.coop/nathalie-baeten",
+          "title": "Le Parfum de Nathalie: geuren en verzorging"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "GOFLUO",
+      "hosts": ["gofluo.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://gofluo.com/",
+        "excerpt": "GOFLUO identifies its reflective apparel, Belgian address and contact@gofluo.com.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_GoFluo",
+          "localId": "sku:f65ac37f04e025fc455da745f75cd208",
+          "url": "https://voordelen.cera.coop/gofluo",
+          "title": "GOFLUO"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Couvert / Deel een koe",
+      "hosts": ["couvert.be", "www.couvert.be", "deeleenkoe.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://couvert.be/nl/ons-verhaal",
+        "excerpt": "Couvert explicitly says Deel een Koe became part of Couvert; deeleenkoe.be identifies the same business.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_DeelEenKoe",
+          "localId": "sku:cc35e10d2047fe62a7621899294942f3",
+          "url": "https://voordelen.cera.coop/deel-een-koe",
+          "title": "Deel een koe"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "RIEDEL glassware",
+      "hosts": ["riedel.com", "www.riedel.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://riedel.com/en-us/all-about-riedel",
+        "excerpt": "RIEDEL identifies its crystal/glassware business; not riedel.net communications.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_10_Riedel",
+          "localId": "sku:e26ae14b3c092d9110f995891edd25ab",
+          "url": "https://voordelen.cera.coop/riedel-set-van-8-wijnglazen",
+          "title": "RIEDEL: set van 8 wijnglazen"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Aveve",
+      "hosts": ["www.aveve.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.aveve.be/nl",
+        "excerpt": "Aveve public shop, stores and bread mixes.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_Aveve_walnootenolie",
+          "localId": "sku:3f46b765a63326d8330a9d0fc2345b65",
+          "url": "https://voordelen.cera.coop/aveve-walnootolie",
+          "title": "Cera-walnootolie bij Aveve"
+        },
+        {
+          "sku": "2026_09_AveveBroodmix",
+          "localId": "sku:426bdac1f46ed2a1c7f25fdaa4e01092",
+          "url": "https://voordelen.cera.coop/aveve-broodmixen",
+          "title": "Aveve: All-in broodmixen"
+        },
+        {
+          "sku": "2026_09_AveveKerstbomen",
+          "localId": "sku:ddac6c1b48370e252c87f72cd595d818",
+          "url": "https://voordelen.cera.coop/aveve-kerstbomen",
+          "title": "Aveve Kerstbomen"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "AVA",
+      "hosts": ["ava.be", "www.ava.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://ava.be/nl/tafeldecoratie",
+        "excerpt": "Belgian AVA shop links www.ava.be; not AVA pressure washers.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_AvaKerstartikelen",
+          "localId": "sku:aca457de7d24469736b0e394e412f4b3",
+          "url": "https://voordelen.cera.coop/ava-kerstartikelen",
+          "title": "AVA kunstkerstbomen"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Prik&Tik",
+      "hosts": ["prikentik.be", "www.prikentik.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://prikentik.be/algemene-info/algemene-voorwaarden",
+        "excerpt": "Prik & Tik CV identifies its Belgian drinks retail business.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_PrikTikTietje",
+          "localId": "sku:ae44c433a5bd399a2ce42fb78cdebe2d",
+          "url": "https://voordelen.cera.coop/prik-tik-tietje",
+          "title": "Prik&Tik Tietje"
+        },
+        {
+          "sku": "2026_09_PrikTikSirJames",
+          "localId": "sku:b2e01ceabc28f693555bb2d077426c36",
+          "url": "https://voordelen.cera.coop/prik-tik-sir-james-mocktails",
+          "title": "Prik&Tik: Sir James 101"
+        }
+      ],
+      "references": [
+        {
+          "localId": "url:5058f1a7c4b5113a7847cec16e46868e",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/prik-tik-lindemans-2026-05_e6b698ffcaf34c42aaf73cc50990be04",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 28
+          }
+        }
+      ]
+    },
+    {
+      "name": "Omnia Travel",
+      "hosts": ["omniatravel.be", "www.omniatravel.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://omniatravel.be/nl/privacy-policy",
+        "excerpt": "Omnia Travel identifies its Leuven business and www.omniatravel.be.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_OmniaTravel",
+          "localId": "sku:175b681465cc5b65ae855ef063a7d702",
+          "url": "https://voordelen.cera.coop/omnia-travel-2026-09",
+          "title": "Omnia Travel"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "KBC",
+      "hosts": ["www.kbc.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.kbc.be/particulieren/nl.html",
+        "excerpt": "KBC Bank and Insurance public Belgian consumer site; no private banking subdomains.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "Continuo_KBC_Woonkrediet",
+          "localId": "sku:3eefc92b9859489aa1980e1a170d3b33",
+          "url": "https://voordelen.cera.coop/kbc-woonkrediet",
+          "title": "KBC Woningkrediet"
+        },
+        {
+          "sku": "Continuo_KBC_WebinarsEnPodcasts",
+          "localId": "sku:b0ed68b2304e036a0d558a6ac8efe9df",
+          "url": "https://voordelen.cera.coop/kbc-webinars-en-podcasts",
+          "title": "KBC-webinars en podcasts"
+        },
+        {
+          "sku": "2026_09_KBC_ongevallenverzekering",
+          "localId": "sku:b801510501542a251e649451967c743b",
+          "url": "https://voordelen.cera.coop/kbc-polis-voor-uw-ongevallen",
+          "title": "KBC-polis voor uw ongevallen"
+        },
+        {
+          "sku": "Continuo_KBC_Plusrekening",
+          "localId": "sku:bf09fa93760352dcc7ba8c8ef1ae7d40",
+          "url": "https://voordelen.cera.coop/gratis-kbc-plusrekening",
+          "title": "KBC-Jongerenrekening"
+        }
+      ],
+      "references": [
+        {
+          "localId": "url:f4dddd3867bd10cd8fd6ceb44ca04620",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/kbc-jongerenrekening_49e265063ea5437380b3bed7529cd5ae",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 45
+          }
+        },
+        {
+          "localId": "url:fea7115a9fc09c0514441febb662b609",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/kbc-woonkrediet-ll_341745db87cc4c6b8642777499a59e76",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 45
+          }
+        },
+        {
+          "localId": "url:5d5b3e714f3d08bc02fa7adf13a8f19d",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/kbc-reisverzekering-2026-05_f810eac1911b4addbb584c422a73f5d9",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 45
+          }
+        }
+      ]
+    },
+    {
+      "name": "bol",
+      "hosts": ["www.bol.com"],
+      "relationship": "direct_platform_benefit",
+      "evidence": {
+        "url": "https://www.bol.com/be/nl/",
+        "excerpt": "Bol Belgian storefront explicitly offers its own gift cards; direct platform benefit, not a supplier listing.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_bol",
+          "localId": "sku:ae7def321b98e8499957ecfc5d2ab784",
+          "url": "https://voordelen.cera.coop/bol-2026-09",
+          "title": "Bol"
+        }
+      ],
+      "references": [
+        {
+          "localId": "url:4d650dfa21160b6054a4124a16922c21",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/bol-202605_b0b96be1a91d49d6b18cca97606f4f0c",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 36
+          }
+        }
+      ]
+    },
+    {
+      "name": "Disneyland Paris",
+      "hosts": ["disneylandparis.com", "www.disneylandparis.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.disneylandparis.com/market-selection",
+        "excerpt": "Official Disneyland Paris market selection includes Belgium.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_Disneyland",
+          "localId": "sku:1308c2865926d979846b5ac80efd341f",
+          "url": "https://voordelen.cera.coop/disneyland-paris",
+          "title": "Disneyland® Paris"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Disney on Ice",
+      "hosts": ["disneyonice.com", "www.disneyonice.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://disneyonice.com/nl-be/faq",
+        "excerpt": "Official Belgian Disney on Ice FAQ.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_12_DisneyOnIce",
+          "localId": "sku:0c74fc724b627c9330c1a485b2587e9f",
+          "url": "https://voordelen.cera.coop/disney-on-ice",
+          "title": "Disney on Ice"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "CAVALLUNA",
+      "hosts": ["cavalluna.com", "www.cavalluna.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.cavalluna.com/en/the-colours-of-life",
+        "excerpt": "Official CAVALLUNA 2026/27 horse show.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_06_Cavalluna",
+          "localId": "sku:a24e8b9a954048cb7d45d8c5188eba83",
+          "url": "https://voordelen.cera.coop/cavalluna",
+          "title": "CAVALLUNA"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Plantentuin Meise",
+      "hosts": ["plantentuinmeise.be", "www.plantentuinmeise.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.plantentuinmeise.be/nl/agenda/lichtfestival-n31f",
+        "excerpt": "Plantentuin Meise explicitly lists Floridylle.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_PlantentuinMeise",
+          "localId": "sku:61993cb5a3405e7900ce8e797b19b046",
+          "url": "https://voordelen.cera.coop/plantentuin-meise",
+          "title": "Plantentuin Meise: Floridylle"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Concertgebouw Brugge",
+      "hosts": ["concertgebouw.be", "www.concertgebouw.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://concertgebouw.be/nl/nl-contact",
+        "excerpt": "Concertgebouw Brugge identifies its address at t Zand 34 in Bruges.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "Continuo_ConcertgebouwBrugge",
+          "localId": "sku:876d4b3e91b0f084a72bfccb802d0a77",
+          "url": "https://voordelen.cera.coop/concertgebouw-brugge",
+          "title": "Concertgebouw Brugge"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Mu.ZEE",
+      "hosts": ["muzee.be", "www.muzee.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://muzee.be/nl/museum-1",
+        "excerpt": "Mu.ZEE identifies its modern and contemporary art museum in Ostend.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_06_MuZEE_StatuettesKleinsculptuurInHuis",
+          "localId": "sku:b3a6bcbfaddbd66847dac8e931b6524b",
+          "url": "https://voordelen.cera.coop/mu-zee",
+          "title": "Mu.ZEE - Statuettes. Kleinsculptuur in huis"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Jumping Mechelen",
+      "hosts": ["jumping-mechelen.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://jumping-mechelen.com/en/contact",
+        "excerpt": "Jumping Mechelen vzw identifies its Belgian business and event.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_JumpingMechelen",
+          "localId": "sku:4ecdd98a78c2a6fc8f1582e7d297e550",
+          "url": "https://voordelen.cera.coop/jumping-mechelen",
+          "title": "Jumping Mechelen: JM Kids Day"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Supercube Belgium",
+      "hosts": ["supercube.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://supercube.com/nl/terms-conditions",
+        "excerpt": "Supercube SRL identifies Belgian enterprise 1026702735; not the Scottish karaoke business.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_05_Supercube",
+          "localId": "sku:8920c6efabc0e17cf29234725a6254c7",
+          "url": "https://voordelen.cera.coop/supercube",
+          "title": "Supercube"
+        }
+      ],
+      "references": [
+        {
+          "localId": "url:558189e2201994bd02c64036db6b8cab",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/supercube-2026_b3e4345bf28f4f7eb79f6a013d2e23f8",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 40
+          }
+        }
+      ]
+    },
+    {
+      "name": "BRITA Urban Trail Series",
+      "hosts": ["urbantrailseries.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://urbantrailseries.be/",
+        "excerpt": "Official BRITA Urban Trail Series language-selection site.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_05_UrbanTrails",
+          "localId": "sku:1948752f04f2c2aaa6ff17e26d10b5a1",
+          "url": "https://voordelen.cera.coop/brita-urban-trail-series",
+          "title": "BRITA Urban Trail Series"
+        }
+      ],
+      "references": [
+        {
+          "localId": "url:cacdc1eeb40bf427c95e77bbf6607d84",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/urban-trails-2026_b4454b99fd91498db2258054c2759ebf",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 37
+          }
+        }
+      ]
+    },
+    {
+      "name": "Torfs",
+      "hosts": ["torfs.be", "www.torfs.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.torfs.be/nl/vp/online-shopping",
+        "excerpt": "Torfs identifies its Belgian footwear shop.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:1648c552c38378c1e8373a6e003fdbce",
+          "url": "https://voordelen.cera.coop/torfs",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+            "page": 52
+          }
+        }
+      ]
+    },
+    {
+      "name": "ZEB",
+      "hosts": ["zeb.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://zeb.be/policies/terms-of-service",
+        "excerpt": "The Fashion Society identifies ZEB e-shop.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:302cc4825a6dcdda3e1ce80a4efabc8b",
+          "url": "https://voordelen.cera.coop/zeb-pointcarre-fashionstore",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+            "page": 52
+          }
+        }
+      ]
+    },
+    {
+      "name": "PointCarré",
+      "hosts": ["pointcarre.be", "www.pointcarre.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://pointcarre.be/",
+        "excerpt": "PointCarré identifies its Belgian multibrand fashion shop.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:302cc4825a6dcdda3e1ce80a4efabc8b",
+          "url": "https://voordelen.cera.coop/zeb-pointcarre-fashionstore",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+            "page": 52
+          }
+        }
+      ]
+    },
+    {
+      "name": "The Fashion Store",
+      "hosts": ["thefashionstore.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://thefashionstore.be/",
+        "excerpt": "The Fashion Store Belgian multibrand clothing shop.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:302cc4825a6dcdda3e1ce80a4efabc8b",
+          "url": "https://voordelen.cera.coop/zeb-pointcarre-fashionstore",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+            "page": 52
+          }
+        }
+      ]
+    },
+    {
+      "name": "Maasmechelen Village",
+      "hosts": ["maasmechelenvillage.com", "www.maasmechelenvillage.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://maasmechelenvillage.com/en/frequently-asked-questions",
+        "excerpt": "Maasmechelen Village identifies its gift-card and shopping site. Separate tombola is deliberately not included.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:476ae70cbccc6eb6fc93fb31b92900e0",
+          "url": "https://voordelen.cera.coop/maasmechelen-village",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+            "page": 52
+          }
+        }
+      ]
+    },
+    {
+      "name": "Le Pain Quotidien",
+      "hosts": ["lepainquotidien.com", "www.lepainquotidien.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://lepainquotidien.com/be/en/contact",
+        "excerpt": "Le Pain Quotidien Belgium identifies its Brussels business.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:4c38438dbec3713727de5773bf9310bf",
+          "url": "https://voordelen.cera.coop/le-pain-quotidien-brunch-voor-2",
+          "source": {
+            "type": "sitemap",
+            "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Foodbag",
+      "hosts": ["foodbag.be", "www.foodbag.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://foodbag.be/fr/legal/conditions-generales",
+        "excerpt": "Foodbag is a product of Smartmat NV, Ghent.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:0004fa022f2411b24d6fd058ff308739",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/foodbag-2026_9d1f32af437c435e8e3c8d8ad02bb302",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 26
+          }
+        }
+      ]
+    },
+    {
+      "name": "BAVET",
+      "hosts": ["bavet.eu"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://bavet.eu/",
+        "excerpt": "BAVET identifies its Belgian spaghetti restaurants.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:1017b0ee419e6651d2473b1945f5bb5f",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/bavet-2026_d09e252c1da84e93b45eb17148566b65",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 23
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kinepolis Belgium",
+      "hosts": ["kinepolis.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://kinepolis.com/",
+        "excerpt": "Kinepolis market selection explicitly links kinepolis.be for Belgium.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:b511fdb37eb4e8738972b9fb7fdc2c1c",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/kinepolis-2026-05_55b103cd19e5463d8bb6767fc866d02c",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 38
+          }
+        }
+      ]
+    },
+    {
+      "name": "SnowWorld",
+      "hosts": ["snowworld.com", "www.snowworld.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://snowworld.com/nl/antwerpen",
+        "excerpt": "SnowWorld identifies its Belgian Antwerp ski venue.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:d1f14bdcd99afabe81c40eb7b8acfd3f",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/snowworld-202605_FEB534DFF7B84451BA1B2E37DA2362F7",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 38
+          }
+        }
+      ]
+    },
+    {
+      "name": "Blue-bike",
+      "hosts": ["blue-bike.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://blue-bike.be/over-ons",
+        "excerpt": "Blue-bike identifies its Belgian shared-bike service.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:f834ea508bc303394437b204ec95c0cf",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/blue-bike-2026_313DAE845C2F4CFE885D63844D2D3219",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 21
+          }
+        }
+      ]
+    },
+    {
+      "name": "Foot Locker Belgium",
+      "hosts": ["footlocker.be", "www.footlocker.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.footlocker.be/",
+        "excerpt": "Belgian Foot Locker site; this exact Cera promotion explicitly restricts redemption to Belgian physical stores.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_10_FootLocker",
+          "localId": "sku:0116a1bd4d105b3f53d5e9184d4257ec",
+          "url": "https://voordelen.cera.coop/foot-locker-1",
+          "title": "Foot Locker",
+          "requiredRestriction": "enkel inwisselbaar in Belgische Foot Locker-winkels (niet via de online store)"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Colruyt",
+      "hosts": ["www.colruyt.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.colruyt.be/nl/over-colruyt",
+        "excerpt": "Colruyt identifies its Belgian supermarket business; no automatic Collect&Go or group-wide mapping.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_ColruytBioPlanet",
+          "localId": "sku:388689a2a1a636744d6e60ff3aec914f",
+          "url": "https://voordelen.cera.coop/colruyt-bioplanet",
+          "title": "Colruyt en Bio-Planet: dubbel voordeel"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Bio-Planet",
+      "hosts": ["www.bioplanet.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.bioplanet.be/nl",
+        "excerpt": "Bio-Planet public Belgian shop, products and stores.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_ColruytBioPlanet",
+          "localId": "sku:388689a2a1a636744d6e60ff3aec914f",
+          "url": "https://voordelen.cera.coop/colruyt-bioplanet",
+          "title": "Colruyt en Bio-Planet: dubbel voordeel"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "The Gardener Gin",
+      "hosts": ["the-gardener.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://the-gardener.com/en-us/pages/our-story-fp",
+        "excerpt": "The Gardener identifies its French Riviera gin and founders, not an unrelated gardening business.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_Gin",
+          "localId": "sku:4378a630e55ab321c10f4e719a01e5c4",
+          "url": "https://voordelen.cera.coop/the-gardener-gin",
+          "title": "The Gardener: French Riviera Gin"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Brésor",
+      "hosts": ["bresor.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://bresor.be/",
+        "excerpt": "Brésor identifies its coffee and Paul Van Himst family business.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "Continuo_Bresor",
+          "localId": "sku:552972ea7a7f8c4b85c8eb581d7f1a0f",
+          "url": "https://voordelen.cera.coop/bresor",
+          "title": "Brésor"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Nuna Europe",
+      "hosts": ["nunababy.eu"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://nunababy.eu/en/all-products",
+        "excerpt": "Public Nuna EU catalogue identifies its pushchairs and car seats; page content also indexed publicly, direct request returned 403.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_NunaBuggy",
+          "localId": "sku:69d48ce917d57e1ef57eafaacde8193f",
+          "url": "https://voordelen.cera.coop/nuna-buggy",
+          "title": "Nuna en Joie"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Joie",
+      "hosts": ["joiebaby.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://joiebaby.com/eu",
+        "excerpt": "Public Joie catalogue identifies its baby car seats and pushchairs; direct request returned 403.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_NunaBuggy",
+          "localId": "sku:69d48ce917d57e1ef57eafaacde8193f",
+          "url": "https://voordelen.cera.coop/nuna-buggy",
+          "title": "Nuna en Joie"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Casa Conservas",
+      "hosts": ["casaconservas.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://casaconservas.be/algemene-voorwaarden",
+        "excerpt": "Casa Conservas identifies its Antwerp and Geel restaurants and gift shop.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_CasaConservas",
+          "localId": "sku:a9bb6a182240a9a9783e5828b6e1303f",
+          "url": "https://voordelen.cera.coop/casa-conservas",
+          "title": "Casa Conservas"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Strandhotel Cadzand-Bad",
+      "hosts": ["www.strandhotel.eu"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.strandhotel.eu/en/booking-conditions/",
+        "excerpt": "Official Strandhotel Cadzand-Bad booking conditions; Cera retained location identifies Boulevard de Wielingen 49 in Cadzand.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_Strandhotel",
+          "localId": "sku:aa55a909631571720bf3fd35c685a584",
+          "url": "https://voordelen.cera.coop/strandhotel",
+          "title": "Strandhotel"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "De Oesterput Blankenberge",
+      "hosts": ["www.oesterput.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.oesterput.com/",
+        "excerpt": "De Oesterput Devriendt restaurant in Blankenberge; Cera retained location identifies Wenduinse Steenweg 16.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_Oesterput",
+          "localId": "sku:dd1825b4189b9e5a3fe96be689634bfd",
+          "url": "https://voordelen.cera.coop/oesterput",
+          "title": "Oesterput: zeevruchtenfestijn"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Chocolaterie Roma",
+      "hosts": ["www.roma.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.roma.be/",
+        "excerpt": "Belgian Chocolaterie Roma produces schilfertruffels since 1966; not a travel or city portal.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_RomaSchilfertruffels",
+          "localId": "sku:ed83b39889bcd3fcaa8fd958b8e1f891",
+          "url": "https://voordelen.cera.coop/roma-schilfertruffels",
+          "title": "Roma Schilfertruffels"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Candlelight",
+      "hosts": ["candlelightexperience.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://candlelightexperience.com/",
+        "excerpt": "Official Candlelight concert identity; general Fever ticketing and venue domains deliberately excluded.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_CandlelightConcert",
+          "localId": "sku:fd8c23e50b7dd67ff8a4bcc7d7fbcc89",
+          "url": "https://voordelen.cera.coop/candlelight",
+          "title": "Candlelight"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Moose Bar XXL",
+      "hosts": ["www.moosebar.com", "moosebar.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.moosebar.com/",
+        "excerpt": "Official Moose Bar site identifies the 23 January 2027 XXL event; no generic AFAS venue mapping.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_10_MooseBarXXL",
+          "localId": "sku:35272df9dee867c38ac3ad4f050e7c47",
+          "url": "https://voordelen.cera.coop/moose-bar-xxl",
+          "title": "Moose Bar XXL"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "André Rieu",
+      "hosts": ["www.andrerieu.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.andrerieu.com/en",
+        "excerpt": "Official André Rieu artist, tour and shop website.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_AndreRieu",
+          "localId": "sku:74182b15f2b9b52054622297de452f63",
+          "url": "https://voordelen.cera.coop/andre-rieu",
+          "title": "André Rieu"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Béjart Ballet Lausanne",
+      "hosts": ["www.bejart.ch"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.bejart.ch/en/",
+        "excerpt": "Official Béjart Ballet Lausanne company, repertoire and agenda.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_BejartBalletLausanne",
+          "localId": "sku:9769b75df5f86f05d24f23310beea1e3",
+          "url": "https://voordelen.cera.coop/bejart-ballet-lausanne",
+          "title": "Béjart Ballet Lausanne"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Nerdland",
+      "hosts": ["nerdland.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://nerdland.be/",
+        "excerpt": "Nerdland Universe BV explicitly lists Nerdland voor Kleine Nerds 2026.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_NerdlandVoorKleineNerds",
+          "localId": "sku:746bedf2e5bded0db4af10eb85f23610",
+          "url": "https://voordelen.cera.coop/nerdland-voor-kleine-nerds",
+          "title": "Nerdland voor Kleine Nerds 2026"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Hetty Helsmoortel",
+      "hosts": ["www.hettyhelsmoortel.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.hettyhelsmoortel.be/",
+        "excerpt": "Official artist site explicitly lists Missie 2026 and its tour.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2027_01_HettyHelsmoortel",
+          "localId": "sku:26129631a5d9ccac6d1eeee8424257c2",
+          "url": "https://voordelen.cera.coop/hetty-helsmoortel-missie-2026",
+          "title": "Hetty Helsmoortel: Missie 2026"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Team Felix / Hof te Rhode",
+      "hosts": ["hofterhode.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://hofterhode.be/webshop/kruidenbox/",
+        "excerpt": "Hof te Rhode sells the exact Team Felix six-spice box developed with STOP Spices; not unrelated Team Felix companies.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_Kruidenbox",
+          "localId": "sku:77edb6077c97d6b7d752e327dd051794",
+          "url": "https://voordelen.cera.coop/team-felix-kruidenbox",
+          "title": "Team Felix: Kruidenbox"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Ritchie",
+      "hosts": ["www.drinkritchie.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://drinkritchie.com/en",
+        "excerpt": "Official Ritchie Belgian soft-drinks site; identity only, historical May promotion not renewed.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:0a6c9f6622f8c0ee6bd29ea880e34a6a",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/ritchie-2026-05_4af6af6c0bee4324921050407e4c4fa3",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 29
+          }
+        }
+      ]
+    },
+    {
+      "name": "Oatly",
+      "hosts": ["oatly.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://oatly.com/nl-nl",
+        "excerpt": "Official Oatly oat-drink and food-products site.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:26b056d955509371e79b57baa07496f4",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/oatly-2026_D220C2D970B74B2194250BE4EEC70A3F",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 28
+          }
+        }
+      ]
+    },
+    {
+      "name": "WONDR care",
+      "hosts": ["wondr.care"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://wondr.care/",
+        "excerpt": "WONDR vegan hair, body and skincare; not the unrelated wondr.be website.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:d0644bd60b26a9e5bcb46f730bed0da1",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/Wondr_7253D8C1BA6E437CBDF7FB78B3E3442F",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 35
+          }
+        }
+      ]
+    },
+    {
+      "name": "The Park Playground",
+      "hosts": ["theparkplayground.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://theparkplayground.com/nl-be",
+        "excerpt": "Official The Park VR experience site lists its Belgian locations.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:9d307b07e91bbac7630e2f191f970e72",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/the-park-2026-05_4f30103b1cfb432c8dd05b474103ed85",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 40
+          }
+        }
+      ]
+    },
+    {
+      "name": "Domaine du Chant d’Éole",
+      "hosts": ["www.chantdeole.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.chantdeole.be/en_GB/contact",
+        "excerpt": "Official Belgian vineyard, cuvees, guided tours and contact site.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:74f13573244c74a7775f6c5cc9dc266b",
+          "url": "https://voordelen.cera.coop/chant-d-eole",
+          "source": {
+            "type": "sitemap",
+            "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tony’s Chocolonely",
+      "hosts": ["tonyschocolonely.com", "nl.tonyschocolonely.com", "be.tonyschocolonely.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://tonyschocolonely.com/pages/tonys-super-store",
+        "excerpt": "Official Tony’s site explicitly links Dutch and Belgian shops; both Cera URL references retained separately.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:6f4091703f83b72f4f92e123681c76a6",
+          "url": "https://voordelen.cera.coop/tonys-chocolonely-aftelkalender",
+          "source": {
+            "type": "sitemap",
+            "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml"
+          }
+        },
+        {
+          "localId": "url:9d9190f36a14a2e39a056e035994fe5d",
+          "url": "https://voordelen.cera.coop/tony-s-chocolonely-aftelkalender",
+          "source": {
+            "type": "sitemap",
+            "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Lichtgevoelig",
+      "hosts": ["lichtgevoelig.live"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://lichtgevoelig.live/",
+        "excerpt": "Official Flemish musical site describes its story and links its own ticket page; shared SumUp shop excluded.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_03_MusicalLichtgevoelig",
+          "localId": "sku:081342bde70756ad5938bfe25dd11179",
+          "url": "https://voordelen.cera.coop/2026-03-musicallichtgevoelig",
+          "title": "Musical Lichtgevoelig"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Club Classics Belgium",
+      "hosts": ["www.clubclassics.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.clubclassics.be/",
+        "excerpt": "Official Club Classics site identifies the 13 March 2027 Lotto Arena orchestral show; venue and Ticketmaster excluded.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2027_01_ClubClassics",
+          "localId": "sku:199c82d52b8226efde508471cee5777c",
+          "url": "https://voordelen.cera.coop/club-classics-2027",
+          "title": "Club Classics 2027"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Cupido musical",
+      "hosts": ["cupidomusical.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://cupidomusical.be/tickets/",
+        "excerpt": "Official Cupido musical ticket page identifies its 2027 AED Theater production; shared Paylogic host excluded.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_10_Cupido",
+          "localId": "sku:7a160fb10d1f5cc21e2539cdd7a8640c",
+          "url": "https://voordelen.cera.coop/cupido-de-musical",
+          "title": "Cupido - De musical"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Deep Bridge / Sprookjeswandeling",
+      "hosts": ["deepbridge.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://deepbridge.be/shows/sprookjeswandeling-deschorre-2026/",
+        "excerpt": "Producer explicitly identifies the Alice in Wonderland walk in De Schorre from 19 December 2026; not the venue or shared ticket platform.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_Sprookjeswandeling",
+          "localId": "sku:ada8e9ebec764c467ddc1f7260c2da00",
+          "url": "https://voordelen.cera.coop/sprookjeswandeling",
+          "title": "Sprookjeswandeling"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Cleymans & Van Geel",
+      "hosts": ["www.cleymansenvangeel.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.cleymansenvangeel.be/",
+        "excerpt": "Official band site identifies Jelle Cleymans and Jonas Van Geel and links their Lotto Arena concert.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2027_01_CleymansEnVanGeel",
+          "localId": "sku:e7da0e383cee46a784d3a2e3b583190d",
+          "url": "https://voordelen.cera.coop/cleymans-van-geel",
+          "title": "Cleymans & Van Geel"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "KRIKET",
+      "hosts": ["kriket.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://kriket.be/",
+        "excerpt": "Official Belgian cricket-protein snack producer and shop.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:66c5325aaf865dc226df4da70c46c2e0",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/kriket-2026-05_96227c5c41f547f08047a6ddf05abf3a",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 27
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pureto",
+      "hosts": ["pureto.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://pureto.be/",
+        "excerpt": "Pureto identifies its Belgian mashed-potato restaurants, foodtrucks and company BE1006295222; delivery platforms excluded.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:6288763c1ca8d5644b7dd6328f9f06b1",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/pureto-2026-05_65e59c6e8c8e4e8c8d07e7dfb8de9fb9",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 25
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tout Bien Pils",
+      "hosts": ["toutbienpils.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://toutbienpils.com/pages/privacy",
+        "excerpt": "Tout Bien identifies this exact shop domain and its Belgian Merelbeke-Melle address.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:6531bf9e2c13074ad66e3b5ce1e83c8a",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/tout-bien-2026-05_06c32e0822564f539b8fcbbd9051f4ed",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 30
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reggae Geel",
+      "hosts": ["www.reggaegeel.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.reggaegeel.com/nl",
+        "excerpt": "Official festival site and 2026 programme; historical Cera reference not renewed for later editions.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:297a4db5bfa9b98c40ad7bae7a79fb8f",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/reggae-geel-2026_26c39572f97349b9bee52828ace607c6",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 15
+          }
+        }
+      ]
+    },
+    {
+      "name": "Rock Werchter",
+      "hosts": ["www.rockwerchter.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.rockwerchter.be/en/",
+        "excerpt": "Official festival identity; 2026 Thursday and Friday references stay separate and do not establish a 2027 benefit.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:7bb14a7741e8123bbaf022ee6a8a1961",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/Rock-Werchter-Donderdag-2-juli-2026_73DA9FF6CEFE408CB54005C48FAE1F1E",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 14
+          }
+        },
+        {
+          "localId": "url:9fe2846cbbb5c5a43f132d0f6a230b2f",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/Rock-Werchter-Vrijdag-3-juli-2026_BC79C579C07647AE9361299F8B421F6E",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 14
+          }
+        }
+      ]
+    },
+    {
+      "name": "Paradise City",
+      "hosts": ["www.paradisecity.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.paradisecity.be/en/",
+        "excerpt": "Official festival site identifies Steenokkerzeel and company 0422500029; current edition is not a renewed Cera promotion.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:787e7e5687943369a71fe6d42b808e10",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/paradise-city-2026-05_6e65335bbb904b0390f5507ae143423c",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 16
+          }
+        }
+      ]
+    },
+    {
+      "name": "WECANDANCE",
+      "hosts": ["www.wecandance.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.wecandance.be/",
+        "excerpt": "Official festival site identifies company BE0834429929 and its 2026 archive.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:5b7adba54d88abc3e793115d8942ed36",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/wecandance-2026_082e06ade17f4e5caf1bcb27bbcafba2",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 17
+          }
+        }
+      ]
+    },
+    {
+      "name": "Voodoo Village",
+      "hosts": ["www.voodoovillage.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.voodoovillage.be/",
+        "excerpt": "Official festival site and contact; 2027 preregistration is not evidence of a renewed 2026 Cera offer.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:c07fb5b5e77d5ae383284d0a8e1d57af",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/voodoo-village-2026-05_86061471cf0e4ff7b941c93de7375efa",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 17
+          }
+        }
+      ]
+    },
+    {
+      "name": "Werchter Boutique",
+      "hosts": ["www.werchterboutique.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.werchterboutique.be/en/",
+        "excerpt": "Official Live Nation festival site; separate from Rock Werchter and generic Ticketmaster.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:d4595b83a05fb013e85f1a5d24960084",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/werchter-boutique-2026_e5bf32c096d4426cabde5e8f9e1802f0",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 14
+          }
+        }
+      ]
+    },
+    {
+      "name": "Doel Festival",
+      "hosts": ["www.doelfestival.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.doelfestival.be/",
+        "excerpt": "Official Doel music and art festival site and archive; ticketing platform excluded.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:b49fff520ab6335dc3741d27570d99e2",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/doel-festival-2026_503DA87DD47749A0B470C126F98967F6",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 16
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ronquières Festival",
+      "hosts": ["ronquieresfestival.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://ronquieresfestival.be/en/",
+        "excerpt": "Official Ronquières festival identity and 2026 archive images; later edition does not renew the Cera promotion.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:d07d64f2b44683828af84a14fd3254f9",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/ronquieres-2026_81e47c33013247a197c856c87e59b478",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 19
+          }
+        }
+      ]
+    },
+    {
+      "name": "Standaard Boekhandel",
+      "hosts": ["www.standaardboekhandel.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.standaardboekhandel.be/",
+        "excerpt": "Official Belgian bookshop; retained Cera delivery terms explicitly name it as the Nonkels voucher collection partner, not online redemption.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_Nonkels_Ezine",
+          "localId": "sku:4ab44176610f24ae120264e22a8d6758",
+          "url": "https://voordelen.cera.coop/nonkels",
+          "title": "Nonkels: gratis stripalbum",
+          "requiredRestriction": "Standaard Boekhandel"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Museum PARCUM / Abdij van Park",
+      "hosts": ["www.parcum.be", "www.abdijvanpark.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.abdijvanpark.be/museum-parcum",
+        "excerpt": "PARCUM links this museum site, which explicitly lists Verweven Landschappen; not a generic venue relationship.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_ExpoVerwevenLandschappen",
+          "localId": "sku:6a0a5c6a017f17d51e6817a43dd033a7",
+          "url": "https://voordelen.cera.coop/expo-verweven-landschappen",
+          "title": "Expo Verweven Landschappen"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Het Witte Paard",
+      "hosts": ["witte-paard.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://witte-paard.be/blankenberge",
+        "excerpt": "Official producer identifies its Blankenberge shows and Colisee Theatre; not the unrelated unhyphenated domain.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_10_WittePaard",
+          "localId": "sku:ae7bcdce5438aec050e399be349fc4d7",
+          "url": "https://voordelen.cera.coop/het-witte-paard",
+          "title": "Het Witte Paard"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Kamping Kitsch Club Belgium",
+      "hosts": ["www.kampingkitschclub.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.kampingkitschclub.be/",
+        "excerpt": "Official Belgian festival site; Dutch and Pattaya editions and shared ticketing hosts are not mapped.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:1a32bea155d6582676adc7f47eb0b47e",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/kamping-kitsch-2026_c6566020b17844bdb6a022888ef354ed",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 18
+          }
+        }
+      ]
+    },
+    {
+      "name": "WoodWick / Yankee Candle",
+      "hosts": [
+        "woodwick.yankeecandle.com",
+        "www.yankeecandle.com",
+        "woodwick.yankeecandle.co.uk",
+        "www.yankeecandle.co.uk"
+      ],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://woodwick.yankeecandle.com/",
+        "excerpt": "Official WoodWick site links Yankee Candle and the UK/international shop; UK WoodWick site explicitly identifies Yankee Candle Company Europe. Identity only, not Belgian shipping or voucher acceptance.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:2622205c518543c7019aaadd59451881",
+          "url": "https://voordelen.cera.coop/woodwick-en-yankee-candle",
+          "source": {
+            "type": "sitemap",
+            "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pairi Daiza",
+      "hosts": ["www.pairidaiza.eu"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.pairidaiza.eu/nl",
+        "excerpt": "Official Pairi Daiza park site; separate historical URL reference not merged with the SKU-backed promotion.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:398b166a8f6ded283ef45e132d233b04",
+          "url": "https://voordelen.cera.coop/pairi-daiza-09-2026",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+            "page": 18
+          }
+        }
+      ]
+    },
+    {
+      "name": "Stanley 1913 drinkware",
+      "hosts": ["www.stanley1913.com", "eu.stanley1913.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.stanley1913.com/",
+        "excerpt": "Official Stanley 1913 drinkware site explicitly links its European shop; not Stanley tools.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:56385d7b1e3b9cd4a353b4fd16ec62e6",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/stanley-drinkflessen-2026-05_7c9cecc39cf241a5bee4c083dd0d6681",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 36
+          }
+        }
+      ]
+    },
+    {
+      "name": "Jasper Steverlinck",
+      "hosts": ["www.jaspersteverlinck.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.jaspersteverlinck.com/about",
+        "excerpt": "Official Belgian artist biography and tour site; historical show title does not prove a current concert benefit.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:6c7b0faba65bdf6aaef883644519f5f8",
+          "url": "https://voordelen.cera.coop/jasper-steverlinck-a-new-era",
+          "source": {
+            "type": "sitemap",
+            "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Qallo",
+      "hosts": ["qallo.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://qallo.com/nl-be",
+        "excerpt": "Official Belgian water-flavouring shop identifies its Kontich business address; support platform excluded.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:8360a615e3245555db1a3543be6286e4",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/ezine-actie-Qallo-202605_0307CC2640D14397AD75773C8A7303DD",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 9
+          }
+        }
+      ]
+    },
+    {
+      "name": "Glen Moray",
+      "hosts": ["www.glenmoray.com"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.glenmoray.com/",
+        "excerpt": "Official Glen Moray distillery and whisky collections; not a reseller or guessed distributor.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:c5a1242e676b836d3e273ca09e52cab1",
+          "url": "https://voordelen.cera.coop/glen-moray-whisky",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+            "page": 38
+          }
+        }
+      ]
+    },
+    {
+      "name": "Airbnb Belgium",
+      "hosts": ["www.airbnb.be"],
+      "relationship": "direct_platform_benefit",
+      "evidence": {
+        "url": "https://www.airbnb.be/",
+        "excerpt": "Official Belgian Airbnb storefront explicitly links gift cards; direct platform promotion, not every property supplier.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:e0f1387d08ab223158227c15d0159edc",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/airbnb-2026-05_7b368c485b724d03a9132243a2def2e3",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 20
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dour Festival",
+      "hosts": ["www.dourfestival.eu"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.dourfestival.eu/en/homepage/",
+        "excerpt": "Official Dour Festival site; separate 2026 Cera reference retained, shared Paylogic excluded.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:e829b275e7cabf8f1c8351466bc19a6f",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/dour-2026-05_8898f5d5550548e89923507cee5f8a7e",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 19
+          }
+        }
+      ]
+    },
+    {
+      "name": "Music Industry Awards",
+      "hosts": ["mias.vrt.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://mias.vrt.be/",
+        "excerpt": "Official MIA site redirects to VRT and identifies 3 February 2027 at ING Arena. Only the dedicated MIA host is included, not all VRT pages or the venue.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_12_MIAs",
+          "localId": "sku:386bc038668029741c13af2c5cfd61fc",
+          "url": "https://voordelen.cera.coop/mia-s-2026",
+          "title": "MIA’s 2026"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "House of Entertainment / Feest van Sinterklaas",
+      "hosts": ["houseofentertainment.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://houseofentertainment.be/cera-presenteert-het-feest-van-sinterklaas",
+        "excerpt": "Producer explicitly names Cera and the 2026 Lommel, Wieze and Roeselare shows, matching the retained Cera locations. No wildcard over ticketing subdomains.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_09_FeestVanSinterklaas",
+          "localId": "sku:593d80acc4d2e59a013c0a91288562c4",
+          "url": "https://voordelen.cera.coop/feest-van-sinterklaas",
+          "title": "Feest van Sinterklaas"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Wintertijd Leuven / Botanique Magique",
+      "hosts": ["wintertijdleuven.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://wintertijdleuven.be/botanique-magique",
+        "excerpt": "City festival site identifies the exact Botanique Magique light walk in the Leuven Kruidtuin. Cera explicitly excludes discounted tickets from its generic Ticketmatic link.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_11_BotaniqueMagique",
+          "localId": "sku:8589bc56e245eb8b9e12d7740bd8e09f",
+          "url": "https://voordelen.cera.coop/botanique-magique",
+          "title": "Botanique Magique"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Bal Special Genk",
+      "hosts": ["balspecial.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://balspecial.be/",
+        "excerpt": "Official inclusive indoor festival lists 5 February 2027 at Limburghal Genk; not the unrelated balspecial.org dance organisation.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [
+        {
+          "sku": "2026_12_BalSpecial",
+          "localId": "sku:baa0949359a730e301aca9a13bda2b9b",
+          "url": "https://voordelen.cera.coop/bal-special",
+          "title": "Bal Special"
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Ostend Beach",
+      "hosts": ["www.ostendbeach.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.ostendbeach.be/",
+        "excerpt": "Official Ostend Beach festival at Klein Strand Oostende; 2026 recap and later edition do not renew the historical Cera promotion.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:dc85c1778f518a8b996a7ecd9165c46b",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/ostend-beach-festival-2026_67099A57E0FE482380A2CEB44F4CB26C",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 18
+          }
+        }
+      ]
+    },
+    {
+      "name": "Scopa Focacceria",
+      "hosts": ["scopafoca.it"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://scopafoca.it/",
+        "excerpt": "Scopa identifies its Italian focaccia restaurants and Belgian Brussels/Jourdan locations. Ordering subdomain and delivery platforms not inferred.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:890b80ec41f29c372a3b75d7f33a5b7e",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/scopa-2026_D2B272FD7D0F4080A45558C5859E4438",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "The Wine & Spirits Affair",
+      "hosts": ["thewineaffair.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://thewineaffair.be/",
+        "excerpt": "Official wine, spirits and art event identifies Manhattan Leuven and its 2026 aftermovie; future dates are not a renewed Cera offer.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:4f56a26574229cd56e8312c8af74f54b",
+          "url": "https://voordelen.cera.coop/the-wine-spirits-affair",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+            "page": 37
+          }
+        }
+      ]
+    },
+    {
+      "name": "InTeam Producties / Dear Evan Hansen",
+      "hosts": ["www.inteam-producties.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.inteam-producties.be/dearevanhansen",
+        "excerpt": "Producer identifies the Flemish Dear Evan Hansen production in September 2026 at Fakkeltheater; not Deep Bridge or an overseas production.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:7a164619476f84674fc1066c335403a5",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/musical-dear-evan-hansen_D06DFC75F0F446E7826D4A03EE26362E",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 39
+          }
+        }
+      ]
+    },
+    {
+      "name": "Maurice & Nora",
+      "hosts": ["mauricenora.be"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://mauricenora.be/nl/about",
+        "excerpt": "Belgian service explicitly connects students with older adults and families. Private portal subdomain excluded.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:e7437f646a96ba48c4c20ace363797d9",
+          "url": "https://voordelen.cera.coop/maurice-nora",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+            "page": 13
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cafe Recup",
+      "hosts": ["www.caferecup.eu"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://www.caferecup.eu/",
+        "excerpt": "Official restaurant site lists Hopland Antwerp, Nederkouter Ghent and Jourdan Etterbeek, also identified in the historical public Cera promotion; delivery platforms excluded.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:872b55afc428197b45e99dce0a2a93ef",
+          "url": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/cafe-recup-2026-05_b1b50b117c6a47a3aaaebce472c5bc0e",
+          "source": {
+            "type": "magazine",
+            "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+            "page": 22
+          }
+        }
+      ]
+    },
+    {
+      "name": "Countryside / Holiday Expo Gent",
+      "hosts": ["countrysidegent.be", "www.countrysidegent.be", "holiday-expo.gent"],
+      "relationship": "merchant",
+      "evidence": {
+        "url": "https://countrysidegent.be/",
+        "excerpt": "Countryside explicitly integrates Holiday Expo and links holiday-expo.gent; Holiday Expo links www.countrysidegent.be back. Shared Flanders Expo venue and Fairtix excluded.",
+        "reviewedOn": "2026-12-04"
+      },
+      "products": [],
+      "references": [
+        {
+          "localId": "url:c82c971cd0efc45c087b64752c572805",
+          "url": "https://voordelen.cera.coop/countryside-en-holiday-expo",
+          "source": {
+            "type": "sitemap",
+            "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml"
+          }
+        }
+      ]
+    }
+  ],
+  "directLinks": [
+    {
+      "sku": "Continuo_60Jarigen",
+      "field": "terms_and_conditions",
+      "hostname": "www.neuhauschocolates.com"
+    },
+    {
+      "sku": "2026_09_Neuhaus",
+      "field": "terms_and_conditions",
+      "hostname": "www.neuhauschocolates.com"
+    },
+    {
+      "sku": "2026_05_Airbnb",
+      "field": "delivery_description",
+      "hostname": "www.airbnb.be"
+    },
+    {
+      "sku": "2026_10_Mediamarkt",
+      "field": "terms_and_conditions",
+      "hostname": "www.mediamarkt.be"
+    },
+    {
+      "sku": "2026_09_AveveCadeaubon",
+      "field": "terms_and_conditions",
+      "hostname": "www.aveve.be"
+    },
+    {
+      "sku": "2026_09_PairiDaiza",
+      "field": "location_description",
+      "hostname": "www.pairidaiza.eu"
+    },
+    {
+      "sku": "Continuo_MLeuven",
+      "field": "location_description",
+      "hostname": "www.mleuven.be"
+    },
+    {
+      "sku": "2026_11_Agriflanders",
+      "field": "location_description",
+      "hostname": "www.agriflanders.be"
+    },
+    {
+      "sku": "2026_11_PlageEnTurboCrossHofstade",
+      "field": "dates_description",
+      "hostname": "plagecross.be"
+    },
+    {
+      "sku": "2026_03_DiningExpress",
+      "field": "terms_and_conditions",
+      "hostname": "www.dinerexpress.be"
+    },
+    {
+      "sku": "2026_09_WinterValley",
+      "field": "location_description",
+      "hostname": "winter.adventure-valley.be"
+    },
+    {
+      "sku": "2026_09_WKVeldrijdenOostende",
+      "field": "dates_description",
+      "hostname": "www.ostend2027.com"
+    }
+  ]
+}

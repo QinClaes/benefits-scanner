@@ -36,18 +36,18 @@ Goal: a typed monorepo with the shared contract that backend and extension both 
 - [ ] Scripts: `test` (`node --test` over `**/*.test.ts`), `check` (tsc `--noEmit` + lint + boundary
       check `scripts/check-boundaries.ts`), `build` (esbuild → `dist/chrome`, `dist/firefox`),
       `package` (zip/xpi, allowlisted files), `dev` (watch build).
-- [ ] `packages/schema`: types + validators for **index v2**, **platform feed v2**, **translation overlay v1**
+- [x] `packages/schema`: types + validators for **index v2**, **platform feed v2**, **translation overlay v1**
       exactly as specified in `docs/feed-v2.md`. Hand-written validators (no runtime dep), byte/length caps,
       `parseFeed(body)` with size cap, strict ISO timestamps, URL policy helpers (`safeHttpsUrl`, origin checks).
       Dates: Temporal (`temporal-polyfill`) or minimal own helpers for `PlainDate` in `Europe/Brussels`.
-- [ ] `packages/matching`: `validHostname`, intermediary list, `HostIndex` (exact map + label-walk suffix
+- [x] `packages/matching`: `validHostname`, intermediary list, `HostIndex` (exact map + label-walk suffix
       lookup over all enabled platforms) returning `[{platformId, offerId}]`, tests incl. IDN/punycode,
       ports, IPs, `www.`, trailing dot, `.local`.
-- [ ] Platform descriptors `platforms/*/platform.json` for benefitsatwork, cera, eneco, engie, luminus
+- [x] Platform descriptors `platforms/*/platform.json` for benefitsatwork, cera, eneco, engie, luminus
       (shape in `docs/feed-v2.md` § Platform descriptor) + schema test that all descriptors validate.
-- [ ] Fixtures: capture redacted copies of the two current live legacy feeds (see `docs/platforms/*.md`
+- [x] Fixtures: capture redacted copies of the two current live legacy feeds (see `docs/platforms/*.md`
       for URLs) into `packages/schema/fixtures/legacy/` and write converters legacy → v2 used in tests.
-- [ ] CI `ci.yml`: Node 24, `npm ci`, `npm test`, `npm run check`, `npm run build`, upload artifacts.
+- [x] CI `ci.yml`: Node 24, `npm ci`, `npm test`, `npm run check`, `npm run build`, upload artifacts.
 
 Exit: `npm test && npm run check` green; schema documented and frozen as v2.0.
 

@@ -1,0 +1,25 @@
+# Docker build context for backend/Dockerfile. The runtime only needs packages/, platforms/, backend/
+# and the root package files; the extension contributes only its package.json (workspace lockfile).
+.git
+.github
+**/node_modules
+**/dist
+**/coverage
+.data
+artifacts
+web-ext-artifacts
+docs
+scripts
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm
+*.log
+.DS_Store
+.idea
+.vscode
+extension/*
+!extension/package.json
+**/test
+**/*.test.ts

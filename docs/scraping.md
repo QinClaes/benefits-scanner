@@ -83,6 +83,42 @@ Manual commands (`backend/src/cli.ts`):
 `run --platform=<id> [--force] [--replay=<uuid>] [--no-upload] [--no-ai]`, `publish --all`,
 `migrate`, `prune`, `ai-benchmark`, `export-feeds --out=dist/feeds`.
 
+Implementation notes (`backend/src/runner/run.ts`, `backend/src/cli.ts`):
+
+- Additional commands: `serve-idle` (long-running container default; no port, hourly heartbeat log,
+  exits 0 on SIGTERM/SIGINT) and `status [--limit=n]` (last runs + active lease per platform).
+  `run` also accepts `--trigger=schedule` (scheduled tasks); otherwise `manual`, or `replay` with `--replay`.
+  `publish --all [--no-upload]`: re-validates and republishes every last-good snapshot's exact bytes,
+  creates/publishes empty feeds for platforms without a snapshot, then the index.
+  `export-feeds --out=<dir>` writes last-good documents + a fresh index locally (no DB change, no upload).
+  `run` for a platform without an adapter (eneco/engie/luminus) republishes the index with its empty feed.
+- Exit codes: 0 success/skipped, 1 failed/refused/error, 2 usage error. `run` prints `{"summary": RunSummary}`.
+- Env: `process.env` plus `.env` from cwd (existing env wins; values never logged). `DATA_DIR`
+  (default `./.data`; DB `$DATA_DIR/state.db`, raw `$DATA_DIR/raw`, local feeds `$DATA_DIR/feeds/v2/…` or
+  `FEEDS_DIR`), `UPLOAD=r2|none` (default `none`; `--no-upload` wins), `LOG_LEVEL`.
+- Lease renewal every 10 min while the run holds it. Publishing is additionally serialised by a
+  `publish` lease so concurrent platform runs never write `index.json` at the same time.
+- Step 4: every non-quarantined offer is assembled into the final `Offer` (id, merged matching,
+  firstSeenAt, contentHash) and validated with the descriptor's link policy; invalid offers fail the run
+  with `reason = "invalid_offers: <n>: <ids…>"`.
+- Step 5: the count-drop, empty-category and domain-coverage guards are skipped when `result.partial`;
+  duplicate-id and merchant-mismatch guards always run. Merchant mismatch tolerates
+  max(2, 2 %) renamed ids (no shared name token) before refusing. Coverage compares scraped + curated
+  rules only (AI excluded) and needs ≥ 10 offers on both sides. The category/coverage baseline is the
+  last non-partial successful run's `stats_json`.
+- Steps 7–8: AI is skipped for `skipAi`, curated `replace`, and offers whose `input_hash` already produced
+  a result (`offers.ai_input_hash`). An offer absent from the enricher result keeps its previous
+  AI-verified domains. AI/translation failures never fail the run. Translation runs for every published
+  contentHash that is missing in any language.
+- Step 9/10 ordering: offers, `source_schedule` successes and the `success` run status are committed in
+  the transaction that moves `last_good_snapshot_id`, after all uploads succeeded. An upload error fails
+  the run and changes nothing else.
+- `RunSummary` = `{platformId, runUuid, runId, trigger, status, reason, startedAt, finishedAt, durationMs,
+  dueSources, partial, counts:{total, added, removed, changed, quarantined, invalid}, requests, bytes,
+  snapshotId, guardFailures:[{guard, detail}], invalidOffers:[{id, error}], ai: EnrichStats|null,
+  translation: {cached, translated, failures, budgetExhausted}|null}`.
+  Run statuses: `success | skipped | failed | refused`; skipped reasons `nothing_due`, `lease_held: <owner>`.
+
 ## Stability rules learned from earlier prototypes (must be honoured)
 
 - **A failed or redirected detail fetch must never overwrite stored domains** with `[]`. Keep the previous

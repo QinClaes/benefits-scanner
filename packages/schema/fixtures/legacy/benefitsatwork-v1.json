@@ -1,0 +1,577 @@
+{
+  "version": 1,
+  "fetchedAt": "2026-12-30T03:30:52.969Z",
+  "partnerCount": 55,
+  "partners": [
+    {
+      "id": "47660",
+      "name": "... liebes Rot-Flüh Hotel",
+      "offerPath": "/offer/47660/cat/3265",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "rotflueh.com"
+      ]
+    },
+    {
+      "id": "1012711",
+      "name": "101 Dalmatiërs de musical",
+      "offerPath": "/offer/1012711/cat/120",
+      "primaryCategory": "Tickets",
+      "logoUrl": null,
+      "domains": [
+        "eur01.safelinks.protection.outlook.com",
+        "helpcenter.beatvenues.be"
+      ]
+    },
+    {
+      "id": "1003970",
+      "name": "11teamsports",
+      "offerPath": "/offer/1003970/cat/1742",
+      "primaryCategory": "Sports",
+      "logoUrl": null,
+      "domains": [
+        "11teamsports.com"
+      ]
+    },
+    {
+      "id": "1000098",
+      "name": "7132 House of Architects",
+      "offerPath": "/offer/1000098/cat/3265",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "7132.com"
+      ]
+    },
+    {
+      "id": "1007251",
+      "name": "A Beauty Well",
+      "offerPath": "/offer/1007251/cat/2645",
+      "primaryCategory": "Regional",
+      "logoUrl": null,
+      "domains": [
+        "abeautywell.be"
+      ]
+    },
+    {
+      "id": "1011520",
+      "name": "A Pink Floyd Experience. 60 Years of Pink Floyd",
+      "offerPath": "/offer/1011520/cat/119",
+      "primaryCategory": "Tickets",
+      "logoUrl": null,
+      "domains": [
+        "helpcenter.beatvenues.be"
+      ]
+    },
+    {
+      "id": "1002357",
+      "name": "A-Rosa Hotels",
+      "offerPath": "/offer/1002357/cat/91",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "arosahotels.co.uk"
+      ]
+    },
+    {
+      "id": "1010356",
+      "name": "Aarke",
+      "offerPath": "/offer/1010356/cat/143",
+      "primaryCategory": "Electronics",
+      "logoUrl": null,
+      "domains": [
+        "aarke.com"
+      ]
+    },
+    {
+      "id": "52061",
+      "name": "AB concert voucher",
+      "offerPath": "/offer/52061/cat/3841",
+      "primaryCategory": "Vouchers",
+      "logoUrl": null,
+      "domains": [
+        "abconcerts.be"
+      ]
+    },
+    {
+      "id": "1006564",
+      "name": "Abadía Retuerta LeDomaine",
+      "offerPath": "/offer/1006564/cat/4863",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "be.synxis.com"
+      ]
+    },
+    {
+      "id": "1010821",
+      "name": "Abama Hotels & Gran Hotel Taoro",
+      "offerPath": "/offer/1010821/cat/4863",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "abamahotels.com",
+        "granhoteltaoro.com"
+      ]
+    },
+    {
+      "id": "1011538",
+      "name": "Abba4U Tribute. The Wembley Highlights",
+      "offerPath": "/offer/1011538/cat/119",
+      "primaryCategory": "Tickets",
+      "logoUrl": null,
+      "domains": [
+        "helpcenter.beatvenues.be"
+      ]
+    },
+    {
+      "id": "1005326",
+      "name": "Abbaye de Stavelot",
+      "offerPath": "/offer/1005326/cat/2543",
+      "primaryCategory": "Regional",
+      "logoUrl": null,
+      "domains": [
+        "abbayedestavelot.be"
+      ]
+    },
+    {
+      "id": "1003024",
+      "name": "ABOUT YOU",
+      "offerPath": "/offer/1003024/cat/2770",
+      "primaryCategory": "Fashion",
+      "logoUrl": null,
+      "domains": [
+        "aboutyou.be"
+      ]
+    },
+    {
+      "id": "1012529",
+      "name": "Absolute Run - Vedette Sport",
+      "offerPath": "/offer/1012529/cat/2501",
+      "primaryCategory": "Regional",
+      "logoUrl": null,
+      "domains": [
+        "absoluterun-leuven.be"
+      ]
+    },
+    {
+      "id": "1003824",
+      "name": "Ace & Tate",
+      "offerPath": "/offer/1003824/cat/104",
+      "primaryCategory": "Fashion",
+      "logoUrl": null,
+      "domains": [
+        "aceandtate.com"
+      ]
+    },
+    {
+      "id": "54539",
+      "name": "ActionCenter",
+      "offerPath": "/offer/54539/cat/2543",
+      "primaryCategory": "Regional",
+      "logoUrl": null,
+      "domains": [
+        "actioncenter.be"
+      ]
+    },
+    {
+      "id": "1012402",
+      "name": "Activak",
+      "offerPath": "/offer/1012402/cat/2506",
+      "primaryCategory": "Regional",
+      "logoUrl": null,
+      "domains": [
+        "sinterklaaskasteel.com",
+        "sinterklaaskasteel.be"
+      ]
+    },
+    {
+      "id": "1008259",
+      "name": "ADEA Lifestyle Suites Fieberbrunn",
+      "offerPath": "/offer/1008259/cat/3265",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "adea-fieberbrunn.at"
+      ]
+    },
+    {
+      "id": "1007671",
+      "name": "adidas",
+      "offerPath": "/offer/1007671/cat/3119",
+      "primaryCategory": "Fashion",
+      "logoUrl": "https://cdn.mitarbeiterangebote.de/v1/offer/category-view-logo/cbg-frontend/list-view-logo/43288eb1e469633525aa48a1732f04f3.png",
+      "domains": [
+        "adidas.be"
+      ]
+    },
+    {
+      "id": "52669",
+      "name": "adidas",
+      "offerPath": "/offer/52669/cat/1741",
+      "primaryCategory": "Sports",
+      "logoUrl": "https://cdn.mitarbeiterangebote.de/v1/offer/category-view-logo/cbg-frontend/list-view-logo/7b76a27b7dcf2420a368706133eb8465.png",
+      "domains": [
+        "adidas.be"
+      ]
+    },
+    {
+      "id": "39051",
+      "name": "adidas Gift Cards",
+      "offerPath": "/offer/39051/cat/2829",
+      "primaryCategory": "Vouchers",
+      "logoUrl": null,
+      "domains": [
+        "adidas.be",
+        "wbiprod.storedvalue.com"
+      ]
+    },
+    {
+      "id": "1011907",
+      "name": "adidas Gift Cards",
+      "offerPath": "/offer/1011907/cat/2829",
+      "primaryCategory": "Vouchers",
+      "logoUrl": "https://cdn.mitarbeiterangebote.de/v1/offer/category-view-logo/cbg-frontend/list-view-logo/7b76a27b7dcf2420a368706133eb8465.png",
+      "domains": [
+        "adidas.be",
+        "wbiprod.storedvalue.com"
+      ]
+    },
+    {
+      "id": "1007027",
+      "name": "Adventure Valley Durbuy",
+      "offerPath": "/offer/1007027/cat/2807",
+      "primaryCategory": "Tickets",
+      "logoUrl": null,
+      "domains": [
+        "adventure-valley.be",
+        "booking.adventure-valley.be"
+      ]
+    },
+    {
+      "id": "41357",
+      "name": "AEG",
+      "offerPath": "/offer/41357/cat/143",
+      "primaryCategory": "Electronics",
+      "logoUrl": null,
+      "domains": [
+        "aeg.be"
+      ]
+    },
+    {
+      "id": "1008253",
+      "name": "AG1",
+      "offerPath": "/offer/1008253/cat/4438",
+      "primaryCategory": "Food",
+      "logoUrl": null,
+      "domains": [
+        "drinkag1.com"
+      ]
+    },
+    {
+      "id": "37442",
+      "name": "AGU",
+      "offerPath": "/offer/37442/cat/3556",
+      "primaryCategory": "Sports",
+      "logoUrl": null,
+      "domains": [
+        "agu.com"
+      ]
+    },
+    {
+      "id": "1003028",
+      "name": "airalo",
+      "offerPath": "/offer/1003028/cat/5237",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "airalo.com"
+      ]
+    },
+    {
+      "id": "1002208",
+      "name": "aja Hotels",
+      "offerPath": "/offer/1002208/cat/91",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "aja-hotels.com"
+      ]
+    },
+    {
+      "id": "44124",
+      "name": "Aktiv- & Vitalhotel Erica",
+      "offerPath": "/offer/44124/cat/4864",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "erica.it"
+      ]
+    },
+    {
+      "id": "1006452",
+      "name": "AKVMOVE",
+      "offerPath": "/offer/1006452/cat/2512",
+      "primaryCategory": "Regional",
+      "logoUrl": null,
+      "domains": [
+        "akvmove.com"
+      ]
+    },
+    {
+      "id": "1003006",
+      "name": "Alamo",
+      "offerPath": "/offer/1003006/cat/93",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "alamo.be",
+        "alamo.com"
+      ]
+    },
+    {
+      "id": "1011617",
+      "name": "Albert Heijn Gift Cards",
+      "offerPath": "/offer/1011617/cat/2821",
+      "primaryCategory": "Vouchers",
+      "logoUrl": null,
+      "domains": [
+        "ah.be"
+      ]
+    },
+    {
+      "id": "41538",
+      "name": "aletto hotels",
+      "offerPath": "/offer/41538/cat/3266",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "aletto.com"
+      ]
+    },
+    {
+      "id": "1009312",
+      "name": "Alex Agnew, No More Heroes",
+      "offerPath": "/offer/1009312/cat/124",
+      "primaryCategory": "Tickets",
+      "logoUrl": null,
+      "domains": [
+        "helpcenter.beatvenues.be"
+      ]
+    },
+    {
+      "id": "1012527",
+      "name": "All Athletes",
+      "offerPath": "/offer/1012527/cat/2697",
+      "primaryCategory": "Regional",
+      "logoUrl": null,
+      "domains": [
+        "allathletes.be"
+      ]
+    },
+    {
+      "id": "41840",
+      "name": "All Suite Resorts",
+      "offerPath": "/offer/41840/cat/3265",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "all-suite.com"
+      ]
+    },
+    {
+      "id": "1011196",
+      "name": "Allemaal Heiligen",
+      "offerPath": "/offer/1011196/cat/4905",
+      "primaryCategory": "Tickets",
+      "logoUrl": null,
+      "domains": [
+        "elckerlyc.be"
+      ]
+    },
+    {
+      "id": "1005937",
+      "name": "AlpenParks",
+      "offerPath": "/offer/1005937/cat/91",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "alpenparks.at"
+      ]
+    },
+    {
+      "id": "1005749",
+      "name": "Alpin Family Resort Seetal",
+      "offerPath": "/offer/1005749/cat/3265",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "seetal.at"
+      ]
+    },
+    {
+      "id": "1007205",
+      "name": "American Festival NASCAR Finals",
+      "offerPath": "/offer/1007205/cat/122",
+      "primaryCategory": "Tickets",
+      "logoUrl": null,
+      "domains": [
+        "apps.ticketmatic.com"
+      ]
+    },
+    {
+      "id": "1003153",
+      "name": "Apple Gift Cards",
+      "offerPath": "/offer/1003153/cat/2818",
+      "primaryCategory": "Vouchers",
+      "logoUrl": null,
+      "domains": [
+        "apple.com"
+      ]
+    },
+    {
+      "id": "1010796",
+      "name": "Arijs",
+      "offerPath": "/offer/1010796/cat/1159",
+      "primaryCategory": "Fashion",
+      "logoUrl": "https://cdn.mitarbeiterangebote.de/v1/brand/logo/cbg-frontend/list-view-logo/26013a7fa329261910f296ce57e5d5c9.png",
+      "domains": [
+        "arijs.com",
+        "arijsfashion.com",
+        "shoparijs.com",
+        "arijsstudio.com",
+        "weararijs.com"
+      ]
+    },
+    {
+      "id": "1012221",
+      "name": "Babbel.com – November-Special",
+      "offerPath": "/offer/1012221/cat/2782",
+      "primaryCategory": "Leisure",
+      "logoUrl": "https://cdn.mitarbeiterangebote.de/v1/offer/category-view-logo/cbg-frontend/list-view-logo/b8250afe1d55743a2f1883dbc13d9acc.jpg",
+      "domains": [
+        "babbel.com"
+      ]
+    },
+    {
+      "id": "1003084",
+      "name": "Beekse Bergen Hotel & Resorts",
+      "offerPath": "/offer/1003084/cat/92",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "beeksebergen.com",
+        "beeksebergenhotel.com",
+        "beeksebergenresorts.com",
+        "beekse-bergen.com",
+        "beeksebergenhotels.com"
+      ]
+    },
+    {
+      "id": "33107",
+      "name": "Bol Gift Cards",
+      "offerPath": "/offer/33107/cat/3841",
+      "primaryCategory": "Vouchers",
+      "logoUrl": null,
+      "domains": [
+        "bol.com"
+      ]
+    },
+    {
+      "id": "1011975",
+      "name": "Cabaret Odyssea",
+      "offerPath": "/offer/1011975/cat/121",
+      "primaryCategory": "Tickets",
+      "logoUrl": null,
+      "domains": [
+        "agenda.paylogic.com"
+      ]
+    },
+    {
+      "id": "1012556",
+      "name": "Eco Boats",
+      "offerPath": "/offer/1012556/cat/2859",
+      "primaryCategory": "Tickets",
+      "logoUrl": null,
+      "domains": [
+        "eur01.safelinks.protection.outlook.com"
+      ]
+    },
+    {
+      "id": "1010701",
+      "name": "G4S",
+      "offerPath": "/offer/1010701/cat/1837",
+      "primaryCategory": "Home",
+      "logoUrl": null,
+      "domains": [
+        "g4shome.com",
+        "g4s-home.com",
+        "g4shomesecurity.com",
+        "g4shome.co.uk",
+        "g4shomeservices.com"
+      ]
+    },
+    {
+      "id": "44275",
+      "name": "HEMA",
+      "offerPath": "/offer/44275/cat/101",
+      "primaryCategory": "Leisure",
+      "logoUrl": null,
+      "domains": [
+        "hema.com",
+        "tc.tradetracker.net"
+      ]
+    },
+    {
+      "id": "41841",
+      "name": "Hotel Vier Jahreszeiten Starnberg",
+      "offerPath": "/offer/41841/cat/3266",
+      "primaryCategory": "Travel",
+      "logoUrl": null,
+      "domains": [
+        "onepagebooking.com"
+      ]
+    },
+    {
+      "id": "1012044",
+      "name": "LICHTGOLF Oostende",
+      "offerPath": "/offer/1012044/cat/121",
+      "primaryCategory": "Tickets",
+      "logoUrl": null,
+      "domains": [
+        "ticketshop.ticketmatic.com"
+      ]
+    },
+    {
+      "id": "1010529",
+      "name": "Reggae Geel 2026",
+      "offerPath": "/offer/1010529/cat/3659",
+      "primaryCategory": "Tickets",
+      "logoUrl": null,
+      "domains": [
+        "shop.paylogic.com"
+      ]
+    },
+    {
+      "id": "1009020",
+      "name": "STOMP Brussels",
+      "offerPath": "/offer/1009020/cat/121",
+      "primaryCategory": "Tickets",
+      "logoUrl": null,
+      "domains": [
+        "ticketmaster.be"
+      ]
+    },
+    {
+      "id": "99999",
+      "name": "Test Brand",
+      "offerPath": "/offer/99999/cat/1",
+      "primaryCategory": "Test",
+      "logoUrl": null,
+      "domains": [
+        "test.com"
+      ]
+    }
+  ]
+}

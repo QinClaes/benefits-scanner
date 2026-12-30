@@ -30,7 +30,7 @@ export function safeRelativePath(candidate: unknown, maxLength = 512): string | 
   if (!candidate.startsWith('/') || candidate.startsWith('//')) return null;
   // biome-ignore lint/suspicious/noControlCharactersInRegex: rejecting control characters is the point
   if (/[\\\u0000-\u001f\u007f\s]/.test(candidate)) return null;
-  if (/(?:^|\/)\.\.?(?:\/|$)/.test(candidate.split(/[?#]/)[0] ?? '')) return null;
+  if (/(?:^|\/)(?:\.|%2e){1,2}(?:\/|$)/i.test(candidate.split(/[?#]/)[0] ?? '')) return null;
   try {
     const url = new URL(candidate, 'https://placeholder.invalid');
     if (url.origin !== 'https://placeholder.invalid') return null;

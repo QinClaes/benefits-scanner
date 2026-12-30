@@ -1,0 +1,297 @@
+{
+  "checkedAt": "2026-12-03",
+  "description": "Researched replacement domain lists per offer id. A present entry replaces scraped and AI domains; an empty list suppresses matching. Evidence URLs identify the brand; a bot-protected response alone is not evidence.",
+  "offers": [
+    {
+      "offerId": 52819,
+      "name": "BergHOFF",
+      "domains": ["berghoff-benefitsatwork.be", "berghoff-belgium.be"],
+      "evidence": ["https://berghoff-belgium.be/"]
+    },
+    {
+      "offerId": 28055,
+      "name": "Garmin",
+      "domains": ["garmin-partner.com", "garmin.com"],
+      "evidence": ["https://www.garmin.com/fr-BE/"]
+    },
+    {
+      "offerId": 1003006,
+      "name": "Alamo",
+      "domains": ["alamo.be", "alamo.com"],
+      "evidence": ["https://www.alamo.be/"]
+    },
+    {
+      "offerId": 1006873,
+      "name": "Big Bus Tours",
+      "domains": ["bigbustours.com"],
+      "evidence": ["https://www.bigbustours.com/"]
+    },
+    {
+      "offerId": 1007041,
+      "name": "Logitech G",
+      "domains": ["logitechg.com"],
+      "evidence": ["https://www.logitechg.com/nl-be"]
+    },
+    {
+      "offerId": 1003268,
+      "name": "McAfee",
+      "domains": ["mcafee.com"],
+      "evidence": ["https://www.mcafee.com/support/s/?language=en_US"]
+    },
+    {
+      "offerId": 1003275,
+      "name": "Norton",
+      "domains": ["norton.com"],
+      "evidence": ["https://be.norton.com/"]
+    },
+    {
+      "offerId": 1003281,
+      "name": "ZoneAlarm",
+      "domains": ["zonealarm.com"],
+      "evidence": ["https://www.zonealarm.com/"]
+    },
+    {
+      "offerId": 1000098,
+      "name": "7132 House of Architects",
+      "domains": ["7132.com"],
+      "evidence": ["https://7132.com/en/hotels/7132-house-of-architects-design/"]
+    },
+    {
+      "offerId": 38688,
+      "name": "H&M Gift Cards",
+      "domains": ["hm.com"],
+      "evidence": ["https://www.hm.com/entrance.ahtml?orguri=%2F"]
+    },
+    {
+      "offerId": 35580,
+      "name": "Canon - Black Weeks",
+      "domains": ["canon.be"],
+      "evidence": ["https://fr.canon.be/"]
+    },
+    {
+      "offerId": 1011565,
+      "name": "Canon - Black Weeks",
+      "domains": ["canon.be"],
+      "evidence": ["https://fr.canon.be/store/"]
+    },
+    {
+      "offerId": 26546,
+      "name": "Sennheiser",
+      "domains": ["sennheiser.com"],
+      "evidence": ["https://www.sennheiser.com/fr-be"]
+    },
+    {
+      "offerId": 1003754,
+      "name": "Panasonic",
+      "domains": ["panasonic.com", "store.eu.panasonic.com"],
+      "evidence": ["https://www.panasonic.com/be/nl/"]
+    },
+    {
+      "offerId": 1005447,
+      "name": "Nilfisk",
+      "domains": ["nilfisk.com"],
+      "evidence": ["https://www.nilfisk.com/global/"]
+    },
+    {
+      "offerId": 1003260,
+      "name": "Lee",
+      "domains": ["lee.com"],
+      "evidence": ["https://www.lee.com/", "https://eu.lee.com/uk-en/home"]
+    },
+    {
+      "offerId": 44953,
+      "name": "Paulmann",
+      "domains": ["paulmann.com"],
+      "evidence": ["https://en.paulmann.com/"]
+    },
+    { "offerId": 44549, "name": "Pathé", "domains": ["pathe.be"], "evidence": ["https://www.pathe.be/en"] },
+    {
+      "offerId": 39827,
+      "name": "Thermae 2000",
+      "domains": ["thermae.nl"],
+      "evidence": ["https://www.thermae.nl/"]
+    },
+    {
+      "offerId": 1011330,
+      "name": "Thermae 2000",
+      "domains": ["thermae.nl"],
+      "evidence": ["https://www.thermae.nl/"]
+    },
+    {
+      "offerId": 47581,
+      "name": "Thermae 2000 Wellness Hotel",
+      "domains": ["thermae.nl"],
+      "evidence": ["https://www.thermae.nl/"]
+    },
+    { "offerId": 1003200, "name": "Upway", "domains": ["upway.be"], "evidence": ["https://upway.be/"] },
+    {
+      "offerId": 1007421,
+      "name": "Futuroscope Xperiences",
+      "domains": ["futuroscope.com"],
+      "evidence": ["https://www.futuroscope.com/fr/"]
+    },
+    {
+      "offerId": 1003462,
+      "name": "KRC Genk",
+      "domains": ["krcgenk.be"],
+      "evidence": ["https://www.krcgenk.be/nl"]
+    },
+    {
+      "offerId": 1008809,
+      "name": "Cercle Brugge",
+      "domains": ["cerclebrugge.be"],
+      "evidence": ["https://cerclebrugge.be/home"]
+    },
+    {
+      "offerId": 1009474,
+      "name": "OH Leuven",
+      "domains": ["ohleuven.com"],
+      "evidence": ["https://ohleuven.com/"]
+    },
+    {
+      "offerId": 1011817,
+      "name": "Royal Charleroi Sporting Club",
+      "domains": ["sporting-charleroi.be"],
+      "evidence": ["https://www.sporting-charleroi.be/"]
+    },
+    {
+      "offerId": 1005188,
+      "name": "STVV",
+      "domains": ["stvv.com", "stvv.roboticket.com"],
+      "evidence": ["https://stvv.com/nl"]
+    },
+    {
+      "offerId": 1012560,
+      "name": "Zoo Berlin",
+      "domains": ["zoo-berlin.de"],
+      "evidence": ["https://www.zoo-berlin.de/de"]
+    },
+    {
+      "offerId": 1007171,
+      "name": "Walygator Parc Grand Est",
+      "domains": ["walygatorparc.com"],
+      "evidence": ["https://www.walygatorparc.com/"]
+    },
+    {
+      "offerId": 31106,
+      "name": "OM System",
+      "domains": ["omsystem.com", "shop.olympus.eu"],
+      "evidence": ["https://www.omsystem.com/en/"]
+    },
+    {
+      "offerId": 1012421,
+      "name": "Dreambaby Gift Cards",
+      "domains": ["dreambaby.be"],
+      "evidence": ["https://www.dreambaby.be/"]
+    },
+    {
+      "offerId": 28001,
+      "name": "Imagix",
+      "domains": ["imagix.be"],
+      "evidence": ["https://tickets.imagix.be/"]
+    },
+    {
+      "offerId": 48048,
+      "name": "Holiday Suites",
+      "domains": ["holidaysuites.be", "holidaysuites.eu"],
+      "evidence": ["https://www.holidaysuites.be/", "https://www.holidaysuites.eu/"]
+    },
+    {
+      "offerId": 1008382,
+      "name": "Aqua Protect",
+      "domains": ["aquaprotect.be"],
+      "evidence": ["https://www.aquaprotect.be/nl"]
+    },
+    {
+      "offerId": 1012120,
+      "name": "Comfort Energy",
+      "domains": ["comfortenergy.be"],
+      "evidence": ["https://www.comfortenergy.be/"]
+    },
+    { "offerId": 42747, "name": "Mu.ZEE", "domains": ["muzee.be"], "evidence": ["https://www.muzee.be/"] },
+    {
+      "offerId": 1002499,
+      "name": "Numa",
+      "domains": ["numastays.com"],
+      "evidence": ["https://numastays.com/"]
+    },
+    {
+      "offerId": 1008624,
+      "name": "Clipper Boardinghouses",
+      "domains": ["clipper-boardinghouses.de"],
+      "evidence": ["https://www.clipper-boardinghouses.de/de"]
+    },
+    {
+      "offerId": 40921,
+      "name": "Das KATSCHBERG",
+      "domains": ["das-katschberg.at"],
+      "evidence": ["https://www.das-katschberg.at/de/"]
+    },
+    {
+      "offerId": 1006172,
+      "name": "Naturhotel Ortners Eschenhof",
+      "domains": ["eschenhof.at"],
+      "evidence": ["https://www.eschenhof.at/de/"]
+    },
+    {
+      "offerId": 1012482,
+      "name": "ZillergrundRock Luxury Mountain Resort",
+      "domains": ["zillergrund.at", "zillergrund.officialbookings.com"],
+      "evidence": ["https://www.zillergrund.at/de/index.html"]
+    },
+    {
+      "offerId": 26459,
+      "name": "Skiset",
+      "domains": ["skiset.com"],
+      "evidence": ["https://www.skiset.com/"]
+    },
+    {
+      "offerId": 44225,
+      "name": "Technopolis",
+      "domains": ["technopolis.be"],
+      "evidence": ["https://www.technopolis.be/nl/bezoekers/"]
+    },
+    {
+      "offerId": 1010966,
+      "name": "Le Labyrinthe Durbuy",
+      "domains": ["lelabyrinthe.be"],
+      "evidence": ["https://www.lelabyrinthe.be/en"]
+    },
+    {
+      "offerId": 1012422,
+      "name": "Fletcher Gift Cards",
+      "domains": ["fletcher.nl"],
+      "evidence": ["https://www.fletcher.nl/nl/"]
+    },
+    {
+      "offerId": 1003144,
+      "name": "Samsonite",
+      "domains": ["samsonite.be", "arijs.be"],
+      "evidence": ["https://www.samsonite.be/nl/home/"]
+    },
+    {
+      "offerId": 1003163,
+      "name": "KRUPS December Special",
+      "domains": ["krups.be", "tefal.be"],
+      "evidence": ["https://www.krups.be/fr/"]
+    },
+    {
+      "offerId": 1003162,
+      "name": "Calor",
+      "domains": ["calor.be", "rowenta.be"],
+      "evidence": ["https://www.calor.be/nl/Strijken/c/repassage"]
+    },
+    {
+      "offerId": 1004806,
+      "name": "Siemens",
+      "domains": ["siemens-home.bsh-group.com", "siemens.com", "siemens.de"],
+      "evidence": ["https://www.siemens-home.bsh-group.com/be/nl"]
+    },
+    {
+      "offerId": 1011633,
+      "name": "LEGOLAND® Billund Resort",
+      "domains": ["legoland.dk", "me-llbillund-exchange.secure-cdn.meg-eu.accessoticketing.com"],
+      "evidence": ["https://www.legoland.dk/"]
+    }
+  ]
+}

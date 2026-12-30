@@ -1,0 +1,3845 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "draft:01803e34cc9b0e039bde7a85bf0205d7",
+  "generatedAt": "2026-12-27T03:01:01.248Z",
+  "health": {
+    "status": "degraded",
+    "sourceCheckedAt": "2026-12-27T03:00:52.141Z",
+    "coverageGaps": [
+      "Categorie en publieke zoekindex verschillen: 2 alleen in zoeken, 0 alleen in categorie; de unie is bewaard.",
+      "Niet alle publieke sitemaps konden opnieuw worden gecontroleerd.",
+      "Alleen CeraSelect en ENJOY zijn opgenomen; magazinecontrole omvat links, geen historische backfill of OCR van beeldvoorwaarden.",
+      "Eerdere sitemapwaarneming met oorspronkelijke datum bewaard; dit is geen verse servercontrole.",
+      "Een toegestaan magazine bevat ongeldige webshoplinks; die zijn niet automatisch gerepareerd.",
+      "Eerder gevonden producten ontbreken nu; laatste brongegevens blijven bewaard als onbevestigd.",
+      "Lokale conceptinventaris: bestelbaarheid en verzilvering nog niet volledig geïnterpreteerd; geen positieve websitewaarschuwingen.",
+      "Varianten en categorieën zijn nog niet beoordeeld; websitekoppelingen dekken alleen expliciet beoordeelde directe bronlinks.",
+      "71 bronverwijzingen zonder overeenkomstige publieke productgegevens; beschikbaarheid onbekend.",
+      "5 producten zonder tekst in het voorwaardenveld."
+    ]
+  },
+  "offers": [
+    {
+      "id": "cera:sku:0116a1bd4d105b3f53d5e9184d4257ec",
+      "title": "Foot Locker",
+      "merchant": "Foot Locker",
+      "summary": "It's all about sneakers",
+      "language": "nl",
+      "type": "voucher",
+      "categories": [],
+      "aliases": [],
+      "matching": [
+        {
+          "hostname": "footlocker.be",
+          "includeSubdomains": false,
+          "relationship": "merchant",
+          "evidenceUrl": "https://voordelen.cera.coop/foot-locker-1",
+          "reason": "Handmatig beoordeelde Belgische Foot Locker-identiteit (3 december 2026), gekoppeld aan de expliciete winkelvoorwaarde van deze Cera-promotie. Geen online verzilvering of bevestigde beschikbaarheid; alleen deze exacte Belgische host."
+        },
+        {
+          "hostname": "www.footlocker.be",
+          "includeSubdomains": false,
+          "relationship": "merchant",
+          "evidenceUrl": "https://voordelen.cera.coop/foot-locker-1",
+          "reason": "Handmatig beoordeelde Belgische Foot Locker-identiteit (3 december 2026), gekoppeld aan de expliciete winkelvoorwaarde van deze Cera-promotie. Geen online verzilvering of bevestigde beschikbaarheid; alleen deze exacte Belgische host."
+        }
+      ],
+      "benefit": "Korting 25%",
+      "detailUrl": "https://voordelen.cera.coop/foot-locker-1",
+      "ordering": {
+        "startDate": "2026-10-05",
+        "endDate": "2026-12-31",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "in_store"
+        ],
+        "countries": [
+          "BE"
+        ],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig vanaf 5 oktober 2026 tot en met 31 december 2026, of zolang de voorraad van 900 vouchers strekt.",
+          "Per vennotennummer mag je 1 voucher van € 100 en/of 1 voucher van € 50 bestellen.",
+          "*De vouchers zijn enkel inwisselbaar in Belgische Foot Locker-winkels (niet via de online store)."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-Voucher",
+          "sourceUrl": "https://voordelen.cera.coop/foot-locker-1"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-voucher\n\nJe ontvangt je voucher meteen na bestelling in je mailbox. Je vindt deze eveneens terug onder 'Mijn Vouchers' in je shopprofiel.",
+          "sourceUrl": "https://voordelen.cera.coop/foot-locker-1"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:44.434Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/foot-locker-1",
+          "checkedAt": "2026-12-27T03:00:44.434Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:016fb64f04a7d701c4b86a613d1c9c69",
+      "title": "Sweet Nutty Moments",
+      "merchant": "Sweet Nutty Moments",
+      "summary": "Geniet van zoete lekkernijen met Belgische walnoten.",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Slechts € 15",
+      "detailUrl": "https://voordelen.cera.coop/nutty-taste-box",
+      "ordering": {
+        "startDate": "2026-09-28",
+        "endDate": "2026-12-31",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september 2026 tot en met 31 december 2026, of zolang de voorraad strekt.",
+          "Per vennotennummer mag je 2 boxen bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "Thuislevering",
+          "sourceUrl": "https://voordelen.cera.coop/nutty-taste-box"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nThuislevering\n\nDoor On Time\n\nJe ontvangt de Sweet Nutty Moments-box gratis thuis.",
+          "sourceUrl": "https://voordelen.cera.coop/nutty-taste-box"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "sold_out",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:48.048Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/nutty-taste-box",
+          "checkedAt": "2026-12-27T03:00:48.048Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 29,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:05fc6fc8d264fe913fab82c51a1d6d02",
+      "title": "Sterkstokers ZEROO",
+      "merchant": "Sterkstokers ZEROO",
+      "summary": "Ontdek alcoholvrije smaken met karakter",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Korting tot 50%",
+      "detailUrl": "https://voordelen.cera.coop/sterkstokers-zeroo",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september tot en met 31 december 2026, of zolang de voorraad van 1000 stuks per box strekt.",
+          "Per vennotennummer mag je 2 dozen van elke box bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "Thuislevering",
+          "sourceUrl": "https://voordelen.cera.coop/sterkstokers-zeroo"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nThuislevering\n\nVia On Time\n\nJe bestelling wordt gratis geleverd door onze partner On Time op het adres genoteerd in je bestelling. On Time contacteert je voor verdere informatie.",
+          "sourceUrl": "https://voordelen.cera.coop/sterkstokers-zeroo"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:41.117Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/sterkstokers-zeroo",
+          "checkedAt": "2026-12-27T03:00:41.117Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 39,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:081342bde70756ad5938bfe25dd11179",
+      "title": "Musical Lichtgevoelig",
+      "merchant": "Musical Lichtgevoelig",
+      "summary": "Een muzikale reis door tijd en herinnering. Extra tickets beschikbaar!",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Slechts € 20",
+      "detailUrl": "https://voordelen.cera.coop/2026-03-musicallichtgevoelig",
+      "ordering": {
+        "startDate": "2026-03-19",
+        "endDate": "2026-11-28",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig vanaf 19 maart 2026 tot en met 28 november 2026, of zolang de voorraad van 2000 tickets strekt.",
+          "Per vennotennummer mag je 4 tickets bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-tickets",
+          "sourceUrl": "https://voordelen.cera.coop/2026-03-musicallichtgevoelig"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-tickets\n\nVia de partner",
+          "sourceUrl": "https://voordelen.cera.coop/2026-03-musicallichtgevoelig"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Vlaanderen",
+          "sourceUrl": "https://voordelen.cera.coop/2026-03-musicallichtgevoelig"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nCC Schouwburg Warande - Zaterdag 10 oktober om 20.15 uur\n\nWarandestraat 42, 2300 Turnhout\n\nRoutebeschrijving\n\nCC Zwaneberg - Zaterdag 24 oktober 2026 om 20 uur\n\nCultuurplein 1, 2220 Heist-op-den-Berg\n\nRoutebeschrijving\n\nSchouwburg Den Blank - Zaterdag 31 oktober 2026 om 20 uur\n\nBegijnhof 11, 3090 Overijse\n\nRoutebeschrijving\n\nGC Den Egger - Woensdag 11 november 2026 om 15 uur\n\nAugust Nihoulstraat 74, 3270 Scherpenheuvel-Zichem\n\nRoutebeschrijving\n\nNT Gent - Zaterdag 14 november 2026 om 15 en 20 uur\n\nSint-Baafsplein 17, 9000 Gent\n\nRoutebeschrijving\n\nAED Theater - Zondag 15 november 2026 om 15 uur\n\nFabriekstraat 38, 2547 Lint\n\nRoutebeschrijving\n\nCultuurhuis De Leest - Vrijdag 20 november 2026 om 20 uur - UITVERKOCHT\n\nSint-Jorisstraat 62, 8870 Izegem\n\nRoutebeschrijving\n\nConcertgebouw Brugge - Zondag 29 november 2026 om 15 uur\n\n't Zand 34, 8000 Brugge\n\nRoutebeschrijving\n\nCasino Beringen - Donderdag 14 januari 2027 om 20 uur\n\nKioskplein 25, 3582 Beringen\n\nRoutebeschrijving",
+          "sourceUrl": "https://voordelen.cera.coop/2026-03-musicallichtgevoelig"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:41.117Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/2026-03-musicallichtgevoelig",
+          "checkedAt": "2026-12-27T03:00:41.117Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 54,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:0af4e0c1e60b376182f4fccd0fa18555",
+      "title": "We hebben een verrassing voor jou",
+      "merchant": "We hebben een verrassing voor jou",
+      "summary": "Op speciale momenten zijn we er met Cera graag bij en je 60ste verjaardag is er zo eentje!",
+      "language": "nl",
+      "type": "voucher",
+      "categories": [],
+      "aliases": [],
+      "matching": [
+        {
+          "hostname": "www.neuhauschocolates.com",
+          "includeSubdomains": false,
+          "relationship": "merchant",
+          "evidenceUrl": "https://voordelen.cera.coop/we-hebben-een-verrassing-voor-jou",
+          "reason": "Handmatig beoordeelde directe handelaarslink in terms_and_conditions; alleen deze exacte host, geen andere landendomeinen of algemene ticketplatformen."
+        }
+      ],
+      "benefit": "Bekijk het voordeel en de voorwaarden bij Cera.",
+      "detailUrl": "https://voordelen.cera.coop/we-hebben-een-verrassing-voor-jou",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Je kan je voucher aanvragen vanaf je 60e verjaardag en tot 6 maanden daarna.",
+          "Je kan je voucher omruilen voor een doosje BonBon Classic van Neuhaus tot 31/12/2026.",
+          "Omruilen kan in ongeveer 70 Neuhaus-boetieks in België*. Een overzicht hiervan vind je op www.neuhauschocolates.com.",
+          "*Niet op luchthavens, in stations en Inno-winkels. Mogelijk niet beschikbaar in partner stores."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [
+        "Je kan je voucher aanvragen vanaf je 60e verjaardag en tot 6 maanden daarna."
+      ],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-voucher",
+          "sourceUrl": "https://voordelen.cera.coop/we-hebben-een-verrassing-voor-jou"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-voucher\n\nJe ontvangt je voucher meteen na bestelling in je mailbox. Je vindt deze eveneens terug onder \"Mijn Vouchers\".",
+          "sourceUrl": "https://voordelen.cera.coop/we-hebben-een-verrassing-voor-jou"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:44.434Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/we-hebben-een-verrassing-voor-jou",
+          "checkedAt": "2026-12-27T03:00:44.434Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:0c74fc724b627c9330c1a485b2587e9f",
+      "title": "Disney on Ice",
+      "merchant": "Disney on Ice",
+      "summary": "Beleef Mickey’s Magische Avontuur",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Vanaf € 30",
+      "detailUrl": "https://voordelen.cera.coop/disney-on-ice",
+      "ordering": {
+        "startDate": "2026-12-01",
+        "endDate": "2027-02-20",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 1 december 2026 tot en met 20 februari 2027, of zolang de voorraad van 3000 tickets strekt.",
+          "Per vennotennummer mag je 2 tickets bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "19 en 20 februari 2027",
+          "sourceUrl": "https://voordelen.cera.coop/disney-on-ice"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\nVrijdag 19 februari 2027\n\n19 uur\n\nZaterdag 20 februari 2027\n\n10.30 uur en 18 uur",
+          "sourceUrl": "https://voordelen.cera.coop/disney-on-ice"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-ticket",
+          "sourceUrl": "https://voordelen.cera.coop/disney-on-ice"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-ticket\n\nVia Ticketmaster\n\nE-tickets zijn niet altijd onmiddellijk beschikbaar. Soms worden deze uitgesteld verzonden en zijn deze pas beschikbaar vanaf ongeveer 10 dagen voor het evenement.",
+          "sourceUrl": "https://voordelen.cera.coop/disney-on-ice"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Antwerpen",
+          "sourceUrl": "https://voordelen.cera.coop/disney-on-ice"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nLotto Arena\n\nSchijnpoortweg 119, 2170 Antwerpen\n\nRoutebeschrijving",
+          "sourceUrl": "https://voordelen.cera.coop/disney-on-ice"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:44.434Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/disney-on-ice",
+          "checkedAt": "2026-12-27T03:00:44.434Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:110e32e46ac685c8566913277fe3c3ab",
+      "title": "DOMO",
+      "merchant": "DOMO",
+      "summary": "Meer comfort in huis",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Korting 40%",
+      "detailUrl": "https://voordelen.cera.coop/domo",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Per vennotennummer mag je 1 stuk van elk artikel bestellen"
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "Thuislevering",
+          "sourceUrl": "https://voordelen.cera.coop/domo"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nThuislevering\n\nGratis vanaf € 25\n\nVia de bestelknop word je doorgelinkt naar de webshop van DOMO.\n\nIndien je nog geen account hebt op de (vernieuwde) DOMO website, dien je een (nieuw) account aan te maken. Vul je Cera-vennootnummer in het betreffende vakje in bij 'Persoonlijke informatie'. Wanneer je vennootnummer gevalideerd werd, worden alle prijzen aangepast incl. korting, en kan je shoppen.\n\nHeb je wel al een account op de DOMO-website? Log dan in en onder 'Account Gegevens' vink je aan dat je Cera-vennoot bent en vul vervolgens je vennotennummer in.",
+          "sourceUrl": "https://voordelen.cera.coop/domo"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:48.048Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/domo",
+          "checkedAt": "2026-12-27T03:00:48.048Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 51,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:1308c2865926d979846b5ac80efd341f",
+      "title": "Disneyland® Paris",
+      "merchant": "Disneyland® Paris",
+      "summary": "Ontdek een dag vol Disney-magie",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Speciaal Cera-aanbod",
+      "detailUrl": "https://voordelen.cera.coop/disneyland-paris",
+      "ordering": {
+        "startDate": "2026-09-28",
+        "endDate": "2026-12-15",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september 2026 tot en met 15 december 2026, of zolang de voorraad strekt.",
+          "Per vennotennummer mag je 2 tickets bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "6 en 27 februari 2027",
+          "sourceUrl": "https://voordelen.cera.coop/disneyland-paris"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\nZaterdag 6 februari 2027\n\nExacte openingsuren 2027 nog niet gekend\n\nZaterdag 27 februari 2027\n\nOpeningsuren 2027 nog niet gekend",
+          "sourceUrl": "https://voordelen.cera.coop/disneyland-paris"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-ticket",
+          "sourceUrl": "https://voordelen.cera.coop/disneyland-paris"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-ticket\n\nVia Tickoweb\n\nDagtickets kwijt of niet ontvangen?\n\nDagtickets bestel je via de bestelknop 'Bestellen via de partnerwebsite'.\n\nJe ontvangt je ticket(s) via e-mail na betaling van je bestelling.\n\nBelangrijk: deze tickets zijn geen officiële tickets. Je ontvangt ten laatste één week voor de gekozen datum een mail met verdere praktische informatie om je Cera-tickets ter plaatse om te ruilen voor officiële toegangstickets.\n\nEen hotelovernachting inclusief toegangsticket(s) reserveer je via de bestelknop 'Reserveer je hotelovernachting via Omnia Travel'.\n\nJe ontvangt een bevestiging van Omnia Travel.",
+          "sourceUrl": "https://voordelen.cera.coop/disneyland-paris"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Marne-la-Vallée, Frankrijk",
+          "sourceUrl": "https://voordelen.cera.coop/disneyland-paris"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nDisneyland® Paris\n\nBoulevard de Parc, 77700 Serris / Coupvray, Frankrijk\n\nRoutebeschrijving",
+          "sourceUrl": "https://voordelen.cera.coop/disneyland-paris"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-11T03:00:55.95Z",
+        "reason": "Niet opnieuw aangetroffen in deze volledige zoekronde. Laatste brongegevens bewaard; geen bewijs dat het voordeel verlopen of uitverkocht is."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/disneyland-paris",
+          "checkedAt": "2026-12-11T03:00:55.95Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 19,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:167582743c6dc2c6907329571990a543",
+      "title": "Plage en Turbo Cross Hofstade",
+      "merchant": "Plage en Turbo Cross Hofstade",
+      "summary": "Beleef een topdag vol cross en spektakel",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [
+        {
+          "hostname": "plagecross.be",
+          "includeSubdomains": false,
+          "relationship": "merchant",
+          "evidenceUrl": "https://voordelen.cera.coop/plage-en-turbo-cross-hofstade",
+          "reason": "Handmatig beoordeelde directe handelaarslink in dates_description; alleen deze exacte host, geen andere landendomeinen of algemene ticketplatformen."
+        }
+      ],
+      "benefit": "Korting 50 %",
+      "detailUrl": "https://voordelen.cera.coop/plage-en-turbo-cross-hofstade",
+      "ordering": {
+        "startDate": "2026-11-02",
+        "endDate": "2026-12-22",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 2 november 2026 tot en met 22 december 2026, of zolang de voorraad van 1500 tickets strekt.",
+          "Per vennotennummer mag je 2 tickets bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "22 december",
+          "sourceUrl": "https://voordelen.cera.coop/plage-en-turbo-cross-hofstade"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\nDinsdag 22 december 2026\n\nOpening inkomposten vanaf 8.30 uur\n\nProgramma",
+          "sourceUrl": "https://voordelen.cera.coop/plage-en-turbo-cross-hofstade"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-ticket",
+          "sourceUrl": "https://voordelen.cera.coop/plage-en-turbo-cross-hofstade"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-ticket\n\nVia Tickoweb\n\nTickets kwijt of niet ontvangen?",
+          "sourceUrl": "https://voordelen.cera.coop/plage-en-turbo-cross-hofstade"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Hofstade",
+          "sourceUrl": "https://voordelen.cera.coop/plage-en-turbo-cross-hofstade"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nRecreatiedomein Hofstade\n\nTervuursesteenweg 395, 1981 Hofstade (Zemst)\n\nRoutebeschrijving\n\nBereikbaarheid",
+          "sourceUrl": "https://voordelen.cera.coop/plage-en-turbo-cross-hofstade"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-19T03:00:59.607Z",
+        "reason": "Niet opnieuw aangetroffen in deze volledige zoekronde. Laatste brongegevens bewaard; geen bewijs dat het voordeel verlopen of uitverkocht is."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/plage-en-turbo-cross-hofstade",
+          "checkedAt": "2026-12-19T03:00:59.607Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:175b681465cc5b65ae855ef063a7d702",
+      "title": "Omnia Travel",
+      "merchant": "Omnia Travel",
+      "summary": "Ontdek 4 Europese bestemmingen",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Vanaf € 695",
+      "detailUrl": "https://voordelen.cera.coop/omnia-travel-2026-09",
+      "ordering": {
+        "startDate": "2026-09-28",
+        "endDate": "2026-11-15",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september 2026 tot en met 15 november 2026, of zolang de voorraad strekt.",
+          "Per vennotennummer mag je voor 2 personen reserveren.",
+          "Voor bijkomende informatie kan je contact opnemen met Omnia Travel: bel naar [telefoonnummer] of mail naar [e-mailadres].",
+          "Inschrijven kan niet per e-mail."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "Vanaf april 2027",
+          "sourceUrl": "https://voordelen.cera.coop/omnia-travel-2026-09"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\nRotterdam\n\nEerste vertrekdatum 1 april 2027\n\nChantilly\n\nEerste vertrekdatum 19 mei 2027\n\nCastilië\n\nEerste vertrekdatum 14 april 2027\n\nLazio\n\nEerste vertrekdatum 15 april 2027",
+          "sourceUrl": "https://voordelen.cera.coop/omnia-travel-2026-09"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "Reservatiebevestiging",
+          "sourceUrl": "https://voordelen.cera.coop/omnia-travel-2026-09"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nReservatiebevestiging\n\nVia Omnia Travel",
+          "sourceUrl": "https://voordelen.cera.coop/omnia-travel-2026-09"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:41.117Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/omnia-travel-2026-09",
+          "checkedAt": "2026-12-27T03:00:41.117Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 42,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:1948752f04f2c2aaa6ff17e26d10b5a1",
+      "title": "BRITA Urban Trail Series",
+      "merchant": "BRITA Urban Trail Series",
+      "summary": "Run the city",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Slechts € 20 + extra's",
+      "detailUrl": "https://voordelen.cera.coop/brita-urban-trail-series",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Per vennotennummer mag je 2 tickets bestellen.",
+          "Je kan tickets bestellen van 11 mei 2026 tot twee weken voor elke run, of tot einde voorraad van 2.750 tickets."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "28/06, 25/10, 15/11, 12/12",
+          "sourceUrl": "https://voordelen.cera.coop/brita-urban-trail-series"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-tickets",
+          "sourceUrl": "https://voordelen.cera.coop/brita-urban-trail-series"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-tickets\n\nVia Golazo",
+          "sourceUrl": "https://voordelen.cera.coop/brita-urban-trail-series"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Vlaanderen",
+          "sourceUrl": "https://voordelen.cera.coop/brita-urban-trail-series"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nBrussel\n\n28 juni 2026\n\nGent\n\n25 oktober 2026\n\nAntwerpen\n\n15 november 2026\n\nMechelen\n\n12 december 2026",
+          "sourceUrl": "https://voordelen.cera.coop/brita-urban-trail-series"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-11T03:00:55.95Z",
+        "reason": "Niet opnieuw aangetroffen in deze volledige zoekronde. Laatste brongegevens bewaard; geen bewijs dat het voordeel verlopen of uitverkocht is."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/brita-urban-trail-series",
+          "checkedAt": "2026-12-11T03:00:55.95Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:199c82d52b8226efde508471cee5777c",
+      "title": "Club Classics 2027",
+      "merchant": "Club Classics 2027",
+      "summary": "Beleef danceklassiekers live met orkest",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Vanaf € 35",
+      "detailUrl": "https://voordelen.cera.coop/club-classics-2027",
+      "ordering": {
+        "startDate": "2026-11-04",
+        "endDate": "2027-03-13",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van [telefoonnummer] tot en met 13/[telefoonnummer], of zolang de voorraad van 2000 tickets strekt.",
+          "Per vennotennummer mag je 4 tickets bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "13 maart 2027",
+          "sourceUrl": "https://voordelen.cera.coop/club-classics-2027"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\nZaterdag 13 maart 2027\n\n20 uur",
+          "sourceUrl": "https://voordelen.cera.coop/club-classics-2027"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-ticket",
+          "sourceUrl": "https://voordelen.cera.coop/club-classics-2027"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-ticket\n\nVia Ticketmaster\n\nHulp nodig bij je tickets?\n\nE-tickets zijn niet altijd onmiddellijk beschikbaar. Soms worden deze uitgesteld verzonden en zijn deze pas beschikbaar vanaf ongeveer 10 dagen voor het evenement.",
+          "sourceUrl": "https://voordelen.cera.coop/club-classics-2027"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Antwerpen",
+          "sourceUrl": "https://voordelen.cera.coop/club-classics-2027"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nLotto Arena\n\nSchijnpoortweg 119, 2170 Antwerpen\n\nRoutebeschrijving",
+          "sourceUrl": "https://voordelen.cera.coop/club-classics-2027"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:44.434Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/club-classics-2027",
+          "checkedAt": "2026-12-27T03:00:44.434Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:1c77173202c6f55e8ccc4bd92d5e5e1a",
+      "title": "Aerts Speculaas",
+      "merchant": "Aerts Speculaas",
+      "summary": "Geniet van artisanale koekjes en chocolade",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Slechts € 26,25",
+      "detailUrl": "https://voordelen.cera.coop/aerts-speculaas",
+      "ordering": {
+        "startDate": "2026-09-28",
+        "endDate": "2026-12-31",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september 2026 tot en met 31 december 2026 of zolang de voorraad van 7000 dozen strekt.",
+          "Per vennotennummer kan je 1 verrassingsdoos bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "Thuislevering",
+          "sourceUrl": "https://voordelen.cera.coop/aerts-speculaas"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nThuislevering\n\nVia On Time\n\nJe bestelling wordt gratis geleverd door onze partner On Time op het adres genoteerd in je bestelling. On Time contacteert je voor verdere informatie.",
+          "sourceUrl": "https://voordelen.cera.coop/aerts-speculaas"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "sold_out",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:48.048Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/aerts-speculaas",
+          "checkedAt": "2026-12-27T03:00:48.048Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 31,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:234aabfa42419a90fca9936c96643597",
+      "title": "Lekkers uit je buurt waardebonnen",
+      "merchant": "Lekkers uit je buurt waardebonnen",
+      "summary": "Gegarandeerd lekker!",
+      "language": "nl",
+      "type": "voucher",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Korting 40%",
+      "detailUrl": "https://voordelen.cera.coop/lekkers-uit-je-buurt-waardebonnen",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Per vennotennummer mag je 1 pakket waardebonnen ter waarde van € 20 bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "1/[telefoonnummer] t.e.m. 31/12/2026",
+          "sourceUrl": "https://voordelen.cera.coop/lekkers-uit-je-buurt-waardebonnen"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\n1/[telefoonnummer] t.e.m. 31/12/2026\n\nDe waardebonnen kunnen ingeruild worden van [telefoonnummer] t.e.m. 31/12/2026.",
+          "sourceUrl": "https://voordelen.cera.coop/lekkers-uit-je-buurt-waardebonnen"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-voucher",
+          "sourceUrl": "https://voordelen.cera.coop/lekkers-uit-je-buurt-waardebonnen"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-voucher\n\nJe bestelt en betaalt je jouw waardebonnen via de bestelknop op deze pagina. Je ontvangt jouw digitale waardebonnen na betaling via mail.\n\nBen je jouw waardebonnen kwijt? Via deze link kan je ze opnieuw naar jezelf mailen. Ontvang je nog steeds geen e-mail? Controleer dan je spam, probeer (eventueel) een ander e-mailadres of neem contact op met [e-mailadres]",
+          "sourceUrl": "https://voordelen.cera.coop/lekkers-uit-je-buurt-waardebonnen"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nEen overzicht van de deelnemende korteketenproducenten vind je op www.cera.coop/nl/lekkersuitjebuurt.",
+          "sourceUrl": "https://voordelen.cera.coop/lekkers-uit-je-buurt-waardebonnen"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "sold_out",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:48.048Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/lekkers-uit-je-buurt-waardebonnen",
+          "checkedAt": "2026-12-27T03:00:48.048Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:24cb8eb7c08a49daa87d504a9c7a5ab6",
+      "title": "Ray & Jules kerstpakket",
+      "merchant": "Ray & Jules kerstpakket",
+      "summary": "Geef drie zongeroosterde koffies cadeau",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Korting 45%",
+      "detailUrl": "https://voordelen.cera.coop/ray-jules-kerstpakket",
+      "ordering": {
+        "startDate": "2026-11-13",
+        "endDate": "2026-12-31",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 13 november 2026 tot en met 31 december 2026, of zolang de voorraad strekt.",
+          "Per vennotennummer mag je 4 pakketten bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "Thuislevering",
+          "sourceUrl": "https://voordelen.cera.coop/ray-jules-kerstpakket"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nThuislevering\n\nGratis via Bpost",
+          "sourceUrl": "https://voordelen.cera.coop/ray-jules-kerstpakket"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:44.434Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/ray-jules-kerstpakket",
+          "checkedAt": "2026-12-27T03:00:44.434Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:26129631a5d9ccac6d1eeee8424257c2",
+      "title": "Hetty Helsmoortel: Missie 2026",
+      "merchant": "Hetty Helsmoortel: Missie 2026",
+      "summary": "Ontdek het strafste wetenschapsnieuws van 2026",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Korting 50%",
+      "detailUrl": "https://voordelen.cera.coop/hetty-helsmoortel-missie-2026",
+      "ordering": {
+        "startDate": "2026-12-03",
+        "endDate": "2027-03-25",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 3 december 2026 tot en met 25 maart 2027, of zolang de voorraad van 800 tickets strekt.",
+          "Per vennotennummer mag je 2 tickets bestellen.",
+          "De theatershow is geschikt vanaf 16 jaar."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [
+        "De theatershow is geschikt vanaf 16 jaar."
+      ],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "25 maart 2027",
+          "sourceUrl": "https://voordelen.cera.coop/hetty-helsmoortel-missie-2026"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\nDonderdag 25 maart 2027\n\n20 uur",
+          "sourceUrl": "https://voordelen.cera.coop/hetty-helsmoortel-missie-2026"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-ticket",
+          "sourceUrl": "https://voordelen.cera.coop/hetty-helsmoortel-missie-2026"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-ticket\n\nVia Ticketmaster\n\nHulp nodig bij je tickets?",
+          "sourceUrl": "https://voordelen.cera.coop/hetty-helsmoortel-missie-2026"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Gent",
+          "sourceUrl": "https://voordelen.cera.coop/hetty-helsmoortel-missie-2026"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nCapitole Gent\n\nGraaf van Vlaanderenplein 5, 9000 Gent\n\nRoutebeschrijving\n\nPlan je bezoek\n\nMobiliteit",
+          "sourceUrl": "https://voordelen.cera.coop/hetty-helsmoortel-missie-2026"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:44.434Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/hetty-helsmoortel-missie-2026",
+          "checkedAt": "2026-12-27T03:00:44.434Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:2cb25a6be4bec2e8a1fe4afaffe0c986",
+      "title": "Nieuwjaarsconcert van Cera",
+      "merchant": "Nieuwjaarsconcert van Cera",
+      "summary": "Dirk Brossé dirigeert, Mentissa zingt",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Slechts € 20",
+      "detailUrl": "https://voordelen.cera.coop/nieuwjaarsconcert",
+      "ordering": {
+        "startDate": "2026-09-28",
+        "endDate": "2027-01-07",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september 2026 tot en met 7 januari 2027 of zolang de voorraad van 3.670 tickets strekt.",
+          "Per vennotennummer mag je 2 tickets bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "9 - 10 januari 2027",
+          "sourceUrl": "https://voordelen.cera.coop/nieuwjaarsconcert"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\nZaterdag 9 januari 2027\n\n15 uur of 19.30 uur\n\nZondag 10 januari 2027\n\n15 uur\n\nConcerten:\n\nNamiddagconcert: van 15 uur tot 16.30 uur\nHappy Hour: van 16.30 uur tot 17.30 uur\n\nAvondconcert: van 19.30 uur tot 21 uur\nHappy Hour: van 21 uur tot 22 uur",
+          "sourceUrl": "https://voordelen.cera.coop/nieuwjaarsconcert"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-ticket",
+          "sourceUrl": "https://voordelen.cera.coop/nieuwjaarsconcert"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-ticket\n\nVia Tickoweb\n\nTickets kwijt of niet ontvangen?",
+          "sourceUrl": "https://voordelen.cera.coop/nieuwjaarsconcert"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Louvain-la-Neuve",
+          "sourceUrl": "https://voordelen.cera.coop/nieuwjaarsconcert"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nAula Magna\n\nPl. Raymond Lemaire 1, 1348 Ottignies-Louvain-la-Neuve\n\nRoutebeschrijving",
+          "sourceUrl": "https://voordelen.cera.coop/nieuwjaarsconcert"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:41.117Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/nieuwjaarsconcert",
+          "checkedAt": "2026-12-27T03:00:41.117Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 6,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:2f69c381dea6c5bca40d66220226db16",
+      "title": "Combekk",
+      "merchant": "Combekk",
+      "summary": "Ontdek duurzaam kookgerei",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Korting tot 50%",
+      "detailUrl": "https://voordelen.cera.coop/combekk",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Per vennotennummer mag je 1 stuk van elk artikel bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "Thuislevering",
+          "sourceUrl": "https://voordelen.cera.coop/combekk"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nThuislevering\n\nGratis thuislevering bij een bestelling vanaf € 60",
+          "sourceUrl": "https://voordelen.cera.coop/combekk"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:44.434Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/combekk",
+          "checkedAt": "2026-12-27T03:00:44.434Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 50,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:32c3ecc8fb3a9b48e5fb48537b35ee3f",
+      "title": "Airbnb",
+      "merchant": "Airbnb",
+      "summary": "Exclusief aanbod!",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [
+        {
+          "hostname": "www.airbnb.be",
+          "includeSubdomains": false,
+          "relationship": "merchant",
+          "evidenceUrl": "https://voordelen.cera.coop/airbnb",
+          "reason": "Handmatig beoordeelde directe handelaarslink in delivery_description; alleen deze exacte host, geen andere landendomeinen of algemene ticketplatformen."
+        }
+      ],
+      "benefit": "Korting 5%",
+      "detailUrl": "https://voordelen.cera.coop/airbnb",
+      "ordering": {
+        "startDate": "2026-05-11",
+        "endDate": "2026-12-31",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig vanaf 11/[telefoonnummer] t.e.m. 31/12/2026, of zolang de voorraad van 500 vouchers strekt.",
+          "Per vennotennummer mag je 1 voucher bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-tickets",
+          "sourceUrl": "https://voordelen.cera.coop/airbnb"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-tickets\n\nVia de bestelknop bestel en betaal je je voucher.\n\nJe kan je voucher ook terugvinden in je account op onze website via 'mijn Cera' - 'mijn vouchers', de vouchers zijn onbeperkt geldig.\n\nCadeaubonnen kunnen worden ingewisseld op: airbnb.be/cadeau.",
+          "sourceUrl": "https://voordelen.cera.coop/airbnb"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "sold_out",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:48.048Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/airbnb",
+          "checkedAt": "2026-12-27T03:00:48.048Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:35272df9dee867c38ac3ad4f050e7c47",
+      "title": "Moose Bar XXL",
+      "merchant": "Moose Bar XXL",
+      "summary": "Feest mee op de grootste après-ski party",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Korting 50%",
+      "detailUrl": "https://voordelen.cera.coop/moose-bar-xxl",
+      "ordering": {
+        "startDate": "2026-10-12",
+        "endDate": "2027-01-23",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 12 oktober 2026 tot en met 23 januari 2027 of zolang de voorraad van 1500 tickets strekt.",
+          "Per vennotennummer kun je maximaal 2 tickets bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "23 januari 2027",
+          "sourceUrl": "https://voordelen.cera.coop/moose-bar-xxl"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\nZaterdag 23 januari 2027\n\n20 uur",
+          "sourceUrl": "https://voordelen.cera.coop/moose-bar-xxl"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-ticket",
+          "sourceUrl": "https://voordelen.cera.coop/moose-bar-xxl"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-tickets\n\nVia be•at tickets\n\nHulp nodig bij je tickets?\n\nE-tickets zijn niet altijd onmiddellijk beschikbaar. Soms worden deze uitgesteld verzonden en zijn deze pas beschikbaar vanaf ongeveer 10 dagen voor het evenement.",
+          "sourceUrl": "https://voordelen.cera.coop/moose-bar-xxl"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Antwerpen",
+          "sourceUrl": "https://voordelen.cera.coop/moose-bar-xxl"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nAFAS Dome Antwerpen\n\nSchijnpoortweg 119, 2170 Antwerpen\n\nRoutebeschrijving",
+          "sourceUrl": "https://voordelen.cera.coop/moose-bar-xxl"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:44.434Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/moose-bar-xxl",
+          "checkedAt": "2026-12-27T03:00:44.434Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:3557dcc04b6156f28d191919908e8c58",
+      "title": "Cera on Tour: Jazz Brak & Zwangere Guy",
+      "merchant": "Cera on Tour: Jazz Brak & Zwangere Guy",
+      "summary": "Hiphop met inhoud én vibe, Jazz Brak is een vaste waarde bij het Brusselse hiphopcollectief STIKSTOF",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Slechts € 25",
+      "detailUrl": "https://voordelen.cera.coop/cera-on-tour-jazz-brak-zwangere-guy",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 11 mei tot en met 5 december 2026, of zolang de voorraad strekt.",
+          "Per vennotennummer mag je 4 tickets bestellen voor het concert van Jazz Brak.",
+          "Voor het concert van Zwangere Guy mag je 2 tickets per vennotennummer bestellen.",
+          "Er zijn ook een beperkt aantal combitickets beschikbaar. Per vennotennummer mag je daar 2 tickets van bestellen.",
+          "Tickets zijn niet inwisselbaar of doorverkoopbaar (geblokkeerd in TicketSwap)."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "4 en 5 december",
+          "sourceUrl": "https://voordelen.cera.coop/cera-on-tour-jazz-brak-zwangere-guy"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\nJazz Brak: 04 december 2026\n\nZwangere Guy: 05 december 2026\n\nUITVERKOCHT\n\nOpening deuren: 20.15 uur\n\nVoorprogramma: 21.15 uur\n\nConcert: 21.45 uur",
+          "sourceUrl": "https://voordelen.cera.coop/cera-on-tour-jazz-brak-zwangere-guy"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-tickets",
+          "sourceUrl": "https://voordelen.cera.coop/cera-on-tour-jazz-brak-zwangere-guy"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-tickets\n\nVia Tickoweb\n\nTickets kwijt of niet ontvangen?",
+          "sourceUrl": "https://voordelen.cera.coop/cera-on-tour-jazz-brak-zwangere-guy"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Gent",
+          "sourceUrl": "https://voordelen.cera.coop/cera-on-tour-jazz-brak-zwangere-guy"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nDe Vooruit\n\nSint-Pietersnieuwstraat 23, 9000 Gent\n\nRoutebeschrijving\n\nBereikbaarheid De Vooruit",
+          "sourceUrl": "https://voordelen.cera.coop/cera-on-tour-jazz-brak-zwangere-guy"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-03T19:01:44.806Z",
+        "reason": "Niet opnieuw aangetroffen in deze volledige zoekronde. Laatste brongegevens bewaard; geen bewijs dat het voordeel verlopen of uitverkocht is."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/cera-on-tour-jazz-brak-zwangere-guy",
+          "checkedAt": "2026-12-03T19:01:44.806Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:386bc038668029741c13af2c5cfd61fc",
+      "title": "MIA’s 2026",
+      "merchant": "MIA’s 2026",
+      "summary": "Beleef de MIA's live vanuit de ING Arena",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Vanaf € 10",
+      "detailUrl": "https://voordelen.cera.coop/mia-s-2026",
+      "ordering": {
+        "startDate": "2026-11-24",
+        "endDate": "2027-02-03",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 24 november 2026 tot en met 3 februari 2027, of zolang de voorraad strekt.",
+          "Per vennotennummer mag je maximaal 2 tickets bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "3 februari 2027",
+          "sourceUrl": "https://voordelen.cera.coop/mia-s-2026"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\nWoensdag 3 februari 2027\n\n19 uur",
+          "sourceUrl": "https://voordelen.cera.coop/mia-s-2026"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-ticket",
+          "sourceUrl": "https://voordelen.cera.coop/mia-s-2026"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-ticket\n\nVia Ticketlive\n\nTickets kwijt of niet ontvangen?",
+          "sourceUrl": "https://voordelen.cera.coop/mia-s-2026"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Brussel",
+          "sourceUrl": "https://voordelen.cera.coop/mia-s-2026"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nING Arena\n\nAv. de Miramar, 1020 Bruxelles\n\nRoutebeschrijving\n\nToegankelijkheid",
+          "sourceUrl": "https://voordelen.cera.coop/mia-s-2026"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:44.434Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/mia-s-2026",
+          "checkedAt": "2026-12-27T03:00:44.434Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:388689a2a1a636744d6e60ff3aec914f",
+      "title": "Colruyt en Bio-Planet: dubbel voordeel",
+      "merchant": "Colruyt en Bio-Planet: dubbel voordeel",
+      "summary": "Geniet van voordeel op je feestboodschappen",
+      "language": "nl",
+      "type": "voucher",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Korting tot 10%",
+      "detailUrl": "https://voordelen.cera.coop/colruyt-bioplanet",
+      "ordering": {
+        "startDate": "2026-09-28",
+        "endDate": "2026-12-31",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september 2026 tot en met 31 december 2026, of zolang de voorraad van 30.000 Let's Eat+ cadeaubonnen en 3.000 Bio-Planet cadeaubonnen strekt.",
+          "Per vennotennummer mag je 1 cadeaubon van elk bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-voucher",
+          "sourceUrl": "https://voordelen.cera.coop/colruyt-bioplanet"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-voucher\n\nJe kan je voucher terugvinden in je Cera-account onder 'mijn vouchers' zolang de voucher geldig is.",
+          "sourceUrl": "https://voordelen.cera.coop/colruyt-bioplanet"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:41.117Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/colruyt-bioplanet",
+          "checkedAt": "2026-12-27T03:00:41.117Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 49,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:3d0d756e2b65452cbceefdfbc3c84dd4",
+      "title": "Winter Valley",
+      "merchant": "Winter Valley",
+      "summary": "Geniet van een magische winteravond",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [
+        {
+          "hostname": "winter.adventure-valley.be",
+          "includeSubdomains": false,
+          "relationship": "merchant",
+          "evidenceUrl": "https://voordelen.cera.coop/winter-valley",
+          "reason": "Handmatig beoordeelde directe handelaarslink in location_description; alleen deze exacte host, geen andere landendomeinen of algemene ticketplatformen."
+        }
+      ],
+      "benefit": "Korting tot 50%",
+      "detailUrl": "https://voordelen.cera.coop/winter-valley",
+      "ordering": {
+        "startDate": "2026-09-28",
+        "endDate": "2026-12-31",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september 2026 tot en met 31 december 2026, of zolang de voorraad van 2500 tickets strekt.",
+          "Per vennotennummer mag je 4 tickets bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "12 december 2026 - 3 januari 2027",
+          "sourceUrl": "https://voordelen.cera.coop/winter-valley"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\nVan zaterdag 12 december 2026 tot en met zondag 3 januari 2027\n\nVanaf 17.15 uur\n\nMet uitzondering van 19, 26 en 27 december 2026 en 2 januari 2027.\n\nDe eerste wandeling vertrekt telkens om 17.15 uur.",
+          "sourceUrl": "https://voordelen.cera.coop/winter-valley"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-ticket",
+          "sourceUrl": "https://voordelen.cera.coop/winter-valley"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-ticket\n\nvia Adventure Valley Durbuy",
+          "sourceUrl": "https://voordelen.cera.coop/winter-valley"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Durbuy",
+          "sourceUrl": "https://voordelen.cera.coop/winter-valley"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nAdventure Valley Durbuy\n\nRue Rome 1, 6940 Durbuy\n\nRoutebeschrijving\n\nPraktische informatie",
+          "sourceUrl": "https://voordelen.cera.coop/winter-valley"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:44.434Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/winter-valley",
+          "checkedAt": "2026-12-27T03:00:44.434Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 16,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:3de9f204b971f260472bdbd56141f9ae",
+      "title": "Cera Christmas Tour Antwerpen",
+      "merchant": "Cera Christmas Tour Antwerpen",
+      "summary": "Geniet van een warme dag vol sfeer en lekkers.",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Vanaf € 45",
+      "detailUrl": "https://voordelen.cera.coop/cera-christmas-tour-antwerpen",
+      "ordering": {
+        "startDate": "2026-09-28",
+        "endDate": "2026-11-15",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september 2026 tot en met 15 november 2026 of zolang de voorraad strekt.",
+          "Per vennotennummer mag je 2 tickets voor de Cera Christmas Tour bestellen.",
+          "Voor de voorstelling van \"De Schlagerij\" schrijf je vooraf in. Ter plaatse boeken is niet mogelijk."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "12 - 13 december",
+          "sourceUrl": "https://voordelen.cera.coop/cera-christmas-tour-antwerpen"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\nZaterdag 12 december 2026\n\nUitverkocht\n\nZondag 13 december 2026\n\nDe Cera Christmas Tour loopt op zaterdag en zondag van 10.00 uur tot en met 17.00 uur.\n\nDe Lekker Genieten VIP-lunch start om 11u45\n\nVoorstellingen van \"De Schlagerij\":\n\nom 11.00 uur\n\nom 14.30 uur",
+          "sourceUrl": "https://voordelen.cera.coop/cera-christmas-tour-antwerpen"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-tickets via Tickoweb",
+          "sourceUrl": "https://voordelen.cera.coop/cera-christmas-tour-antwerpen"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-tickets\n\nVia Tickoweb\n\nTickets kwijt of niet ontvangen?",
+          "sourceUrl": "https://voordelen.cera.coop/cera-christmas-tour-antwerpen"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Antwerpen",
+          "sourceUrl": "https://voordelen.cera.coop/cera-christmas-tour-antwerpen"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nStartpunt 1: ZOO Antwerpen\n\nKoningin Astridplein 20-26, 2018 Antwerpen\n\nRoutebeschrijving\n\nStartpunt 2: Café Local\n\nWaalsekaai 25, 2000 Antwerpen\n\nRoutebeschrijving",
+          "sourceUrl": "https://voordelen.cera.coop/cera-christmas-tour-antwerpen"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "sold_out",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-11T03:01:16.745Z",
+        "reason": "Niet opnieuw aangetroffen in deze volledige zoekronde. Laatste brongegevens bewaard; geen bewijs dat het voordeel verlopen of uitverkocht is."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/cera-christmas-tour-antwerpen",
+          "checkedAt": "2026-12-11T03:01:16.745Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 12,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:3f46b765a63326d8330a9d0fc2345b65",
+      "title": "Cera-walnootolie bij Aveve",
+      "merchant": "Cera-walnootolie bij Aveve",
+      "summary": "Geniet van lokale walnootolie en steun het Notenkrakkenproject.",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Gratis 1+1",
+      "detailUrl": "https://voordelen.cera.coop/aveve-walnootolie",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "in_store"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Per vennotennummer kan je 1 voucher bestellen.",
+          "Bestellen kan vanaf 28 september tot en met 1 november 2026 of tot einde voorraad van 2000 flesjes.",
+          "Bij aankoop van 1 flesje walnootolie (250ml) aan € 13,95 ontvang je een tweede flesje (250ml) gratis.",
+          "De voucher is enkel geldig in fysieke Aveve-winkels."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "Afhalen in de winkel",
+          "sourceUrl": "https://voordelen.cera.coop/aveve-walnootolie"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nAfhalen in de winkel\n\nTer plaatse betalen\n\nJe kan je flesjes afhalen van 18 november tot en met 31 december 2026.",
+          "sourceUrl": "https://voordelen.cera.coop/aveve-walnootolie"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Alle deelnemende Aveve-winkelpunten",
+          "sourceUrl": "https://voordelen.cera.coop/aveve-walnootolie"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "sold_out",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:48.048Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/aveve-walnootolie",
+          "checkedAt": "2026-12-27T03:00:48.048Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 45,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:426bdac1f46ed2a1c7f25fdaa4e01092",
+      "title": "Aveve: All-in broodmixen",
+      "merchant": "Aveve: All-in broodmixen",
+      "summary": "Geniet van de geur van versgebakken brood",
+      "language": "nl",
+      "type": "voucher",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Korting 40%",
+      "detailUrl": "https://voordelen.cera.coop/aveve-broodmixen",
+      "ordering": {
+        "startDate": "2026-09-28",
+        "endDate": "2026-12-31",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "in_store"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september 2026 tot en met 31 december 2026 of zolang de voorraad van 7.000 vouchers strekt.",
+          "Per vennotennummer mag je 1 kortingsvoucher bestellen.",
+          "De voucher geldt voor 6 Aveve All-in broodmixen van 2,5 kg.",
+          "De voucher is enkel inwisselbaar in de fysieke Aveve-winkels, van 28 september tot en met 31 december 2026.",
+          "Bekijk de deelnemende winkelpunten",
+          "Download"
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-voucher",
+          "sourceUrl": "https://voordelen.cera.coop/aveve-broodmixen"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-voucher\n\nGeldig van 28 september tot en met 31 december 2026\n\nJe ontvangt een e-voucher voor afhaling. Breng deze mee tijdens de afhaalperiode naar één van de deelnemende Aveve-winkelpunten.\n\nJe vindt je voucher terug in je shopprofiel bij 'Mijn vouchers'",
+          "sourceUrl": "https://voordelen.cera.coop/aveve-broodmixen"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "sold_out",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:48.048Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/aveve-broodmixen",
+          "checkedAt": "2026-12-27T03:00:48.048Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 45,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:45f8650a3abc24b4c51f3fafc9a909c3",
+      "title": "Pairi Daiza",
+      "merchant": "Pairi Daiza",
+      "summary": "Ontdek Pairi Daiza en het nieuwe Edenya",
+      "language": "nl",
+      "type": "voucher",
+      "categories": [],
+      "aliases": [],
+      "matching": [
+        {
+          "hostname": "www.pairidaiza.eu",
+          "includeSubdomains": false,
+          "relationship": "merchant",
+          "evidenceUrl": "https://voordelen.cera.coop/pairi-daiza",
+          "reason": "Handmatig beoordeelde directe handelaarslink in location_description; alleen deze exacte host, geen andere landendomeinen of algemene ticketplatformen."
+        }
+      ],
+      "benefit": "Slechts € 31",
+      "detailUrl": "https://voordelen.cera.coop/pairi-daiza",
+      "ordering": {
+        "startDate": "2026-09-28",
+        "endDate": "2026-12-02",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september 2026 tot en met 2 december 2026, of zolang de voorraad strekt.",
+          "Tickets voor 13, 14 en 15 november kan je bestellen tot en met 11 november 2026.",
+          "Per vennotennummer mag je 2 tickets bestellen.",
+          "Zodra de bestelling/betaling is uitgevoerd, is het niet meer mogelijk om de datum van je ticket(s) te wijzigen, tickets om te ruilen of te annuleren. Tickets worden niet terugbetaald. Gelieve Pairi Daiza hierover niet te contacteren, zij kunnen je hierbij niet verder helpen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "13-15 november 2026 én 4-6 december 2026",
+          "sourceUrl": "https://voordelen.cera.coop/pairi-daiza"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\nVrijdag 13 november 2026\n\nVan 10 tot 18 uur\n\nZaterdag 14 november 2026\n\nVan 10 tot 18 uur\n\nZondag 15 november 2026\n\nVan 10 tot 18 uur\n\nVrijdag 4 december 2026\n\nVan 10 tot 18 uur\n\nZaterdag 5 december 2026\n\nVan 10 tot 18 uur\n\nZondag 6 december 2026\n\nVan 10 tot 18 uur\n\nJe ontvangt je voucher van € 7,50 bij de ingang van het park van een Cera-medewerker. Dat kan tot 14 uur. Kom je later aan? Dan kan je het park nog steeds bezoeken, maar ontvang je geen voucher meer.\n\nDe laatste toegang tot het park is 45 minuten voor sluitingstijd.\n\nVoor Edenya is de laatste toegang 1 uur voor sluiting van het park.",
+          "sourceUrl": "https://voordelen.cera.coop/pairi-daiza"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-voucher",
+          "sourceUrl": "https://voordelen.cera.coop/pairi-daiza"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-voucher\n\nJe ontvangt je voucher(s) nadat we jouw betaling hebben ontvangen via e-mail. Je kan je voucher(s) ook terugvinden onder 'Mijn vouchers' in de Cera-shop tot en met de geldigheidsdatum van je ticket(s).",
+          "sourceUrl": "https://voordelen.cera.coop/pairi-daiza"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Brugelette",
+          "sourceUrl": "https://voordelen.cera.coop/pairi-daiza"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nPairi Daiza\n\nDomaine de Cambron 1, 7940 Brugelette\n\nRoutebeschrijving\n\nBereikbaarheid en praktische informatie",
+          "sourceUrl": "https://voordelen.cera.coop/pairi-daiza"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-03T19:01:45.675Z",
+        "reason": "Niet opnieuw aangetroffen in deze volledige zoekronde. Laatste brongegevens bewaard; geen bewijs dat het voordeel verlopen of uitverkocht is."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/pairi-daiza",
+          "checkedAt": "2026-12-03T19:01:45.675Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:4ab44176610f24ae120264e22a8d6758",
+      "title": "Nonkels: gratis stripalbum",
+      "merchant": "Nonkels: gratis stripalbum",
+      "summary": "Ontvang het eerste album als abonnee van het e-zine",
+      "language": "nl",
+      "type": "voucher",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Bestel Gratis",
+      "detailUrl": "https://voordelen.cera.coop/nonkels",
+      "ordering": {
+        "startDate": "2026-09-28",
+        "endDate": "2026-12-31",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september 2026 tot en met 31 december 2026 of zolang de voorraad van 35.000 strips strekt.",
+          "Per vennotennummer mag je 1 album bestellen.",
+          "Het voordeel is voorbehouden voor abonnees van het gratis Cera e-zine.",
+          "Afhaling kan in de gekozen Standaard Boekhandel van 31 oktober 2026 tot en met 31 december 2026."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [
+        "Het voordeel is voorbehouden voor abonnees van het gratis Cera e-zine."
+      ],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-voucher",
+          "sourceUrl": "https://voordelen.cera.coop/nonkels"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-voucher\n\nGeldig van 31 oktober tot en met 31 december 2026\n\nJe kiest zelf in welke Standaard Boekhandel je het album afhaalt. Na je bestelling ontvang je een e-voucher voor afhaling.\n\nJe vindt je voucher terug in 'Mijn Cera' bij 'Mijn vouchers'.",
+          "sourceUrl": "https://voordelen.cera.coop/nonkels"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:41.117Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/nonkels",
+          "checkedAt": "2026-12-27T03:00:41.117Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 4,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:55dc085eded15b1ffd60d089c6f90e13",
+      "title": "Agriflanders",
+      "merchant": "Agriflanders",
+      "summary": "Ontdek de toekomst van landbouw",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [
+        {
+          "hostname": "www.agriflanders.be",
+          "includeSubdomains": false,
+          "relationship": "merchant",
+          "evidenceUrl": "https://voordelen.cera.coop/agriflanders",
+          "reason": "Handmatig beoordeelde directe handelaarslink in location_description; alleen deze exacte host, geen andere landendomeinen of algemene ticketplatformen."
+        }
+      ],
+      "benefit": "Slechts € 25",
+      "detailUrl": "https://voordelen.cera.coop/agriflanders",
+      "ordering": {
+        "startDate": "2026-11-02",
+        "endDate": "2026-12-31",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 2 november 2026 tot en met 31 december 2026, of zolang de voorraad van 500 tickets per datum strekt.",
+          "Per vennotennummer mag je 2 tickets bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "16 en 17 januari 2027",
+          "sourceUrl": "https://voordelen.cera.coop/agriflanders"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\nZaterdag 16 en zondag 17 januari 2027\n\n9 uur\n\nOntbijt van 9 tot 10 uur.\n\nRond 10 uur keynote spreker Robby Cloesen, Consulent Digitale Innovatie Landbouw bij Boerenbond\n\nVrije toegang tot de beurs van 10 tot 18 uur.",
+          "sourceUrl": "https://voordelen.cera.coop/agriflanders"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-ticket",
+          "sourceUrl": "https://voordelen.cera.coop/agriflanders"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-ticket\n\nVia Tickoweb\n\nTickets kwijt of niet ontvangen?",
+          "sourceUrl": "https://voordelen.cera.coop/agriflanders"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Gent",
+          "sourceUrl": "https://voordelen.cera.coop/agriflanders"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nFlanders Expo\n\nMaaltekouter 1, 9051 Gent\n\nRoutebeschrijving\n\nBereikbaarheid en parking",
+          "sourceUrl": "https://voordelen.cera.coop/agriflanders"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:44.434Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/agriflanders",
+          "checkedAt": "2026-12-27T03:00:44.434Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:5fcc78d06652b2e5e15eb30a66e22ad2",
+      "title": "Cera’s Dining Express",
+      "merchant": "Cera’s Dining Express",
+      "summary": "Vijfgangenmenu op een historische stoomtrein",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [
+        {
+          "hostname": "www.dinerexpress.be",
+          "includeSubdomains": false,
+          "relationship": "merchant",
+          "evidenceUrl": "https://voordelen.cera.coop/cera-s-dining-express",
+          "reason": "Handmatig beoordeelde directe handelaarslink in terms_and_conditions; alleen deze exacte host, geen andere landendomeinen of algemene ticketplatformen."
+        }
+      ],
+      "benefit": "Korting 30%",
+      "detailUrl": "https://voordelen.cera.coop/cera-s-dining-express",
+      "ordering": {
+        "startDate": "2026-03-16",
+        "endDate": "2026-04-30",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Per vennotennummer mag je 2 tickets bestellen.",
+          "Aanbod geldig van 16 maart 2026 tot en met 30 april 2026 of zolang de voorraad van 1800 tickets strekt.",
+          "Belangrijk: Je kan bij het plaatsen van je bestelling aanduiden of je een vegetarische, lactosevrije, glutenvrije, en/of pinda- en notenvrije maaltijd wenst. Het is nadien niet meer mogelijk om je menukeuze te wijzigen. Ter plaatse is het ook niet mogelijk om gerechten te wisselen of aan te passen.",
+          "Belangrijk: bestellingen kunnen niet gewijzigd en/of geannuleerd worden.",
+          "Meer informatie",
+          "De Chef’s table is een unieke tafel met 18 plaatsen die uitkijkt op de open keuken. Deze tafel bevindt zich in de recent gerenoveerde I2, met een volledig vernieuwd interieur.",
+          "De trein vertrekt steeds stipt op tijd en komt ook terug aan in Baasrode.",
+          "Parking: aan het station is parkeergelegenheid voor ongeveer 30 wagens, inclusief twee openbare laadpunten. Aan de overzijde is er extra ruime privéparking beschikbaar bij Hangar 43.",
+          "Aan het station is er een overdekte - onbewaakte - fietsenstalling voorzien waar je makkelijk je fiets kan achterlaten.",
+          "We voorzien aangepaste opstaptredes voor gasten die moeilijk te been zijn. Let op: rolstoelen, kinderwagens, kinderstoelen of buggy's kunnen we helaas niet ontvangen in de rijtuigen, gezien de beperkte ruimte en historische structuur. Ook zijn er geen voorzieningen aanwezig voor het voeden of verzorgen van jonge kinderen.",
+          "Toiletten zijn beschikbaar in Station Baasrode-Noord en Station Puurs. Aan boord is er ook een toilet, maar dit is enkel toegankelijk tijdens het rijden. We vragen bij voorkeur gebruik te maken van de sanitaire voorzieningen in de stations. Tijdens de haltes voorzien we hiervoor voldoende tijd.",
+          "De rijtuigen zijn in de winter uitgerust met stoomverwarming voor een aangename temperatuur aan boord. In de zomer is er geen airconditioning voorzien.",
+          "Huisdieren zijn niet toegelaten.",
+          "Meer praktische info vind je hier: www.dinerexpress.be/nl/faq"
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "30 mei - 12 december",
+          "sourceUrl": "https://voordelen.cera.coop/cera-s-dining-express"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\n11 dagen tussen 30 mei en 12 december 2026\n\nVrijdag tot en met zondag telkens van 12 uur tot 16 uur of van 18 uur tot 22 uur",
+          "sourceUrl": "https://voordelen.cera.coop/cera-s-dining-express"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-tickets",
+          "sourceUrl": "https://voordelen.cera.coop/cera-s-dining-express"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-tickets\n\nVia Cera-tickets\n\nBen je jouw tickets kwijt?\n\nVia deze link kan je ze opnieuw naar jezelf mailen.\n\nOntvang je nog steeds geen e-mail? Controleer dan je spam, probeer (eventueel) een ander e-mailadres of neem contact op met [e-mailadres].",
+          "sourceUrl": "https://voordelen.cera.coop/cera-s-dining-express"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Dendermonde",
+          "sourceUrl": "https://voordelen.cera.coop/cera-s-dining-express"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nStation Baasrode-Noord\n\nFabriekstraat 118, 9200 Dendermonde\n\nRoutebeschrijving\n\nParkeren kan aan Hangar 43, hier vind je een plattegrond",
+          "sourceUrl": "https://voordelen.cera.coop/cera-s-dining-express"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "sold_out",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-11T03:01:16.745Z",
+        "reason": "Niet opnieuw aangetroffen in deze volledige zoekronde. Laatste brongegevens bewaard; geen bewijs dat het voordeel verlopen of uitverkocht is."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/cera-s-dining-express",
+          "checkedAt": "2026-12-11T03:01:16.745Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:61d8c78d4ea204e53c555795bd9888f7",
+      "title": "M Leuven",
+      "merchant": "M Leuven",
+      "summary": "Unieke Cera-kunstcollectie in museum M Leuven",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [
+        {
+          "hostname": "www.mleuven.be",
+          "includeSubdomains": false,
+          "relationship": "merchant",
+          "evidenceUrl": "https://voordelen.cera.coop/m-leuven",
+          "reason": "Handmatig beoordeelde directe handelaarslink in location_description; alleen deze exacte host, geen andere landendomeinen of algemene ticketplatformen."
+        }
+      ],
+      "benefit": "Korting 50%",
+      "detailUrl": "https://voordelen.cera.coop/m-leuven",
+      "ordering": {
+        "startDate": "2023-03-20",
+        "endDate": "2026-12-31",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 20 maart 2023 tot en met 31 december 2026, of zolang de voorraad van 4.000 tickets strekt.",
+          "Per vennotennummer mag je max. 2 tickets bestellen.",
+          "Geef als voordeelkaartcode jouw vennotennummer in."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-ticket",
+          "sourceUrl": "https://voordelen.cera.coop/m-leuven"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-ticket\n\nVia Ticketmatic",
+          "sourceUrl": "https://voordelen.cera.coop/m-leuven"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Leuven",
+          "sourceUrl": "https://voordelen.cera.coop/m-leuven"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nM Leuven\n\nLeopold Vanderkelenstraat 28, 3000 Leuven\n\nRoutebeschrijving\n\nPlan je bezoek",
+          "sourceUrl": "https://voordelen.cera.coop/m-leuven"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:48.048Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/m-leuven",
+          "checkedAt": "2026-12-27T03:00:48.048Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:8ae434aed1e8782744eb0e6154d72cc5",
+      "title": "MediaMarkt",
+      "merchant": "MediaMarkt",
+      "summary": "Het cadeau dat altijd past",
+      "language": "nl",
+      "type": "voucher",
+      "categories": [],
+      "aliases": [],
+      "matching": [
+        {
+          "hostname": "www.mediamarkt.be",
+          "includeSubdomains": false,
+          "relationship": "merchant",
+          "evidenceUrl": "https://voordelen.cera.coop/mediamarkt",
+          "reason": "Handmatig beoordeelde directe handelaarslink in terms_and_conditions; alleen deze exacte host, geen andere landendomeinen of algemene ticketplatformen."
+        }
+      ],
+      "benefit": "Korting 15%",
+      "detailUrl": "https://voordelen.cera.coop/mediamarkt",
+      "ordering": {
+        "startDate": "2026-10-12",
+        "endDate": "2026-12-31",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 12 oktober 2026 tot en met 31 december 2026, of zolang de voorraad van 6675 geschenkkaarten strekt.",
+          "Per vennotennummer mag je 1 geschenkkaart bestellen.",
+          "De geschenkkaart is geldig tot 1 jaar na uitgiftedatum en is geldig in alle MediaMarkt-winkels in België en online via mediamarkt.be."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-voucher",
+          "sourceUrl": "https://voordelen.cera.coop/mediamarkt"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-voucher\n\nJe ontvangt jouw voucher meteen na betaling van je bestelling via e-mail. Je kan je voucher ook terugvinden onder 'Mijn vouchers' in de Cera-shop.",
+          "sourceUrl": "https://voordelen.cera.coop/mediamarkt"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "in_stock",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:44.434Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/mediamarkt",
+          "checkedAt": "2026-12-27T03:00:44.434Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:ae7def321b98e8499957ecfc5d2ab784",
+      "title": "Bol",
+      "merchant": "Bol",
+      "summary": "Kies uit miljoenen artikelen bij bol",
+      "language": "nl",
+      "type": "voucher",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Korting 12%",
+      "detailUrl": "https://voordelen.cera.coop/bol-2026-09",
+      "ordering": {
+        "startDate": "2026-09-28",
+        "endDate": "2026-12-31",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september 2026 tot en met 31 december 2026 of zolang de voorraad van 35.000 cadeaukaarten strekt.",
+          "Per vennotennummer mag je 1 digitale cadeaukaart bestellen."
+        ],
+        "expiresOn": "2029-07-17"
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-voucher",
+          "sourceUrl": "https://voordelen.cera.coop/bol-2026-09"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-voucher\n\nJe ontvangt een e-voucher nadat we je betaling ontvangen hebben.\n\nJe vindt de voucher ook terug in de Cera-shop onder 'Mijn vouchers'.\n\nDe voucher is geldig tot 17 juli 2029.",
+          "sourceUrl": "https://voordelen.cera.coop/bol-2026-09"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "sold_out",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:48.048Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/bol-2026-09",
+          "checkedAt": "2026-12-27T03:00:48.048Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 53,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:e7521b3d78e1b372f35abcba87a0c03e",
+      "title": "Neuhaus",
+      "merchant": "Neuhaus",
+      "summary": "Geniet van Belgische pralines en chocolade",
+      "language": "nl",
+      "type": "voucher",
+      "categories": [],
+      "aliases": [],
+      "matching": [
+        {
+          "hostname": "www.neuhauschocolates.com",
+          "includeSubdomains": false,
+          "relationship": "merchant",
+          "evidenceUrl": "https://voordelen.cera.coop/neuhaus",
+          "reason": "Handmatig beoordeelde directe handelaarslink in terms_and_conditions; alleen deze exacte host, geen andere landendomeinen of algemene ticketplatformen."
+        }
+      ],
+      "benefit": "Korting 35%",
+      "detailUrl": "https://voordelen.cera.coop/neuhaus",
+      "ordering": {
+        "startDate": "2026-09-28",
+        "endDate": "2026-12-31",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september 2026 tot en met 31 december 2026, of zolang de voorraad van 7000 waardebonnen strekt.",
+          "Per vennotennummer mag je 1 waardebon bestellen.",
+          "De waardebon is geldig tot en met 31 december 2028. Omruilen kan in ongeveer 70 Neuhaus-boetieks in België*. De adressen vind je op www.neuhauschocolates.com.\n* Niet geldig in luchthavens en treinstations."
+        ],
+        "expiresOn": "2028-12-31"
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-voucher",
+          "sourceUrl": "https://voordelen.cera.coop/neuhaus"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-voucher\n\nJe ontvangt je voucher na betaling via e-mail. Je kan je voucher ook terugvinden onder 'Mijn vouchers' in de Cera-shop tot en met 31 december 2028.",
+          "sourceUrl": "https://voordelen.cera.coop/neuhaus"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "sold_out",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:48.048Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/neuhaus",
+          "checkedAt": "2026-12-27T03:00:48.048Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 30,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:e92ee940db62d4a1031e261fdf48342f",
+      "title": "Aveve Cadeaubon",
+      "merchant": "Aveve Cadeaubon",
+      "summary": "Schenk keuze, inspiratie en plezier",
+      "language": "nl",
+      "type": "voucher",
+      "categories": [],
+      "aliases": [],
+      "matching": [
+        {
+          "hostname": "www.aveve.be",
+          "includeSubdomains": false,
+          "relationship": "merchant",
+          "evidenceUrl": "https://voordelen.cera.coop/aveve-cadeaubon",
+          "reason": "Handmatig beoordeelde directe handelaarslink in terms_and_conditions; alleen deze exacte host, geen andere landendomeinen of algemene ticketplatformen."
+        }
+      ],
+      "benefit": "Korting 20%",
+      "detailUrl": "https://voordelen.cera.coop/aveve-cadeaubon",
+      "ordering": {
+        "startDate": "2026-09-28",
+        "endDate": "2026-12-31",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september 2026 tot en met 31 december 2026, of zolang de voorraad van 15000 cadeaubonnen strekt.",
+          "Per vennotennummer mag je 1 Aveve-cadeaubon bestellen.",
+          "Je Aveve-cadeaubon is geldig tot en met 28 oktober 2028 in de Aveve webshop en in meer dan 200 Aveve-winkels."
+        ],
+        "expiresOn": "2028-10-28"
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-voucher",
+          "sourceUrl": "https://voordelen.cera.coop/aveve-cadeaubon"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-voucher\n\nJe ontvangt jouw Aveve-cadeaubon meteen na betaling van je bestelling via e-mail. Je kan je voucher ook terugvinden onder 'Mijn vouchers' in de Cera-shop tot en met 28 oktober 2028.",
+          "sourceUrl": "https://voordelen.cera.coop/aveve-cadeaubon"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "sold_out",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:48.048Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/aveve-cadeaubon",
+          "checkedAt": "2026-12-27T03:00:48.048Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 44,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:sku:fdf32e6df46e23b176fc6603ea553034",
+      "title": "WK Veldrijden Oostende",
+      "merchant": "WK Veldrijden Oostende",
+      "summary": "Beleef twee dagen topveldrijden",
+      "language": "nl",
+      "type": "ticket",
+      "categories": [],
+      "aliases": [],
+      "matching": [
+        {
+          "hostname": "www.ostend2027.com",
+          "includeSubdomains": false,
+          "relationship": "merchant",
+          "evidenceUrl": "https://voordelen.cera.coop/wk-veldrijden-oostende",
+          "reason": "Handmatig beoordeelde directe handelaarslink in dates_description; alleen deze exacte host, geen andere landendomeinen of algemene ticketplatformen."
+        }
+      ],
+      "benefit": "Slechts € 40/weekend",
+      "detailUrl": "https://voordelen.cera.coop/wk-veldrijden-oostende",
+      "ordering": {
+        "startDate": "2026-09-28",
+        "endDate": "2027-01-15",
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [
+          "Aanbod geldig van 28 september 2026 tot en met 15 januari 2027, of zolang de voorraad van 4000 tickets strekt.",
+          "Per vennotennummer mag je 2 tickets bestellen."
+        ],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [
+        {
+          "kind": "dates",
+          "field": "dates_summary",
+          "text": "30 en 31 januari 2027",
+          "sourceUrl": "https://voordelen.cera.coop/wk-veldrijden-oostende"
+        },
+        {
+          "kind": "dates",
+          "field": "dates_description",
+          "text": "Datum\n\nZaterdag 30 januari 2027\n\nZondag 31 januari 2027\n\nProgramma",
+          "sourceUrl": "https://voordelen.cera.coop/wk-veldrijden-oostende"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_summary",
+          "text": "E-ticket",
+          "sourceUrl": "https://voordelen.cera.coop/wk-veldrijden-oostende"
+        },
+        {
+          "kind": "delivery",
+          "field": "delivery_description",
+          "text": "Levering\n\nE-tickets\n\nVia Tickoweb\n\nTickets kwijt of niet ontvangen?\n\nJe ticket bestaat uit meerdere delen. Je ontvangt een ticket voor zaterdag, een ticket voor zondag én een aparte voucher. Die voucher wissel je aan de Cera Corner om voor je cateringvoucher ter waarde van € 15.",
+          "sourceUrl": "https://voordelen.cera.coop/wk-veldrijden-oostende"
+        },
+        {
+          "kind": "location",
+          "field": "location_summary",
+          "text": "Oostende",
+          "sourceUrl": "https://voordelen.cera.coop/wk-veldrijden-oostende"
+        },
+        {
+          "kind": "location",
+          "field": "location_description",
+          "text": "Locatie\n\nACEG Wellington Hippodroom\n\nKon. Astridlaan 10, 8400 Oostende\n\nRoutebeschrijving\n\nMobiliteit",
+          "sourceUrl": "https://voordelen.cera.coop/wk-veldrijden-oostende"
+        }
+      ],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "sold_out",
+        "verification": "unconfirmed",
+        "checkedAt": "2026-12-27T03:00:48.048Z",
+        "reason": "Stockmelding uit publieke productdata; bestelperiode, lidvoorwaarden en verzilvering zijn nog niet volledig gecontroleerd. Geen checkout- of detailpaginaverificatie."
+      },
+      "sources": [
+        {
+          "type": "catalogue",
+          "url": "https://voordelen.cera.coop/wk-veldrijden-oostende",
+          "checkedAt": "2026-12-27T03:00:48.048Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Productgegevens via de publieke storefront-catalogus; detailpagina niet opgehaald."
+        },
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 32,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        },
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:url:0004fa022f2411b24d6fd058ff308739",
+      "title": "foodbag 2026",
+      "merchant": "foodbag 2026",
+      "summary": "Bronverwijzing gevonden. Titel uit het webadres; inhoud, voorwaarden en beschikbaarheid zijn nog niet bevestigd.",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Voorwaarden nog te controleren.",
+      "detailUrl": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/foodbag-2026_9d1f32af437c435e8e3c8d8ad02bb302",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "unknown",
+        "verification": "unconfirmed",
+        "checkedAt": null,
+        "reason": "Alleen een sitemap- of magazineverwijzing; ontbrekende zoekresultaten bewijzen geen uitverkoop of verlopen aanbod."
+      },
+      "sources": [
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+          "checkedAt": "2026-12-03T19:01:55.809Z",
+          "edition": "Enjoy/NL/2026/5",
+          "page": 26,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        }
+      ]
+    },
+    {
+      "id": "cera:url:02d7b5a2955cd224a4839614a6679b97",
+      "title": "bites and heights 2026",
+      "merchant": "bites and heights 2026",
+      "summary": "Bronverwijzing gevonden. Titel uit het webadres; inhoud, voorwaarden en beschikbaarheid zijn nog niet bevestigd.",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Voorwaarden nog te controleren.",
+      "detailUrl": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/bites-and-heights-2026_863CC906FCF1481A8E077D702EC62E03",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "unknown",
+        "verification": "unconfirmed",
+        "checkedAt": null,
+        "reason": "Alleen een sitemap- of magazineverwijzing; ontbrekende zoekresultaten bewijzen geen uitverkoop of verlopen aanbod."
+      },
+      "sources": [
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+          "checkedAt": "2026-12-03T19:01:55.809Z",
+          "edition": "Enjoy/NL/2026/5",
+          "page": 43,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        }
+      ]
+    },
+    {
+      "id": "cera:url:0a6c9f6622f8c0ee6bd29ea880e34a6a",
+      "title": "ritchie 2026 05",
+      "merchant": "ritchie 2026 05",
+      "summary": "Bronverwijzing gevonden. Titel uit het webadres; inhoud, voorwaarden en beschikbaarheid zijn nog niet bevestigd.",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Voorwaarden nog te controleren.",
+      "detailUrl": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/ritchie-2026-05_4af6af6c0bee4324921050407e4c4fa3",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "unknown",
+        "verification": "unconfirmed",
+        "checkedAt": null,
+        "reason": "Alleen een sitemap- of magazineverwijzing; ontbrekende zoekresultaten bewijzen geen uitverkoop of verlopen aanbod."
+      },
+      "sources": [
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+          "checkedAt": "2026-12-03T19:01:55.809Z",
+          "edition": "Enjoy/NL/2026/5",
+          "page": 29,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        }
+      ]
+    },
+    {
+      "id": "cera:url:0dc70099c30b981803af2d2de99c045e",
+      "title": "jachtfestijn",
+      "merchant": "jachtfestijn",
+      "summary": "Bronverwijzing gevonden. Titel uit het webadres; inhoud, voorwaarden en beschikbaarheid zijn nog niet bevestigd.",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Voorwaarden nog te controleren.",
+      "detailUrl": "https://voordelen.cera.coop/jachtfestijn",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "unknown",
+        "verification": "unconfirmed",
+        "checkedAt": null,
+        "reason": "Alleen een sitemap- of magazineverwijzing; ontbrekende zoekresultaten bewijzen geen uitverkoop of verlopen aanbod."
+      },
+      "sources": [
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:url:1017b0ee419e6651d2473b1945f5bb5f",
+      "title": "bavet 2026",
+      "merchant": "bavet 2026",
+      "summary": "Bronverwijzing gevonden. Titel uit het webadres; inhoud, voorwaarden en beschikbaarheid zijn nog niet bevestigd.",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Voorwaarden nog te controleren.",
+      "detailUrl": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/bavet-2026_d09e252c1da84e93b45eb17148566b65",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "unknown",
+        "verification": "unconfirmed",
+        "checkedAt": null,
+        "reason": "Alleen een sitemap- of magazineverwijzing; ontbrekende zoekresultaten bewijzen geen uitverkoop of verlopen aanbod."
+      },
+      "sources": [
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+          "checkedAt": "2026-12-03T19:01:55.809Z",
+          "edition": "Enjoy/NL/2026/5",
+          "page": 23,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        }
+      ]
+    },
+    {
+      "id": "cera:url:1648c552c38378c1e8373a6e003fdbce",
+      "title": "torfs",
+      "merchant": "torfs",
+      "summary": "Bronverwijzing gevonden. Titel uit het webadres; inhoud, voorwaarden en beschikbaarheid zijn nog niet bevestigd.",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Voorwaarden nog te controleren.",
+      "detailUrl": "https://voordelen.cera.coop/torfs",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "unknown",
+        "verification": "unconfirmed",
+        "checkedAt": null,
+        "reason": "Alleen een sitemap- of magazineverwijzing; ontbrekende zoekresultaten bewijzen geen uitverkoop of verlopen aanbod."
+      },
+      "sources": [
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 52,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        }
+      ]
+    },
+    {
+      "id": "cera:url:1a32bea155d6582676adc7f47eb0b47e",
+      "title": "kamping kitsch 2026",
+      "merchant": "kamping kitsch 2026",
+      "summary": "Bronverwijzing gevonden. Titel uit het webadres; inhoud, voorwaarden en beschikbaarheid zijn nog niet bevestigd.",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Voorwaarden nog te controleren.",
+      "detailUrl": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/kamping-kitsch-2026_c6566020b17844bdb6a022888ef354ed",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "unknown",
+        "verification": "unconfirmed",
+        "checkedAt": null,
+        "reason": "Alleen een sitemap- of magazineverwijzing; ontbrekende zoekresultaten bewijzen geen uitverkoop of verlopen aanbod."
+      },
+      "sources": [
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+          "checkedAt": "2026-12-03T19:01:55.809Z",
+          "edition": "Enjoy/NL/2026/5",
+          "page": 18,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        }
+      ]
+    },
+    {
+      "id": "cera:url:24708a66d9aa0191d4e2691bc392f3ca",
+      "title": "flanders technology innovation",
+      "merchant": "flanders technology innovation",
+      "summary": "Bronverwijzing gevonden. Titel uit het webadres; inhoud, voorwaarden en beschikbaarheid zijn nog niet bevestigd.",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Voorwaarden nog te controleren.",
+      "detailUrl": "https://voordelen.cera.coop/flanders-technology-innovation",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "unknown",
+        "verification": "unconfirmed",
+        "checkedAt": null,
+        "reason": "Alleen een sitemap- of magazineverwijzing; ontbrekende zoekresultaten bewijzen geen uitverkoop of verlopen aanbod."
+      },
+      "sources": [
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/CeraSelect/NL/2026/9/CeraSelect_2026_2_NL_CJBY54V8R.html",
+          "checkedAt": "2026-12-03T19:01:53.407Z",
+          "edition": "CeraSelect/NL/2026/9",
+          "page": 17,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        }
+      ]
+    },
+    {
+      "id": "cera:url:25fcf1f496cd6a409b6a60dcdf7972d5",
+      "title": "foot locker 2026 05",
+      "merchant": "foot locker 2026 05",
+      "summary": "Bronverwijzing gevonden. Titel uit het webadres; inhoud, voorwaarden en beschikbaarheid zijn nog niet bevestigd.",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Voorwaarden nog te controleren.",
+      "detailUrl": "https://www.cera.coop/nl/particulieren/genieten-van-voordelen/voordelen-zoeken/foot-locker-2026-05_0bf46f51710c47e5a9827ea685f6a32a",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "unknown",
+        "verification": "unconfirmed",
+        "checkedAt": null,
+        "reason": "Alleen een sitemap- of magazineverwijzing; ontbrekende zoekresultaten bewijzen geen uitverkoop of verlopen aanbod."
+      },
+      "sources": [
+        {
+          "type": "magazine",
+          "url": "https://magazines.cera.coop/Enjoy/NL/2026/5/Cera_ENJOY_2026_NL_56053567.html",
+          "checkedAt": "2026-12-03T19:01:55.809Z",
+          "edition": "Enjoy/NL/2026/5",
+          "page": 37,
+          "excerpt": "Link in digitaal magazine; voorwaarden kunnen in afbeeldingen staan en zijn nog niet volledig uitgelezen."
+        }
+      ]
+    },
+    {
+      "id": "cera:url:2622205c518543c7019aaadd59451881",
+      "title": "woodwick en yankee candle",
+      "merchant": "woodwick en yankee candle",
+      "summary": "Bronverwijzing gevonden. Titel uit het webadres; inhoud, voorwaarden en beschikbaarheid zijn nog niet bevestigd.",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Voorwaarden nog te controleren.",
+      "detailUrl": "https://voordelen.cera.coop/woodwick-en-yankee-candle",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "unknown",
+        "verification": "unconfirmed",
+        "checkedAt": null,
+        "reason": "Alleen een sitemap- of magazineverwijzing; ontbrekende zoekresultaten bewijzen geen uitverkoop of verlopen aanbod."
+      },
+      "sources": [
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    },
+    {
+      "id": "cera:url:4c38438dbec3713727de5773bf9310bf",
+      "title": "le pain quotidien brunch voor 2",
+      "merchant": "le pain quotidien brunch voor 2",
+      "summary": "Bronverwijzing gevonden. Titel uit het webadres; inhoud, voorwaarden en beschikbaarheid zijn nog niet bevestigd.",
+      "language": "nl",
+      "type": "other",
+      "categories": [],
+      "aliases": [],
+      "matching": [],
+      "benefit": "Voorwaarden nog te controleren.",
+      "detailUrl": "https://voordelen.cera.coop/le-pain-quotidien-brunch-voor-2",
+      "ordering": {
+        "startDate": null,
+        "endDate": null,
+        "timeZone": "Europe/Brussels"
+      },
+      "redemption": {
+        "channels": [
+          "unknown"
+        ],
+        "countries": [],
+        "steps": [],
+        "restrictions": [],
+        "expiresOn": null
+      },
+      "eligibility": [],
+      "practical": [],
+      "availability": {
+        "ordering": "unknown",
+        "stock": "unknown",
+        "verification": "unconfirmed",
+        "checkedAt": null,
+        "reason": "Alleen een sitemap- of magazineverwijzing; ontbrekende zoekresultaten bewijzen geen uitverkoop of verlopen aanbod."
+      },
+      "sources": [
+        {
+          "type": "sitemap",
+          "url": "https://voordelen.cera.coop/media/sitemap/sitemap_nl.xml",
+          "checkedAt": "2026-12-03T17:30:52.186Z",
+          "edition": null,
+          "page": null,
+          "excerpt": "Eerdere lokale browserwaarneming van de sitemap; niet bijgewerkt door deze ronde."
+        }
+      ]
+    }
+  ]
+}

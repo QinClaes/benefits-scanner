@@ -1,0 +1,16 @@
+# Litestream v0.5.x config. Values are expanded from the environment at start-up (never commit them).
+# Replica: private R2 bucket `benefits-scanner-state`, prefix `litestream/state.db` (docs/database.md).
+dbs:
+  - path: ${DATA_DIR:-/data}/state.db
+    replica:
+      type: s3
+      bucket: ${R2_STATE_BUCKET}
+      path: litestream/state.db
+      endpoint: https://${R2_ACCOUNT_ID}.r2.cloudflarestorage.com
+      region: auto
+      access-key-id: ${R2_STATE_ACCESS_KEY_ID}
+      secret-access-key: ${R2_STATE_SECRET_ACCESS_KEY}
+
+logging:
+  level: info
+  stderr: true

@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Benefits Scanner",
+    "description": "Name der Erweiterung. Markenname, nicht übersetzen."
+  },
+  "extDescription": {
+    "message": "Zeigt Ihnen die Rabatte Ihrer Vorteilsplattformen auf der Website, die Sie gerade besuchen. Der Abgleich erfolgt auf Ihrem Gerät.",
+    "description": "Beschreibung in der Erweiterungsliste des Browsers."
+  }
+}

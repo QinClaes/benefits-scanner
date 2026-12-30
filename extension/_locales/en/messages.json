@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Benefits Scanner",
+    "description": "Extension name. Brand name, do not translate."
+  },
+  "extDescription": {
+    "message": "Spots the discounts your benefit platforms offer on the site you're visiting. Matching happens on your device.",
+    "description": "Extension description shown in the browser's extension list."
+  }
+}

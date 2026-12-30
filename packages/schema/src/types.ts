@@ -125,9 +125,14 @@ export interface Availability {
   reason: string;
 }
 
+export const PRACTICAL_VARIANTS = ['summary', 'description'] as const;
+export type PracticalVariant = (typeof PRACTICAL_VARIANTS)[number];
+
 export interface Practical {
   kind: PracticalKind;
   text: string;
+  /** Short source mention vs full source text of the same kind (optional, additive). */
+  variant?: PracticalVariant;
 }
 
 export interface OfferSource {

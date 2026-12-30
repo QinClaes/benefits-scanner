@@ -1,0 +1,774 @@
+{
+ "data": {
+  "productSearch": {
+   "total_count": 5,
+   "page_info": {
+    "current_page": 1,
+    "total_pages": 1
+   },
+   "items": [
+    {
+     "productView": {
+      "__typename": "ComplexProductView",
+      "sku": "2026_10_FootLocker",
+      "name": "Foot Locker",
+      "url": "https://voordelen.cera.coop/foot-locker-1",
+      "inStock": true,
+      "shortDescription": "<p>It's all about sneakers</p>",
+      "images": [
+       {
+        "url": "https://voordelen.cera.coop/media/catalog/product/f/o/footlocker_2.psd.png",
+        "label": "",
+        "roles": [
+         "image",
+         "small_image"
+        ]
+       }
+      ],
+      "attributes": [
+       {
+        "name": "Reserve_stock",
+        "value": ""
+       },
+       {
+        "name": "age_qualified",
+        "value": "no"
+       },
+       {
+        "name": "allow_guest_purchase",
+        "value": "no"
+       },
+       {
+        "name": "allow_stock_alert",
+        "value": "no"
+       },
+       {
+        "name": "cera_is_salable",
+        "value": "yes"
+       },
+       {
+        "name": "communication_channels",
+        "value": "ENJOY e-zine"
+       },
+       {
+        "name": "cost_centre",
+        "value": ""
+       },
+       {
+        "name": "dates_description",
+        "value": ""
+       },
+       {
+        "name": "dates_summary",
+        "value": ""
+       },
+       {
+        "name": "delivery_description",
+        "value": "<style>#html-body [data-pb-style=K5LFD6J]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}#html-body [data-pb-style=SCFO185]{margin-top:-5px}#html-body [data-pb-style=UCMP2PK]{margin:-15px}</style><div data-content-type=\"row\" data-appearance=\"full-bleed\" data-enable-parallax=\"0\" data-parallax-speed=\"0.5\" data-background-images=\"{}\" data-background-type=\"image\" data-video-loop=\"true\" data-video-play-only-visible=\"true\" data-video-lazy-load=\"true\" data-video-fallback-src=\"\" data-background-lazy-load=\"false\" data-element=\"main\" data-pb-style=\"K5LFD6J\"><h2 data-content-type=\"heading\" data-appearance=\"default\" data-element=\"main\" data-pb-style=\"SCFO185\">Levering</h2><div data-content-type=\"cera_icon_block\" data-appearance=\"default\" data-icon=\"mail\" data-icon-bg-color=\"light-green\" data-icon-color=\"green\" data-background-color=\"white\" data-icon-size=\"medium\" data-layout=\"horizontal\" data-title-size=\"medium\" data-link-position=\"right\" data-link-color=\"\" data-link-underline=\"no\" data-subtitle-color=\"\" data-heroicon=\"mail\" data-mobile-layout=\"vertical-left\" data-mobile-icon-size=\"small\" data-link-source=\"url\" data-force-download=\"0\" data-element=\"main\"><div class=\"cera-icon-block-icon cera-icon-block-icon-heroicon\"></div><div class=\"cera-icon-block-content\"><div class=\"cera-icon-block-title\" data-element=\"element_icon_block_title\">E-voucher</div></div></div><div data-content-type=\"text\" data-appearance=\"default\" data-element=\"main\" data-pb-style=\"UCMP2PK\"><p>Je ontvangt je voucher meteen na bestelling in je mailbox. Je vindt deze eveneens terug onder 'Mijn Vouchers' in je shopprofiel.</p></div></div>"
+       },
+       {
+        "name": "delivery_summary",
+        "value": "E-Voucher"
+       },
+       {
+        "name": "display_price",
+        "value": "<span style=\"color: #61C089;\">25%</span>"
+       },
+       {
+        "name": "enable_pickup_points",
+        "value": "0"
+       },
+       {
+        "name": "enabled_from",
+        "value": "2026-10-05 09:00:00"
+       },
+       {
+        "name": "enabled_until",
+        "value": "2026-12-31 22:59:00"
+       },
+       {
+        "name": "grouped_item_label",
+        "value": ""
+       },
+       {
+        "name": "initial_stock_qty",
+        "value": ""
+       },
+       {
+        "name": "internal_name",
+        "value": "REDACTED-OPERATIONAL"
+       },
+       {
+        "name": "is_tailwindcss_jit_enabled",
+        "value": "1"
+       },
+       {
+        "name": "location_description",
+        "value": ""
+       },
+       {
+        "name": "location_summary",
+        "value": ""
+       },
+       {
+        "name": "max_qty",
+        "value": "REDACTED-OPERATIONAL"
+       },
+       {
+        "name": "newsletter_optin_required",
+        "value": "no"
+       },
+       {
+        "name": "newsletter_optin_text",
+        "value": ""
+       },
+       {
+        "name": "newsletter_optin_topic",
+        "value": ""
+       },
+       {
+        "name": "right_of_withdrawal",
+        "value": "yes"
+       },
+       {
+        "name": "salable_from",
+        "value": "2026-10-05 09:00:00"
+       },
+       {
+        "name": "salable_until",
+        "value": "2026-12-31 22:59:00"
+       },
+       {
+        "name": "stock_monitoring_tolerance",
+        "value": ""
+       },
+       {
+        "name": "terms_and_conditions",
+        "value": "<style>#html-body [data-pb-style=JTVQYXU]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}#html-body [data-pb-style=KDK8R69]{margin-top:-5px}#html-body [data-pb-style=H5462IS]{margin:-15px}</style><div data-content-type=\"row\" data-appearance=\"full-bleed\" data-enable-parallax=\"0\" data-parallax-speed=\"0.5\" data-background-images=\"{}\" data-background-type=\"image\" data-video-loop=\"true\" data-video-play-only-visible=\"true\" data-video-lazy-load=\"true\" data-video-fallback-src=\"\" data-background-lazy-load=\"false\" data-element=\"main\" data-pb-style=\"JTVQYXU\"><h2 data-content-type=\"heading\" data-appearance=\"default\" data-element=\"main\" data-pb-style=\"KDK8R69\">Voorwaarden</h2><div data-content-type=\"text\" data-appearance=\"default\" data-element=\"main\" data-pb-style=\"H5462IS\"><ul>\r\n<li>\r\n<p>Aanbod geldig vanaf <strong>5 oktober 2026</strong> tot en met <strong>31 december 2026</strong>, of zolang de voorraad van 900 vouchers strekt.</p>\r\n</li>\r\n<li>\r\n<p>Per vennotennummer mag je <strong>1 voucher van € 100 en/of 1 voucher van € 50 </strong>bestellen.</p>\r\n</li>\r\n<li>\r\n<p>*De vouchers zijn enkel inwisselbaar in Belgische Foot Locker-winkels (niet via de online store).</p>\r\n</li>\r\n</ul></div></div>"
+       },
+       {
+        "name": "top_display_price",
+        "value": "<strong>Korting</strong>"
+       }
+      ]
+     }
+    },
+    {
+     "productView": {
+      "__typename": "SimpleProductView",
+      "sku": "2026_12_DisneyOnIce",
+      "name": "Disney on Ice",
+      "url": "https://voordelen.cera.coop/disney-on-ice",
+      "inStock": true,
+      "shortDescription": "<p>Beleef Mickey’s Magische Avontuur</p>",
+      "images": [
+       {
+        "url": "https://voordelen.cera.coop/media/catalog/product/d/o/doi-cera-1500x1000-nl.jpg",
+        "label": "",
+        "roles": [
+         "image",
+         "small_image",
+         "thumbnail"
+        ]
+       }
+      ],
+      "attributes": [
+       {
+        "name": "Reserve_stock",
+        "value": ""
+       },
+       {
+        "name": "age_qualified",
+        "value": "no"
+       },
+       {
+        "name": "allow_guest_purchase",
+        "value": "no"
+       },
+       {
+        "name": "allow_stock_alert",
+        "value": "no"
+       },
+       {
+        "name": "cera_is_salable",
+        "value": "yes"
+       },
+       {
+        "name": "communication_channels",
+        "value": "December e-zine"
+       },
+       {
+        "name": "cost",
+        "value": ""
+       },
+       {
+        "name": "cost_centre",
+        "value": ""
+       },
+       {
+        "name": "dates_description",
+        "value": "<style>#html-body [data-pb-style=P8EL8DK]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}#html-body [data-pb-style=UKPS43K]{margin-top:-5px}</style><div data-content-type=\"row\" data-appearance=\"full-bleed\" data-enable-parallax=\"0\" data-parallax-speed=\"0.5\" data-background-images=\"{}\" data-background-type=\"image\" data-video-loop=\"true\" data-video-play-only-visible=\"true\" data-video-lazy-load=\"true\" data-video-fallback-src=\"\" data-background-lazy-load=\"false\" data-element=\"main\" data-pb-style=\"P8EL8DK\"><h2 data-content-type=\"heading\" data-appearance=\"default\" data-element=\"main\" data-pb-style=\"UKPS43K\">Datum</h2><div data-content-type=\"cera_icon_block\" data-appearance=\"default\" data-icon=\"calendar\" data-icon-bg-color=\"light-green\" data-icon-color=\"green\" data-background-color=\"white\" data-icon-size=\"medium\" data-layout=\"horizontal\" data-title-size=\"medium\" data-link-position=\"right\" data-link-color=\"\" data-link-underline=\"no\" data-subtitle-color=\"\" data-heroicon=\"\" data-mobile-layout=\"horizontal\" data-mobile-icon-size=\"small\" data-link-source=\"url\" data-force-download=\"0\" data-element=\"main\"><div class=\"cera-icon-block-icon\"></div><div class=\"cera-icon-block-content\"><div class=\"cera-icon-block-title\" data-element=\"element_icon_block_title\">Vrijdag 19 februari 2027</div><div class=\"cera-icon-block-subtitle\" data-element=\"element_icon_block_subtitle\">19 uur</div></div></div><div data-content-type=\"cera_icon_block\" data-appearance=\"default\" data-icon=\"calendar\" data-icon-bg-color=\"light-green\" data-icon-color=\"green\" data-background-color=\"white\" data-icon-size=\"medium\" data-layout=\"horizontal\" data-title-size=\"medium\" data-link-position=\"right\" data-link-color=\"\" data-link-underline=\"no\" data-subtitle-color=\"\" data-heroicon=\"\" data-mobile-layout=\"horizontal\" data-mobile-icon-size=\"small\" data-link-source=\"url\" data-force-download=\"0\" data-element=\"main\"><div class=\"cera-icon-block-icon\"></div><div class=\"cera-icon-block-content\"><div class=\"cera-icon-block-title\" data-element=\"element_icon_block_title\">Zaterdag 20 februari 2027</div><div class=\"cera-icon-block-subtitle\" data-element=\"element_icon_block_subtitle\">10.30 uur en 18 uur</div></div></div></div>"
+       },
+       {
+        "name": "dates_summary",
+        "value": "19 en 20 februari 2027"
+       },
+       {
+        "name": "delivery_description",
+        "value": "<style>#html-body [data-pb-style=MC18S86]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}#html-body [data-pb-style=ABAU613]{margin-top:-5px}</style><div data-content-type=\"row\" data-appearance=\"full-bleed\" data-enable-parallax=\"0\" data-parallax-speed=\"0.5\" data-background-images=\"{}\" data-background-type=\"image\" data-video-loop=\"true\" data-video-play-only-visible=\"true\" data-video-lazy-load=\"true\" data-video-fallback-src=\"\" data-background-lazy-load=\"false\" data-element=\"main\" data-pb-style=\"MC18S86\"><h2 data-content-type=\"heading\" data-appearance=\"default\" data-element=\"main\" data-pb-style=\"ABAU613\">Levering</h2><div data-content-type=\"cera_icon_block\" data-appearance=\"default\" data-icon=\"mail\" data-icon-bg-color=\"light-green\" data-icon-color=\"green\" data-background-color=\"white\" data-icon-size=\"medium\" data-layout=\"horizontal\" data-title-size=\"medium\" data-link-position=\"right\" data-link-color=\"\" data-link-underline=\"no\" data-subtitle-color=\"\" data-heroicon=\"mail\" data-mobile-layout=\"vertical-left\" data-mobile-icon-size=\"small\" data-link-source=\"url\" data-force-download=\"0\" data-element=\"main\"><div class=\"cera-icon-block-icon cera-icon-block-icon-heroicon\"></div><div class=\"cera-icon-block-content\"><div class=\"cera-icon-block-title\" data-element=\"element_icon_block_title\">E-ticket</div><div class=\"cera-icon-block-subtitle\" data-element=\"element_icon_block_subtitle\">Via Ticketmaster</div></div></div><div data-content-type=\"text\" data-appearance=\"default\" data-element=\"main\"><p>E-tickets zijn niet altijd onmiddellijk beschikbaar. Soms worden deze uitgesteld verzonden en zijn deze pas beschikbaar vanaf ongeveer 10 dagen voor het evenement.</p></div></div>"
+       },
+       {
+        "name": "delivery_summary",
+        "value": "E-ticket"
+       },
+       {
+        "name": "display_price",
+        "value": "<span style=\"color:#61C089;\">€ 30</span>"
+       },
+       {
+        "name": "enable_pickup_points",
+        "value": "0"
+       },
+       {
+        "name": "enabled_from",
+        "value": "2026-12-01 09:55:00"
+       },
+       {
+        "name": "enabled_until",
+        "value": "2027-02-27 17:30:00"
+       },
+       {
+        "name": "grouped_item_label",
+        "value": ""
+       },
+       {
+        "name": "initial_stock_qty",
+        "value": ""
+       },
+       {
+        "name": "internal_name",
+        "value": "REDACTED-OPERATIONAL"
+       },
+       {
+        "name": "is_tailwindcss_jit_enabled",
+        "value": "1"
+       },
+       {
+        "name": "location_description",
+        "value": "<style>#html-body [data-pb-style=P9D7OEL]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}#html-body [data-pb-style=EYT2V07]{margin-top:-5px}</style><div data-content-type=\"row\" data-appearance=\"full-bleed\" data-enable-parallax=\"0\" data-parallax-speed=\"0.5\" data-background-images=\"{}\" data-background-type=\"image\" data-video-loop=\"true\" data-video-play-only-visible=\"true\" data-video-lazy-load=\"true\" data-video-fallback-src=\"\" data-background-lazy-load=\"false\" data-element=\"main\" data-pb-style=\"P9D7OEL\"><h2 data-content-type=\"heading\" data-appearance=\"default\" data-element=\"main\" data-pb-style=\"EYT2V07\">Locatie</h2><div data-content-type=\"cera_icon_block\" data-appearance=\"default\" data-icon=\"location\" data-icon-bg-color=\"light-green\" data-icon-color=\"green\" data-background-color=\"white\" data-icon-size=\"medium\" data-layout=\"horizontal\" data-title-size=\"medium\" data-link-position=\"right\" data-link-color=\"\" data-link-underline=\"no\" data-subtitle-color=\"\" data-heroicon=\"location-marker\" data-mobile-layout=\"vertical-left\" data-mobile-icon-size=\"small\" data-link-source=\"url\" data-element=\"main\"><div class=\"cera-icon-block-icon cera-icon-block-icon-heroicon\"></div><div class=\"cera-icon-block-content\"><div class=\"cera-icon-block-title\" data-element=\"element_icon_block_title\">Lotto Arena</div><div class=\"cera-icon-block-subtitle\" data-element=\"element_icon_block_subtitle\">Schijnpoortweg 119, 2170 Antwerpen</div></div><a data-element=\"element_icon_block_link\" class=\"cera-icon-block-link\" href=\"https://maps.app.goo.gl/jaxvrXk3Sg8GXbMD8\" target=\"_blank\" data-link-type=\"default\"><span data-element=\"element_icon_block_link_text\">Routebeschrijving</span></a></div></div>"
+       },
+       {
+        "name": "location_summary",
+        "value": "Antwerpen"
+       },
+       {
+        "name": "max_qty",
+        "value": "REDACTED-OPERATIONAL"
+       },
+       {
+        "name": "newsletter_optin_required",
+        "value": "no"
+       },
+       {
+        "name": "newsletter_optin_text",
+        "value": ""
+       },
+       {
+        "name": "newsletter_optin_topic",
+        "value": ""
+       },
+       {
+        "name": "right_of_withdrawal",
+        "value": "no"
+       },
+       {
+        "name": "salable_from",
+        "value": "2026-12-01 09:55:00"
+       },
+       {
+        "name": "salable_until",
+        "value": "2027-02-27 17:30:00"
+       },
+       {
+        "name": "stock_monitoring_tolerance",
+        "value": "REDACTED-OPERATIONAL"
+       },
+       {
+        "name": "terms_and_conditions",
+        "value": "<style>#html-body [data-pb-style=DAW8RS9]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}#html-body [data-pb-style=JA33XTK]{margin-top:-5px}#html-body [data-pb-style=U8R74CE]{margin:-15px}</style><div data-content-type=\"row\" data-appearance=\"full-bleed\" data-enable-parallax=\"0\" data-parallax-speed=\"0.5\" data-background-images=\"{}\" data-background-type=\"image\" data-video-loop=\"true\" data-video-play-only-visible=\"true\" data-video-lazy-load=\"true\" data-video-fallback-src=\"\" data-background-lazy-load=\"false\" data-element=\"main\" data-pb-style=\"DAW8RS9\"><h2 data-content-type=\"heading\" data-appearance=\"default\" data-element=\"main\" data-pb-style=\"JA33XTK\">Voorwaarden</h2><div data-content-type=\"text\" data-appearance=\"default\" data-element=\"main\" data-pb-style=\"U8R74CE\"><ul>\r\n<li>Aanbod geldig van <strong>1 december 2026</strong> tot en met <strong>20 februari 2027</strong>, of zolang de voorraad van 3000 tickets strekt.</li>\r\n<li>Per vennotennummer mag je <strong>2 tickets</strong> bestellen.</li>\r\n</ul></div></div>"
+       },
+       {
+        "name": "top_display_price",
+        "value": "<strong>Vanaf</strong>"
+       },
+       {
+        "name": "voucher_expiration_date",
+        "value": ""
+       }
+      ]
+     }
+    },
+    {
+     "productView": {
+      "__typename": "SimpleProductView",
+      "sku": "2026_05_Airbnb",
+      "name": "Airbnb",
+      "url": "https://voordelen.cera.coop/airbnb",
+      "inStock": false,
+      "shortDescription": "<p>Exclusief aanbod!</p>",
+      "images": [
+       {
+        "url": "https://voordelen.cera.coop/media/catalog/product/a/i/airbnb_1.png",
+        "label": "",
+        "roles": [
+         "image",
+         "small_image",
+         "thumbnail",
+         "swatch_image"
+        ]
+       }
+      ],
+      "attributes": [
+       {
+        "name": "Reserve_stock",
+        "value": "REDACTED-OPERATIONAL"
+       },
+       {
+        "name": "age_qualified",
+        "value": "no"
+       },
+       {
+        "name": "allow_guest_purchase",
+        "value": "no"
+       },
+       {
+        "name": "allow_stock_alert",
+        "value": "no"
+       },
+       {
+        "name": "cera_is_salable",
+        "value": "yes"
+       },
+       {
+        "name": "communication_channels",
+        "value": "ENJOY magazine"
+       },
+       {
+        "name": "cost",
+        "value": ""
+       },
+       {
+        "name": "cost_centre",
+        "value": ""
+       },
+       {
+        "name": "dates_description",
+        "value": ""
+       },
+       {
+        "name": "dates_summary",
+        "value": ""
+       },
+       {
+        "name": "delivery_description",
+        "value": "<style>#html-body [data-pb-style=PM70V68]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}</style><div data-content-type=\"row\" data-appearance=\"contained\" data-element=\"main\"><div data-enable-parallax=\"0\" data-parallax-speed=\"0.5\" data-background-images=\"{}\" data-background-type=\"image\" data-video-loop=\"true\" data-video-play-only-visible=\"true\" data-video-lazy-load=\"true\" data-video-fallback-src=\"\" data-background-lazy-load=\"\" data-element=\"inner\" data-pb-style=\"PM70V68\"><h2 data-content-type=\"heading\" data-appearance=\"default\" data-element=\"main\">Levering</h2><div data-content-type=\"cera_icon_block\" data-appearance=\"default\" data-icon=\"mail\" data-icon-bg-color=\"light-green\" data-icon-color=\"green\" data-background-color=\"white\" data-icon-size=\"medium\" data-layout=\"horizontal\" data-title-size=\"medium\" data-link-position=\"right\" data-link-color=\"\" data-heroicon=\"mail\" data-mobile-layout=\"vertical-left\" data-mobile-icon-size=\"small\" data-link-source=\"url\" data-force-download=\"0\" data-element=\"main\"><div class=\"cera-icon-block-icon cera-icon-block-icon-heroicon\"></div><div class=\"cera-icon-block-content\"><div class=\"cera-icon-block-title\" data-element=\"element_icon_block_title\">E-tickets</div></div></div><div data-content-type=\"text\" data-appearance=\"default\" data-element=\"main\"><ul>\r\n<li>Via de bestelknop bestel en betaal je je voucher.</li>\r\n<li>Je kan je voucher ook terugvinden in je account op onze website via 'mijn Cera' - 'mijn vouchers', de vouchers zijn&nbsp;<strong>onbeperkt&nbsp;</strong>geldig.</li>\r\n<li>Cadeaubonnen kunnen worden ingewisseld op:&nbsp;<span style=\"text-decoration: underline; color: rgb(97, 192, 137);\"><a style=\"color: rgb(97, 192, 137); text-decoration: underline;\" tabindex=\"-1\" href=\"https://www.airbnb.be/gift\" target=\"_blank\" rel=\"noopener noreferrer\">airbnb.be/cadeau</a></span>.</li>\r\n</ul></div></div></div>"
+       },
+       {
+        "name": "delivery_summary",
+        "value": "E-tickets"
+       },
+       {
+        "name": "display_price",
+        "value": "<span style=\"color:#61C089;\">5%</span>"
+       },
+       {
+        "name": "enable_pickup_points",
+        "value": "0"
+       },
+       {
+        "name": "enabled_from",
+        "value": "2026-05-11 13:10:00"
+       },
+       {
+        "name": "enabled_until",
+        "value": "2026-12-31 22:59:00"
+       },
+       {
+        "name": "grouped_item_label",
+        "value": ""
+       },
+       {
+        "name": "initial_stock_qty",
+        "value": "REDACTED-OPERATIONAL"
+       },
+       {
+        "name": "internal_name",
+        "value": "REDACTED-OPERATIONAL"
+       },
+       {
+        "name": "is_tailwindcss_jit_enabled",
+        "value": "1"
+       },
+       {
+        "name": "location_description",
+        "value": ""
+       },
+       {
+        "name": "location_summary",
+        "value": ""
+       },
+       {
+        "name": "max_qty",
+        "value": "REDACTED-OPERATIONAL"
+       },
+       {
+        "name": "newsletter_optin_required",
+        "value": "no"
+       },
+       {
+        "name": "newsletter_optin_text",
+        "value": ""
+       },
+       {
+        "name": "newsletter_optin_topic",
+        "value": ""
+       },
+       {
+        "name": "right_of_withdrawal",
+        "value": "yes"
+       },
+       {
+        "name": "salable_from",
+        "value": "2026-05-11 13:10:00"
+       },
+       {
+        "name": "salable_until",
+        "value": "2026-12-31 22:59:00"
+       },
+       {
+        "name": "stock_monitoring_tolerance",
+        "value": ""
+       },
+       {
+        "name": "terms_and_conditions",
+        "value": "<style>#html-body [data-pb-style=OC8F5L5]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}</style><div data-content-type=\"row\" data-appearance=\"contained\" data-element=\"main\"><div data-enable-parallax=\"0\" data-parallax-speed=\"0.5\" data-background-images=\"{}\" data-background-type=\"image\" data-video-loop=\"true\" data-video-play-only-visible=\"true\" data-video-lazy-load=\"true\" data-video-fallback-src=\"\" data-background-lazy-load=\"\" data-element=\"inner\" data-pb-style=\"OC8F5L5\"><h2 data-content-type=\"heading\" data-appearance=\"default\" data-element=\"main\">Voorwaarden</h2><div data-content-type=\"text\" data-appearance=\"default\" data-element=\"main\"><ul>\r\n<li>Aanbod geldig vanaf&nbsp;<strong>11/05/2026 t.e.m. 31/12/2026</strong>, of zolang de voorraad van 500 vouchers strekt.</li>\r\n<li>Per vennotennummer mag je&nbsp;<strong>1 voucher</strong>&nbsp;bestellen.</li>\r\n</ul></div></div></div>"
+       },
+       {
+        "name": "top_display_price",
+        "value": "<strong>Korting</strong>"
+       },
+       {
+        "name": "voucher_expiration_date",
+        "value": "2036-05-12 00:00:00"
+       }
+      ]
+     }
+    },
+    {
+     "productView": {
+      "__typename": "SimpleProductView",
+      "sku": "2026_09_Neuhaus",
+      "name": "Neuhaus",
+      "url": "https://voordelen.cera.coop/neuhaus",
+      "inStock": false,
+      "shortDescription": "<p>Geniet van Belgische pralines en chocolade</p>",
+      "images": [
+       {
+        "url": "https://voordelen.cera.coop/media/catalog/product/1/0/1000x1500_11.png",
+        "label": "doos met vierkante Neuhaus pralines in gekleurde papiertjes",
+        "roles": [
+         "image",
+         "small_image",
+         "swatch_image"
+        ]
+       }
+      ],
+      "attributes": [
+       {
+        "name": "Reserve_stock",
+        "value": ""
+       },
+       {
+        "name": "age_qualified",
+        "value": "no"
+       },
+       {
+        "name": "allow_guest_purchase",
+        "value": "no"
+       },
+       {
+        "name": "allow_stock_alert",
+        "value": "no"
+       },
+       {
+        "name": "cera_is_salable",
+        "value": "yes"
+       },
+       {
+        "name": "communication_channels",
+        "value": "CeraSelect najaar magazine "
+       },
+       {
+        "name": "cost",
+        "value": ""
+       },
+       {
+        "name": "cost_centre",
+        "value": ""
+       },
+       {
+        "name": "dates_description",
+        "value": ""
+       },
+       {
+        "name": "dates_summary",
+        "value": ""
+       },
+       {
+        "name": "delivery_description",
+        "value": "<style>#html-body [data-pb-style=WHP7IN3]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}</style><div data-content-type=\"row\" data-appearance=\"contained\" data-element=\"main\"><div data-enable-parallax=\"0\" data-parallax-speed=\"0.5\" data-background-images=\"{}\" data-background-type=\"image\" data-video-loop=\"true\" data-video-play-only-visible=\"true\" data-video-lazy-load=\"true\" data-video-fallback-src=\"\" data-background-lazy-load=\"\" data-element=\"inner\" data-pb-style=\"WHP7IN3\"><h2 data-content-type=\"heading\" data-appearance=\"default\" data-element=\"main\">Levering</h2><div data-content-type=\"cera_icon_block\" data-appearance=\"default\" data-icon=\"mail\" data-icon-bg-color=\"light-green\" data-icon-color=\"green\" data-background-color=\"white\" data-icon-size=\"medium\" data-layout=\"horizontal\" data-title-size=\"medium\" data-link-position=\"right\" data-link-color=\"\" data-link-underline=\"no\" data-subtitle-color=\"\" data-heroicon=\"mail\" data-mobile-layout=\"vertical-left\" data-mobile-icon-size=\"small\" data-link-source=\"url\" data-force-download=\"0\" data-element=\"main\"><div class=\"cera-icon-block-icon cera-icon-block-icon-heroicon\"></div><div class=\"cera-icon-block-content\"><div class=\"cera-icon-block-title\" data-element=\"element_icon_block_title\">E-voucher</div></div></div><div data-content-type=\"text\" data-appearance=\"default\" data-element=\"main\"><p>Je ontvangt je voucher na betaling via e-mail. Je kan je voucher ook terugvinden onder 'Mijn vouchers' in de Cera-shop tot en met 31 december 2028.</p></div></div></div>"
+       },
+       {
+        "name": "delivery_summary",
+        "value": "E-voucher"
+       },
+       {
+        "name": "display_price",
+        "value": "<span style=\"color: #61C089;\">35%</span>"
+       },
+       {
+        "name": "enable_pickup_points",
+        "value": "0"
+       },
+       {
+        "name": "enabled_from",
+        "value": "2026-09-28 08:55:00"
+       },
+       {
+        "name": "enabled_until",
+        "value": "2026-12-31 22:59:00"
+       },
+       {
+        "name": "grouped_item_label",
+        "value": ""
+       },
+       {
+        "name": "initial_stock_qty",
+        "value": "REDACTED-OPERATIONAL"
+       },
+       {
+        "name": "internal_name",
+        "value": "REDACTED-OPERATIONAL"
+       },
+       {
+        "name": "is_tailwindcss_jit_enabled",
+        "value": "1"
+       },
+       {
+        "name": "location_description",
+        "value": ""
+       },
+       {
+        "name": "location_summary",
+        "value": ""
+       },
+       {
+        "name": "max_qty",
+        "value": "REDACTED-OPERATIONAL"
+       },
+       {
+        "name": "newsletter_optin_required",
+        "value": "no"
+       },
+       {
+        "name": "newsletter_optin_text",
+        "value": ""
+       },
+       {
+        "name": "newsletter_optin_topic",
+        "value": ""
+       },
+       {
+        "name": "right_of_withdrawal",
+        "value": "yes"
+       },
+       {
+        "name": "salable_from",
+        "value": "2026-09-28 08:55:00"
+       },
+       {
+        "name": "salable_until",
+        "value": "2026-12-31 22:59:00"
+       },
+       {
+        "name": "stock_monitoring_tolerance",
+        "value": ""
+       },
+       {
+        "name": "terms_and_conditions",
+        "value": "<style>#html-body [data-pb-style=W6JV6XQ]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}</style><div data-content-type=\"row\" data-appearance=\"contained\" data-element=\"main\"><div data-enable-parallax=\"0\" data-parallax-speed=\"0.5\" data-background-images=\"{}\" data-background-type=\"image\" data-video-loop=\"true\" data-video-play-only-visible=\"true\" data-video-lazy-load=\"true\" data-video-fallback-src=\"\" data-background-lazy-load=\"\" data-element=\"inner\" data-pb-style=\"W6JV6XQ\"><h2 data-content-type=\"heading\" data-appearance=\"default\" data-element=\"main\">Voorwaarden</h2><div data-content-type=\"text\" data-appearance=\"default\" data-element=\"main\"><ul>\r\n<li>Aanbod geldig van <strong>28 september 2026 tot en met 31 december 2026</strong>, of zolang de voorraad van 7000 waardebonnen strekt.</li>\r\n<li>Per vennotennummer mag je <strong>1 waardebon</strong> bestellen.</li>\r\n<li>De waardebon is <strong>geldig tot en met 31 december 2028</strong>.&nbsp;Omruilen kan in ongeveer 70 Neuhaus-boetieks in België<em>*</em>.&nbsp;De adressen vind je op <a href=\"https://www.neuhauschocolates.com/nl_BE/stores?_gl=1*19kkk6j*_up*MQ..*_gs*MQ..&amp;gclid=EAIaIQobChMI6tvVmPLAlgMVK7RoCR1cixHTEAAYASAAEgLvGvD_BwE\" target=\"_blank\" rel=\"noopener\"><span style=\"color: rgb(97, 192, 137);\">www.neuhauschocolates.com</span></a>.<br><em>* Niet geldig in luchthavens en treinstations.</em></li>\r\n</ul></div></div></div>"
+       },
+       {
+        "name": "top_display_price",
+        "value": "<strong>Korting</strong>"
+       },
+       {
+        "name": "voucher_expiration_date",
+        "value": "2029-01-01 00:00:00"
+       }
+      ]
+     }
+    },
+    {
+     "productView": {
+      "__typename": "ComplexProductView",
+      "sku": "2026_09_ColruytBioPlanet",
+      "name": "Colruyt en Bio-Planet: dubbel voordeel",
+      "url": "https://voordelen.cera.coop/colruyt-bioplanet",
+      "inStock": true,
+      "shortDescription": "<p>Geniet van voordeel op je feestboodschappen</p>",
+      "images": [
+       {
+        "url": "https://voordelen.cera.coop/media/catalog/product/1/0/1000x1500132.png",
+        "label": "",
+        "roles": [
+         "image",
+         "small_image"
+        ]
+       }
+      ],
+      "attributes": [
+       {
+        "name": "Reserve_stock",
+        "value": ""
+       },
+       {
+        "name": "age_qualified",
+        "value": "no"
+       },
+       {
+        "name": "allow_guest_purchase",
+        "value": "no"
+       },
+       {
+        "name": "allow_stock_alert",
+        "value": "no"
+       },
+       {
+        "name": "cera_is_salable",
+        "value": "yes"
+       },
+       {
+        "name": "communication_channels",
+        "value": "CeraSelect najaar magazine "
+       },
+       {
+        "name": "cost_centre",
+        "value": ""
+       },
+       {
+        "name": "dates_description",
+        "value": ""
+       },
+       {
+        "name": "dates_summary",
+        "value": ""
+       },
+       {
+        "name": "delivery_description",
+        "value": "<style>#html-body [data-pb-style=PRRQPIA]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}</style><div data-content-type=\"row\" data-appearance=\"contained\" data-element=\"main\"><div data-enable-parallax=\"0\" data-parallax-speed=\"0.5\" data-background-images=\"{}\" data-background-type=\"image\" data-video-loop=\"true\" data-video-play-only-visible=\"true\" data-video-lazy-load=\"true\" data-video-fallback-src=\"\" data-background-lazy-load=\"\" data-element=\"inner\" data-pb-style=\"PRRQPIA\"><h2 data-content-type=\"heading\" data-appearance=\"default\" data-element=\"main\">Levering</h2><div data-content-type=\"cera_icon_block\" data-appearance=\"default\" data-icon=\"mail\" data-icon-bg-color=\"light-green\" data-icon-color=\"green\" data-background-color=\"white\" data-icon-size=\"medium\" data-layout=\"horizontal\" data-title-size=\"medium\" data-link-position=\"right\" data-link-color=\"\" data-heroicon=\"mail\" data-mobile-layout=\"vertical-left\" data-mobile-icon-size=\"small\" data-link-source=\"url\" data-force-download=\"0\" data-element=\"main\"><div class=\"cera-icon-block-icon cera-icon-block-icon-heroicon\"></div><div class=\"cera-icon-block-content\"><div class=\"cera-icon-block-title\" data-element=\"element_icon_block_title\">E-voucher</div></div></div><div data-content-type=\"text\" data-appearance=\"default\" data-element=\"main\"><p>Je kan je voucher terugvinden in je Cera-account onder 'mijn vouchers' zolang de voucher geldig is.</p></div></div></div>"
+       },
+       {
+        "name": "delivery_summary",
+        "value": "E-voucher"
+       },
+       {
+        "name": "display_price",
+        "value": "<span style=\"color: #61C089;\">10%</span>"
+       },
+       {
+        "name": "enable_pickup_points",
+        "value": "0"
+       },
+       {
+        "name": "enabled_from",
+        "value": "2026-09-28 08:55:00"
+       },
+       {
+        "name": "enabled_until",
+        "value": "2026-12-31 22:59:00"
+       },
+       {
+        "name": "grouped_item_label",
+        "value": ""
+       },
+       {
+        "name": "initial_stock_qty",
+        "value": ""
+       },
+       {
+        "name": "internal_name",
+        "value": "REDACTED-OPERATIONAL"
+       },
+       {
+        "name": "is_tailwindcss_jit_enabled",
+        "value": "1"
+       },
+       {
+        "name": "location_description",
+        "value": ""
+       },
+       {
+        "name": "location_summary",
+        "value": ""
+       },
+       {
+        "name": "max_qty",
+        "value": "REDACTED-OPERATIONAL"
+       },
+       {
+        "name": "newsletter_optin_required",
+        "value": "no"
+       },
+       {
+        "name": "newsletter_optin_text",
+        "value": ""
+       },
+       {
+        "name": "newsletter_optin_topic",
+        "value": ""
+       },
+       {
+        "name": "right_of_withdrawal",
+        "value": "yes"
+       },
+       {
+        "name": "salable_from",
+        "value": "2026-09-28 08:55:00"
+       },
+       {
+        "name": "salable_until",
+        "value": "2026-12-31 22:59:00"
+       },
+       {
+        "name": "stock_monitoring_tolerance",
+        "value": ""
+       },
+       {
+        "name": "terms_and_conditions",
+        "value": "<style>#html-body [data-pb-style=DHPS96B]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}</style><div data-content-type=\"row\" data-appearance=\"contained\" data-element=\"main\"><div data-enable-parallax=\"0\" data-parallax-speed=\"0.5\" data-background-images=\"{}\" data-background-type=\"image\" data-video-loop=\"true\" data-video-play-only-visible=\"true\" data-video-lazy-load=\"true\" data-video-fallback-src=\"\" data-background-lazy-load=\"\" data-element=\"inner\" data-pb-style=\"DHPS96B\"><h2 data-content-type=\"heading\" data-appearance=\"default\" data-element=\"main\">Voorwaarden</h2><div data-content-type=\"text\" data-appearance=\"default\" data-element=\"main\"><ul>\r\n<li>Aanbod geldig van <strong>28 september 2026</strong> tot en met <strong>31 december 2026</strong>, of zolang de voorraad van 30.000 Let's Eat+ cadeaubonnen en 3.000 Bio-Planet cadeaubonnen strekt.</li>\r\n<li>Per vennotennummer mag je <strong>1 cadeaubon van elk</strong> bestellen.</li>\r\n</ul></div></div></div>"
+       },
+       {
+        "name": "top_display_price",
+        "value": "<strong>Korting tot</strong>"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "extensions": {
+  "request-id": "00000000-0000-0000-0000-000000000000"
+ }
+}

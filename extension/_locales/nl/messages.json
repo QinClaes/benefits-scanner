@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Benefits Scanner",
+    "description": "Naam van de extensie. Merknaam, niet vertalen."
+  },
+  "extDescription": {
+    "message": "Toont welke kortingen je voordelenplatformen hebben op de site die je bezoekt. Alles gebeurt op je eigen toestel.",
+    "description": "Beschrijving in de lijst met extensies van de browser."
+  }
+}

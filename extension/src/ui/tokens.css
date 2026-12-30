@@ -1,0 +1,67 @@
+/* Benefits Scanner design tokens. Mirrored for the toast in toast-styles.ts (kept in sync by a test). */
+:root {
+  color-scheme: light dark;
+
+  --bs-bg: #ffffff;
+  --bs-surface: #f5f6f8;
+  --bs-raised: #ffffff;
+  --bs-ink: #17202a;
+  --bs-muted: #55606d;
+  --bs-line: #e0e4e9;
+  --bs-control: #8a939e;
+  --bs-primary: #0e6a64;
+  --bs-primary-hover: #0a5550;
+  --bs-on-primary: #ffffff;
+  --bs-primary-soft: #e2f1ef;
+  --bs-focus: #0e6a64;
+  --bs-positive: #1c6a2e;
+  --bs-caution: #855500;
+  --bs-negative: #a2262b;
+  --bs-shadow: 0 8px 28px rgb(16 24 32 / 18%), 0 1px 3px rgb(16 24 32 / 12%);
+
+  --bs-font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --bs-text-xs: 11px;
+  --bs-text-sm: 12px;
+  --bs-text-md: 13px;
+  --bs-text-lg: 15px;
+  --bs-text-xl: 18px;
+  --bs-leading: 1.45;
+
+  --bs-space-1: 4px;
+  --bs-space-2: 8px;
+  --bs-space-3: 12px;
+  --bs-space-4: 16px;
+  --bs-space-5: 24px;
+
+  --bs-radius-sm: 6px;
+  --bs-radius-md: 10px;
+  --bs-radius-pill: 999px;
+  --bs-control-height: 32px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bs-bg: #12171d;
+    --bs-surface: #1a2129;
+    --bs-raised: #212a34;
+    --bs-ink: #e7ecf1;
+    --bs-muted: #a3aebb;
+    --bs-line: #2f3944;
+    --bs-control: #6b7886;
+    --bs-primary: #5ec3b9;
+    --bs-primary-hover: #7fd2c9;
+    --bs-on-primary: #0a1c1a;
+    --bs-primary-soft: #173230;
+    --bs-focus: #5ec3b9;
+    --bs-positive: #7dd298;
+    --bs-caution: #e4b35a;
+    --bs-negative: #ff8a84;
+    --bs-shadow: 0 8px 28px rgb(0 0 0 / 45%), 0 1px 3px rgb(0 0 0 / 35%);
+  }
+}
+
+@media (pointer: coarse) {
+  :root {
+    --bs-control-height: 44px;
+  }
+}
