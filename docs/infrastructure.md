@@ -58,6 +58,10 @@ summer (harmless, nothing depends on the wall-clock time).
 Commands are run as `node backend/src/cli.ts …` inside the running `serve-idle` container (Plan A), so
 Litestream (the container's main process) replicates their writes.
 
+Deploys: **auto-deploy on push is disabled**. A redeploy replaces the container and kills a running
+task, so deploy manually (Coolify → Deploy) when no task is running. On container start the entrypoint
+runs `migrate --recover`, which clears leases and marks runs left in `running` as `failed: interrupted`.
+
 ## Cloudflare
 
 - R2 bucket `benefits-scanner-feeds`: public access **only** via custom domain `feeds.qinclaes.dev`
