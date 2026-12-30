@@ -1,6 +1,6 @@
 {
   "name": "benefits-scanner",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "type": "module",
   "description": "One browser extension + backend for all your benefit platforms.",
